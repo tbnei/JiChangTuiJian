@@ -1,0 +1,33 @@
+# 优惠码动态与历史记录
+
+仅收录已正式发布的优惠码公告，不含普通运营新闻。返回 [README.md](README.md)。
+
+## 当前有效优惠码
+
+| 更新日期 | 机场 | 优惠码 | 优惠内容 | 有效期 |
+|---|---|---|---|---|
+| 2026-12-11 | [NianYun念云机场](https://to.iix.im/xny01) | `1212` | [8.6折 小而美、恰到好、大满足、大满足Pro：月付和季付](https://vpspo.net/news/#news-20261211-nianyun-double12-discount) | 2026-12-25（🟢 剩14天） |
+| 2026-12-11 | [DengTa灯塔加速器机场](https://to.iix.im/dt01) | `ZK8MCA9HUQAW` | [8.0折 入门套餐](https://vpspo.net/news/#news-20261211-dengta-double12-offers) | 2026-12-12（🟢 剩1天） |
+| 2026-12-11 | [DengTa灯塔加速器机场](https://to.iix.im/dt01) | `M7EGFNXA3DBD` | [8.0折 轻量套餐](https://vpspo.net/news/#news-20261211-dengta-double12-offers) | 2026-12-12（🟢 剩1天） |
+| 2026-12-11 | [DengTa灯塔加速器机场](https://to.iix.im/dt01) | `DU6BFAFEXXH7` | [7.5折 VIP套餐](https://vpspo.net/news/#news-20261211-dengta-double12-offers) | 2026-12-12（🟢 剩1天） |
+| 2026-12-11 | [DengTa灯塔加速器机场](https://to.iix.im/dt01) | `E364E28AMZ5D` | [7.5折 SVIP套餐](https://vpspo.net/news/#news-20261211-dengta-double12-offers) | 2026-12-12（🟢 剩1天） |
+| 2026-12-10 | [GugaCloud咕嘎云(奈云)机场](https://to.iix.im/gu01) | `2026DOUBLE12BASIC` | [8.5折 Basic 折扣套餐](https://vpspo.net/news/#news-20261210-guga-double-twelve-offers) | 2026-12-17（🟢 剩6天） |
+| 2026-12-10 | [GugaCloud咕嘎云(奈云)机场](https://to.iix.im/gu01) | `2026DOUBLE12` | [7.0折 常规套餐](https://vpspo.net/news/#news-20261210-guga-double-twelve-offers) | 2026-12-17（🟢 剩6天） |
+| 2026-12-09 | [SpiderVenomous毒蜘蛛机场](https://to.iix.im/yh03) | `66F88` | [9.0折 通用套餐](https://vpspo.net/news/#news-20261209-duzhizhu-coupon) | 2026-12-31（🟢 剩20天） |
+| 2026-12-08 | [StepFly阶跃云机场](https://to.iix.im/sf01) | `stepfly` | [7.0折 通用套餐](https://vpspo.net/news/#news-20261208-stepfly-coupon) | 2026-12-31（🟢 剩20天） |
+| 2026-12-08 | [JFCloud疾风云机场](https://to.iix.im/jf01) | `halfyear9` | [9.0折 半年套餐](https://vpspo.net/news/#news-20261208-jfcloud-double-twelve-offers) | 2026-12-31（🟢 剩20天） |
+| 2026-12-08 | [JFCloud疾风云机场](https://to.iix.im/jf01) | `jf5169` | [6.9折 年付套餐](https://vpspo.net/news/#news-20261208-jfcloud-double-twelve-offers) | 2026-12-31（🟢 剩20天） |
+| 2026-12-08 | [JFCloud疾风云机场](https://to.iix.im/jf01) | `jff5165` | [6.5折 两年套餐](https://vpspo.net/news/#news-20261208-jfcloud-double-twelve-offers) | 2026-12-31（🟢 剩20天） |
+| 2026-12-07 | [YangFanCloud扬帆云机场](https://to.iix.im/yang01) | `halfyear9` | [9.0折 半年付](https://vpspo.net/news/#news-20261207-yangfancloud-double-twelve-offers) | 2026-12-31（🟢 剩20天） |
+| 2026-12-07 | [YangFanCloud扬帆云机场](https://to.iix.im/yang01) | `yf5169` | [6.9折 年付](https://vpspo.net/news/#news-20261207-yangfancloud-double-twelve-offers) | 2026-12-31（🟢 剩20天） |
+| 2026-12-07 | [YangFanCloud扬帆云机场](https://to.iix.im/yang01) | `yf5165` | [6.5折 两年付](https://vpspo.net/news/#news-20261207-yangfancloud-double-twelve-offers) | 2026-12-31（🟢 剩20天） |
+| 2026-12-05 | [M78星云机场](https://to.iix.im/xy03) | `season85` | [8.5折 季付](https://vpspo.net/news/#news-20261205-m78-double-twelve-offers) | 2026-12-16（🟢 剩5天） |
+| 2026-12-05 | [M78星云机场](https://to.iix.im/xy03) | `halfyear82` | [8.2折 半年付](https://vpspo.net/news/#news-20261205-m78-double-twelve-offers) | 2026-12-16（🟢 剩5天） |
+| 2026-12-05 | [M78星云机场](https://to.iix.im/xy03) | `year80` | [8折 年付](https://vpspo.net/news/#news-20261205-m78-double-twelve-offers) | 2026-12-16（🟢 剩5天） |
+| 2026-12-01 | [FlowerCloud花云机场](https://to.iix.im/fc01) | `M7VL8SAK5R` | [8.0折 全场套餐（Air、企业套餐除外）](https://vpspo.net/news/#news-20261201-flowercloud-christmas-offer) | 2026-12-31（🟢 剩20天） |
+
+## 历史已过期优惠码
+
+| 更新日期 | 机场 | 优惠码 | 优惠内容 | 状态 |
+|---|---|---|---|---|
+| 2026-11-25 | [Taffy塔菲云机场](https://to.iix.im/vanq02) | ~~`黑色幽默了`~~ | [7.0折 全场月度周期之上套餐](https://vpspo.net/news/#news-20261125-taffy-black-friday-offers) | 已过期（2026-11-28） |
