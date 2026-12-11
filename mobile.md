@@ -6,8 +6,8 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-46 条推荐 · 45 家机场 · 30 家实机测评 · 48 条新闻  
-🕒 公开内容更新：`2026-12-11`  
+46 条推荐 · 45 家机场 · 30 家实机测评 · 49 条新闻  
+🕒 公开内容更新：`2026-12-12`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
 <a id="快速导航"></a>
@@ -66,6 +66,12 @@
 
 ## 📰 最新机场新闻
 
+**[NIVA Network机场](https://vpspo.net/introductions/niva/)** · 2026-12-12  
+[网络质量下降及未来发展说明](https://vpspo.net/news/#news-20261212-niva-network-quality-future)  
+NIVA｜关于近期网络质量及未来发展的说明 近期，NIVA 部分普通节点的网络质量出现明显下降，尤其是移动、联通用户在晚高峰时段的使用体验。 移动跨境连接出现阶段性阻断及严重降速…
+
+---
+
 **[OKyun(OK云)机场](https://vpspo.net/introductions/ok/)** · 2026-12-11  
 [苹果共享ID难保可用，建议自注册外区ID](https://vpspo.net/news/#news-20261211-ok-apple-id-notice)  
 近日因Apple增强了对AppleID共享的检测力度，本站提供的共享ID无法保证持续可用，您可通过自行注册外区ID以解决该问题，注册时手机可通过其他设备局域网共享代理以实现全局代理…
@@ -120,13 +126,13 @@ taffy官网域名调整 国内直连官网：taffy.wanwan.eu.cc 海外官网：v
 
 ---
 
+<details><summary>更多历史新闻（39 条）</summary>
+
 **[DengTa灯塔加速器机场](https://vpspo.net/introductions/dengta/)** · 2026-12-09  
 [解除学术网站.gov域名访问限制](https://vpspo.net/news/#news-20261209-dengta-gov-access-unlocked)  
 关于学术资源访问优化的通知 近期，灯塔加速器已完成相关网络访问策略调整，正式解除对学术相关网站 .gov 域名的访问限制。 目前，用户可通过灯塔正常访问相关学术研究资源及公开信息网…
 
 ---
-
-<details><summary>更多历史新闻（38 条）</summary>
 
 **[Taffy塔菲云机场](https://vpspo.net/introductions/taffy/)** · 2026-12-08  
 [亚太线路优化完成，1x下调至0.5x](https://vpspo.net/news/#news-20261208-taffy-asia-pacific-optimization)  
@@ -1945,11 +1951,11 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 ## 🗓️ 历史更新记录
 
-当前正式公开版本内容日期：`2026-12-11`。完整历史见 [CHANGELOG.md](CHANGELOG.md)。
+当前正式公开版本内容日期：`2026-12-12`。完整历史见 [CHANGELOG.md](CHANGELOG.md)。
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-11**：同步 VPSPO 正式公开数据（46 条推荐 / 30 家实机测评 / 48 条新闻）
+- **2026-12-12**：同步 VPSPO 正式公开数据（46 条推荐 / 30 家实机测评 / 49 条新闻）
 
 </details>
 
