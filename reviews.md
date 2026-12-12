@@ -1,9 +1,10 @@
 # 实机测评与历史报告索引
 
-共 **30** 家已完成实机测评的机场（最新测评日期 `2026-12-12`）。返回 [README.md](README.md)。
+共 **31** 家已完成实机测评的机场（最新测评日期 `2026-12-12`）。返回 [README.md](README.md)。
 
 | 机场 | 类型 | 测评日期 | 报告数 | 核心测评摘要 | 完整报告 |
 |---|---|---|---|---|---|
+| [KenDeJi肯の机](https://to.iix.im/kdj01) | 首次 | 2026-12-12 | 1 | Speedtest 173 / 23.2 Mbps；延迟 107ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 14.7s；IPPure 77% | [最新报告](https://vpspo.net/airports/552e7d406ce6f9b58ea2a70e24c434c4/latest/) · [历史](https://vpspo.net/airports/552e7d406ce6f9b58ea2a70e24c434c4/history/) |
 | [FlyRoute航线网络](https://to.iix.im/fr01) | 复测 | 2026-12-12 | 4 | Speedtest 343 / 112 Mbps；延迟 64ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 12.4s；IPPure 39% | [最新报告](https://vpspo.net/airports/5aecdb4ee245677c59c0a8ec5b9c09c4/latest/) · [历史](https://vpspo.net/airports/5aecdb4ee245677c59c0a8ec5b9c09c4/history/) |
 | [YangFanCloud扬帆云](https://to.iix.im/yang01) | 首次 | 2026-12-08 | 1 | Speedtest 12.58 / 38.51 Mbps；延迟 62ms；YouTube 失败；ChatGPT 未完成；IPPure 88% | [最新报告](https://vpspo.net/airports/5b117427bbc7024c2a9a5fc922a2de0c/latest/) · [历史](https://vpspo.net/airports/5b117427bbc7024c2a9a5fc922a2de0c/history/) |
 | [SpiderVenomous毒蜘蛛](https://to.iix.im/yh01) | 首次 | 2026-12-07 | 1 | Speedtest 26.4 / 36.3 Mbps；延迟 131ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 36% | [最新报告](https://vpspo.net/airports/ea2f6d3d6df71371facbddedff7abae7/latest/) · [历史](https://vpspo.net/airports/ea2f6d3d6df71371facbddedff7abae7/history/) |

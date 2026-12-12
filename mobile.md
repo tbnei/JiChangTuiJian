@@ -6,7 +6,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-46 条推荐 · 45 家机场 · 30 家实机测评 · 49 条新闻  
+46 条推荐 · 45 家机场 · 31 家实机测评 · 49 条新闻  
 🕒 公开内容更新：`2026-12-12`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -370,6 +370,13 @@ GFW持续干扰，会标记用户的出口国内 IP 进行反向墙，造成服�
 
 ## 📊 最新机场实机测评
 
+**[KenDeJi肯の机](https://to.iix.im/kdj01)**  
+2026-12-12 · 首次  
+Speedtest 173 / 23.2 Mbps；延迟 107ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 14.7s；IPPure 77%  
+[实机测评](https://vpspo.net/airports/552e7d406ce6f9b58ea2a70e24c434c4/latest/) · [历史测评](https://vpspo.net/airports/552e7d406ce6f9b58ea2a70e24c434c4/history/)
+
+---
+
 **[FlyRoute航线网络](https://to.iix.im/fr01)**  
 2026-12-12 · 复测  
 Speedtest 343 / 112 Mbps；延迟 64ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 12.4s；IPPure 39%  
@@ -447,14 +454,14 @@ Speedtest 未取得 / 未取得 Mbps；延迟 116ms；YouTube 3840x2160@30 / 384
 
 ---
 
+<details><summary>更多历史实机测评（19 家）</summary>
+
 **[YifenCloud一分](https://to.iix.im/yf01)**  
 2026-11-28 · 首次  
 Speedtest 102 / 103 Mbps；延迟 364ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 30.0s；IPPure 57%  
 [实机测评](https://vpspo.net/airports/5a0c7dcb36b5362b67f6b5060962045e/latest/) · [历史测评](https://vpspo.net/airports/5a0c7dcb36b5362b67f6b5060962045e/history/)
 
 ---
-
-<details><summary>更多历史实机测评（18 家）</summary>
 
 **[Taffy塔菲云](https://to.iix.im/vanq01)**  
 2026-11-28 · 首次  
@@ -775,7 +782,7 @@ Speedtest 366.55 / 88.17 Mbps；延迟 97ms；YouTube 3840x2160@30 / 3840x2160@3
 ---
 
 **KenDeJi肯の机机场**  
-[官网入口](https://to.iix.im/kdj01) · ~~实机测评~~ · [Bot测评](https://vpspo.net/introductions/kendeji/)  
+[官网入口](https://to.iix.im/kdj01) · [实机测评](https://vpspo.net/airports/552e7d406ce6f9b58ea2a70e24c434c4/latest/) · [Bot测评](https://vpspo.net/introductions/kendeji/)  
 **💰 套餐：** ¥60/2月起 · ¥40/月100G · 三网精品不限设备  
 **📝 简介：** 已稳定半年的新专线机场，价格适中，真专线  
 **🏷️ 标签：** 周期性套餐 · 专线
@@ -1484,7 +1491,7 @@ TAG 是一家提供高速稳定网络加速服务的平台，主打国际线路�
 
 **[KenDeJi肯の机机场](https://vpspo.net/introductions/kendeji/)**  
 肯の机是一家主打“精品直连、三网优化”的代理机场，定位偏中高端，主要面向对速度、晚高峰稳定性、流媒体和 AI 服务访问质量要求较高的用户。公开资料显示，它目前主要采用 CN2 GIA（电信）+ 9929/10099（联…  
-
+[实机测评](https://vpspo.net/airports/552e7d406ce6f9b58ea2a70e24c434c4/latest/)
 专线系列
 
 ---
@@ -1955,7 +1962,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-12**：同步 VPSPO 正式公开数据（46 条推荐 / 30 家实机测评 / 49 条新闻）
+- **2026-12-12**：同步 VPSPO 正式公开数据（46 条推荐 / 31 家实机测评 / 49 条新闻）
 
 </details>
 
