@@ -16,7 +16,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 - 🌐 **正式测评网站**：[https://vpspo.net/](https://vpspo.net/)
 - 🧭 **永久官方导航**：[https://vpspo.com/](https://vpspo.com/)
-- 📈 **公开数据统计**：共 **46** 条推荐记录（**45** 家独立机场）｜**31** 家实机测评｜**51** 条正式新闻｜**86** 篇机场介绍
+- 📈 **公开数据统计**：共 **46** 条推荐记录（**45** 家独立机场）｜**32** 家实机测评｜**51** 条正式新闻｜**86** 篇机场介绍
 - 🕒 **最后一次真实公开内容更新**：`2026-12-12`
 
 <a id="快速导航"></a>
@@ -108,6 +108,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 机场 | 测评日期 | 核心测评摘要 | 完整报告 |
 |---|---|---|---|
+| [YtooVPN歪兔专线](https://to.iix.im/yt01) | 2026-12-12（首次） | Speedtest 未取得 / 未取得 Mbps；延迟 125ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 90% | [查看报告](https://vpspo.net/airports/b89d69be5f7236b78267bd545e398c6f/latest/) |
 | [GugaCloud咕嘎云(奈云)](https://to.iix.im/gu01) | 2026-12-12（复测） | Speedtest 310 / 115 Mbps；延迟 102ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 10.9s；IPPure 45% | [查看报告](https://vpspo.net/airports/26ca312dccd9826992d1587d366a84f4/latest/) |
 | [KenDeJi肯の机](https://to.iix.im/kdj01) | 2026-12-12（复测） | Speedtest 173 / 23.2 Mbps；延迟 107ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 14.7s；IPPure 77% | [查看报告](https://vpspo.net/airports/552e7d406ce6f9b58ea2a70e24c434c4/latest/) |
 | [FlyRoute航线网络](https://to.iix.im/fr01) | 2026-12-12（复测） | Speedtest 343 / 112 Mbps；延迟 64ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 12.4s；IPPure 39% | [查看报告](https://vpspo.net/airports/5aecdb4ee245677c59c0a8ec5b9c09c4/latest/) |
@@ -119,12 +120,12 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | [YiYun逸云](https://to.iix.im/yi01) | 2026-12-06（首次） | Speedtest 28.9 / 98.4 Mbps；延迟 431ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 20% | [查看报告](https://vpspo.net/airports/19a3bf8bab9c365fe66b8eaf72a93f45/latest/) |
 | [NianYun念云](https://to.iix.im/xny01) | 2026-12-06（首次） | Speedtest 126 / 127 Mbps；延迟 58ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 64% | [查看报告](https://vpspo.net/airports/ba7f74d5f273313de0eab73df6a09add/latest/) |
 | [FlowerCloud花云](https://to.iix.im/fc01) | 2026-12-04（首次） | Speedtest 382 / 170 Mbps；延迟 146ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 84% | [查看报告](https://vpspo.net/airports/5f2507c92a92ad74a3066884a9c29623/latest/) |
-| [M78星云](https://to.iix.im/xy03) | 2026-12-03（首次） | Speedtest 82.8 / 205 Mbps；延迟 —；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 89% | [查看报告](https://vpspo.net/airports/6bf8efe7118dc7464f710176a4824e56/latest/) |
 
-<details><summary>展开更多历史实机测评（共 19 家，或查看完整 <a href="reviews.md">reviews.md</a>）</summary>
+<details><summary>展开更多历史实机测评（共 20 家，或查看完整 <a href="reviews.md">reviews.md</a>）</summary>
 
 | 机场 | 测评日期 | 核心测评摘要 | 完整报告 |
 |---|---|---|---|
+| [M78星云](https://to.iix.im/xy03) | 2026-12-03（首次） | Speedtest 82.8 / 205 Mbps；延迟 —；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 89% | [查看报告](https://vpspo.net/airports/6bf8efe7118dc7464f710176a4824e56/latest/) |
 | [NiceCloud耐思云](https://to.iix.im/nc03) | 2026-12-02（复测） | Speedtest 未取得 / 未取得 Mbps；延迟 116ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 60% | [查看报告](https://vpspo.net/airports/873a7a54059f1c882bf5c04a06b4ef0e/latest/) |
 | [YifenCloud一分](https://to.iix.im/yf01) | 2026-11-28（首次） | Speedtest 102 / 103 Mbps；延迟 364ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 30.0s；IPPure 57% | [查看报告](https://vpspo.net/airports/5a0c7dcb36b5362b67f6b5060962045e/latest/) |
 | [Taffy塔菲云](https://to.iix.im/vanq01) | 2026-11-28（首次） | Speedtest 未取得 / 未取得 Mbps；延迟 226ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 23.7s；IPPure 33% | [查看报告](https://vpspo.net/airports/8e1ae303101c462f8e8baed2e378644f/latest/) |
@@ -168,7 +169,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | [GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/) | 年付¥168(约¥14/月168G) · 不限速 · 不限时 | 自有机房，部分专线，cn2、cug和cmi的线路，50+节点，年付可做到14元/月<br>标签：周期性套餐 · 不限时套餐 · 专线 | 7.0折 `2026DOUBLE12` 🟢 剩5天<br>8.5折 `2026DOUBLE12BASIC` 🟢 剩5天 | [官网入口](https://to.iix.im/gu01) · [实机测评](https://vpspo.net/airports/26ca312dccd9826992d1587d366a84f4/latest/) · [Bot测评](https://vpspo.net/introductions/guga/) |
 | [XSUS十八线小机场](https://vpspo.net/introductions/xsus/) | ¥12/月168G起 · IEPL¥52/季 · 不限时 | 老牌机场，稳定性很好，什么套餐都有，推荐不想折腾的用户<br>标签：周期性套餐 · 不限时套餐 · 专线 | — | [官网入口](https://to.iix.im/xsus02) · ~~实机测评~~ · [Bot测评](https://vpspo.net/introductions/xsus/) |
 | [CTC机场](https://vpspo.net/introductions/ctc/) | ¥10/月100G起 · 半年付¥35起 · 三网优化专线 | 老牌机场了，有专线，缺点贵<br>标签：周期性套餐 · 专线 | — | [官网入口](https://to.iix.im/ctc03) · ~~实机测评~~ · [Bot测评](https://vpspo.net/introductions/ctc/) |
-| [YtooVPN歪兔专线机场](https://vpspo.net/introductions/ytoo/) | 年付¥98起 · 月付¥36/200G · 千兆IEPL专线 | 老牌机场很火，不好用能退款，应该都听说过，可以试试<br>标签：周期性套餐 · 不限时套餐 · 专线 | — | [官网入口](https://to.iix.im/yt01) · ~~实机测评~~ · [Bot测评](https://vpspo.net/introductions/ytoo/) |
+| [YtooVPN歪兔专线机场](https://vpspo.net/introductions/ytoo/) | 年付¥98起 · 月付¥36/200G · 千兆IEPL专线 | 老牌机场很火，不好用能退款，应该都听说过，可以试试<br>标签：周期性套餐 · 不限时套餐 · 专线 | — | [官网入口](https://to.iix.im/yt01) · [实机测评](https://vpspo.net/airports/b89d69be5f7236b78267bd545e398c6f/latest/) · [Bot测评](https://vpspo.net/introductions/ytoo/) |
 | [SSRdog机场](https://vpspo.net/introductions/ssrdog/) | ¥105/季150G起 · 年付¥368起 · IEPL专线 | 老牌机场了，有专线，缺点贵<br>标签：周期性套餐 · 专线 | — | [官网入口](https://to.iix.im/dog01) · ~~实机测评~~ · [Bot测评](https://vpspo.net/introductions/ssrdog/) |
 | [mcwy rancho牧场物语机场](https://vpspo.net/introductions/mcwy/) | ¥144/季起 · 月¥68/300G · 家宽+Emby | 老牌机场了，有专线，有家宽，缺点贵，比较稳定<br>标签：周期性套餐 · 家宽 · 专线 | — | [官网入口](https://to.iix.im/mcwy04) · ~~实机测评~~ · [Bot测评](https://vpspo.net/introductions/mcwy/) |
 
@@ -410,7 +411,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 仅在真实公开内容发生变化时记录更新，完整历史同步日志见 [CHANGELOG.md](CHANGELOG.md)。
 
-- `2026-12-12`：同步 VPSPO 正式公开数据（46 条推荐 / 31 家实机测评 / 51 条新闻 / 86 篇介绍）。
+- `2026-12-12`：同步 VPSPO 正式公开数据（46 条推荐 / 32 家实机测评 / 51 条新闻 / 86 篇介绍）。
 
 [↑ 返回目录](#快速导航)
 

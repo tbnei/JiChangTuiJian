@@ -6,7 +6,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-46 条推荐 · 45 家机场 · 31 家实机测评 · 51 条新闻  
+46 条推荐 · 45 家机场 · 32 家实机测评 · 51 条新闻  
 🕒 公开内容更新：`2026-12-12`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -382,6 +382,13 @@ GFW持续干扰，会标记用户的出口国内 IP 进行反向墙，造成服�
 
 ## 📊 最新机场实机测评
 
+**[YtooVPN歪兔专线](https://to.iix.im/yt01)**  
+2026-12-12 · 首次  
+Speedtest 未取得 / 未取得 Mbps；延迟 125ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 90%  
+[实机测评](https://vpspo.net/airports/b89d69be5f7236b78267bd545e398c6f/latest/) · [历史测评](https://vpspo.net/airports/b89d69be5f7236b78267bd545e398c6f/history/)
+
+---
+
 **[GugaCloud咕嘎云(奈云)](https://to.iix.im/gu01)**  
 2026-12-12 · 复测  
 Speedtest 310 / 115 Mbps；延迟 102ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 10.9s；IPPure 45%  
@@ -459,14 +466,14 @@ Speedtest 382 / 170 Mbps；延迟 146ms；YouTube 3840x2160@30 / 3840x2160@30；
 
 ---
 
+<details><summary>更多历史实机测评（20 家）</summary>
+
 **[M78星云](https://to.iix.im/xy03)**  
 2026-12-03 · 首次  
 Speedtest 82.8 / 205 Mbps；延迟 —；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 89%  
 [实机测评](https://vpspo.net/airports/6bf8efe7118dc7464f710176a4824e56/latest/) · [历史测评](https://vpspo.net/airports/6bf8efe7118dc7464f710176a4824e56/history/)
 
 ---
-
-<details><summary>更多历史实机测评（19 家）</summary>
 
 **[NiceCloud耐思云](https://to.iix.im/nc03)**  
 2026-12-02 · 复测  
@@ -658,7 +665,7 @@ Speedtest 370.69 / 105.88 Mbps；延迟 95ms；YouTube 3840x2160@30 / 3840x2160@
 ---
 
 **YtooVPN歪兔专线机场**  
-[官网入口](https://to.iix.im/yt01) · ~~实机测评~~ · [Bot测评](https://vpspo.net/introductions/ytoo/)  
+[官网入口](https://to.iix.im/yt01) · [实机测评](https://vpspo.net/airports/b89d69be5f7236b78267bd545e398c6f/latest/) · [Bot测评](https://vpspo.net/introductions/ytoo/)  
 **💰 套餐：** 年付¥98起 · 月付¥36/200G · 千兆IEPL专线  
 **📝 简介：** 老牌机场很火，不好用能退款，应该都听说过，可以试试  
 **🏷️ 标签：** 周期性套餐 · 不限时套餐 · 专线
@@ -1398,7 +1405,7 @@ CTC.run 是一家主打性价比与极简体验的翻墙线路提供商。它在
 
 **[YtooVPN歪兔专线机场](https://vpspo.net/introductions/ytoo/)**  
 YToo歪兔是一家主打IEPL专线的网络加速服务，提供多地区节点，适合流媒体、AI工具及跨境访问用。 YToo采用IEPL专线与三入口BGP优化，线路稳定、延迟较低，晚高峰体验平稳；支持Netflix流媒体及ChatG…  
-
+[实机测评](https://vpspo.net/airports/b89d69be5f7236b78267bd545e398c6f/latest/)
 普通系列
 
 ---
@@ -1974,7 +1981,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-12**：同步 VPSPO 正式公开数据（46 条推荐 / 31 家实机测评 / 51 条新闻）
+- **2026-12-12**：同步 VPSPO 正式公开数据（46 条推荐 / 32 家实机测评 / 51 条新闻）
 
 </details>
 

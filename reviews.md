@@ -1,9 +1,10 @@
 # 实机测评与历史报告索引
 
-共 **31** 家已完成实机测评的机场（最新测评日期 `2026-12-12`）。返回 [README.md](README.md)。
+共 **32** 家已完成实机测评的机场（最新测评日期 `2026-12-12`）。返回 [README.md](README.md)。
 
 | 机场 | 类型 | 测评日期 | 报告数 | 核心测评摘要 | 完整报告 |
 |---|---|---|---|---|---|
+| [YtooVPN歪兔专线](https://to.iix.im/yt01) | 首次 | 2026-12-12 | 1 | Speedtest 未取得 / 未取得 Mbps；延迟 125ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 90% | [最新报告](https://vpspo.net/airports/b89d69be5f7236b78267bd545e398c6f/latest/) · [历史](https://vpspo.net/airports/b89d69be5f7236b78267bd545e398c6f/history/) |
 | [GugaCloud咕嘎云(奈云)](https://to.iix.im/gu01) | 复测 | 2026-12-12 | 4 | Speedtest 310 / 115 Mbps；延迟 102ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 10.9s；IPPure 45% | [最新报告](https://vpspo.net/airports/26ca312dccd9826992d1587d366a84f4/latest/) · [历史](https://vpspo.net/airports/26ca312dccd9826992d1587d366a84f4/history/) |
 | [KenDeJi肯の机](https://to.iix.im/kdj01) | 复测 | 2026-12-12 | 2 | Speedtest 173 / 23.2 Mbps；延迟 107ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 14.7s；IPPure 77% | [最新报告](https://vpspo.net/airports/552e7d406ce6f9b58ea2a70e24c434c4/latest/) · [历史](https://vpspo.net/airports/552e7d406ce6f9b58ea2a70e24c434c4/history/) |
 | [FlyRoute航线网络](https://to.iix.im/fr01) | 复测 | 2026-12-12 | 4 | Speedtest 343 / 112 Mbps；延迟 64ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 12.4s；IPPure 39% | [最新报告](https://vpspo.net/airports/5aecdb4ee245677c59c0a8ec5b9c09c4/latest/) · [历史](https://vpspo.net/airports/5aecdb4ee245677c59c0a8ec5b9c09c4/history/) |
