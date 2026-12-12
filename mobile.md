@@ -372,7 +372,7 @@ GFW持续干扰，会标记用户的出口国内 IP 进行反向墙，造成服�
 
 **[FlyRoute航线网络](https://to.iix.im/fr01)**  
 2026-12-12 · 复测  
-Speedtest 343 / 112 Mbps；延迟 64ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 39%  
+Speedtest 343 / 112 Mbps；延迟 64ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 12.4s；IPPure 39%  
 [实机测评](https://vpspo.net/airports/5aecdb4ee245677c59c0a8ec5b9c09c4/latest/) · [历史测评](https://vpspo.net/airports/5aecdb4ee245677c59c0a8ec5b9c09c4/history/)
 
 ---
