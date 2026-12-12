@@ -1,10 +1,11 @@
 # 机场新闻完整历史索引
 
-共 **49** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
+共 **50** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
 | 2026-12-12 | [NIVA Network机场](https://vpspo.net/introductions/niva/) | [网络质量下降及未来发展说明](https://vpspo.net/news/#news-20261212-niva-network-quality-future)<br>NIVA｜关于近期网络质量及未来发展的说明 近期，NIVA 部分普通节点的网络质量出现明显下降，尤其是移动、联通用户在晚高峰时段的使用体验。 移动跨境连接出现阶段性阻断及严重降速… |
+| 2026-12-12 | [Mitce机场](https://vpspo.net/introductions/mitce/) | [2.0版本进入最后收尾，即将正式发布](https://vpspo.net/news/#news-20261212-mitce-v2-coming-soon)<br>朋友们，大家好： 非常抱歉，这段时间给大家带来了不好的使用体验。因为遇到了一些客观的不可抗力因素，我们被迫经历了一段艰难的调整期。 好在最艰难的时刻马上就要过去了。目前我们的 2.… |
 | 2026-12-11 | [OKyun(OK云)机场](https://vpspo.net/introductions/ok/) | [苹果共享ID难保可用，建议自注册外区ID](https://vpspo.net/news/#news-20261211-ok-apple-id-notice)<br>近日因Apple增强了对AppleID共享的检测力度，本站提供的共享ID无法保证持续可用，您可通过自行注册外区ID以解决该问题，注册时手机可通过其他设备局域网共享代理以实现全局代理… |
 | 2026-12-11 | [NianYun念云机场](https://vpspo.net/introductions/nianyun/) | [双12月付季付8.6折至25日晚](https://vpspo.net/news/#news-20261211-nianyun-double12-discount)<br>双12提前开了，不等明天了🤓 优惠码：1212 小而美、恰到好、大满足、大满足Pro，月付和季付都打8.6折。 活动到12月25号晚上，买的时候记得填码，别付完了才想起来（发工单也… |
 | 2026-12-11 | [FlyRoute航线网络机场](https://vpspo.net/introductions/FlyRoute/) | [新增机场官网入口与介绍文章](https://vpspo.net/news/#news-20261211-flyroute-official-directory-added)<br>本站新增收录 FlyRoute航线网络机场官网入口及介绍文章。 官网域名：fryun.net 点击官网入口使用本站维护的短链。 本条为本站收录动态，日期采用本次预览录入日期。 |

@@ -6,7 +6,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-46 条推荐 · 45 家机场 · 31 家实机测评 · 49 条新闻  
+46 条推荐 · 45 家机场 · 31 家实机测评 · 50 条新闻  
 🕒 公开内容更新：`2026-12-12`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -72,6 +72,12 @@ NIVA｜关于近期网络质量及未来发展的说明 近期，NIVA 部分普�
 
 ---
 
+**[Mitce机场](https://vpspo.net/introductions/mitce/)** · 2026-12-12  
+[2.0版本进入最后收尾，即将正式发布](https://vpspo.net/news/#news-20261212-mitce-v2-coming-soon)  
+朋友们，大家好： 非常抱歉，这段时间给大家带来了不好的使用体验。因为遇到了一些客观的不可抗力因素，我们被迫经历了一段艰难的调整期。 好在最艰难的时刻马上就要过去了。目前我们的 2.…
+
+---
+
 **[OKyun(OK云)机场](https://vpspo.net/introductions/ok/)** · 2026-12-11  
 [苹果共享ID难保可用，建议自注册外区ID](https://vpspo.net/news/#news-20261211-ok-apple-id-notice)  
 近日因Apple增强了对AppleID共享的检测力度，本站提供的共享ID无法保证持续可用，您可通过自行注册外区ID以解决该问题，注册时手机可通过其他设备局域网共享代理以实现全局代理…
@@ -120,13 +126,13 @@ taffy官网域名调整 国内直连官网：taffy.wanwan.eu.cc 海外官网：v
 
 ---
 
+<details><summary>更多历史新闻（40 条）</summary>
+
 **[SpiderVenomous毒蜘蛛机场](https://vpspo.net/introductions/duzhizhu/)** · 2026-12-09  
 [9折优惠码66F88，12.31到期](https://vpspo.net/news/#news-20261209-duzhizhu-coupon)  
 9折优惠，优惠码：66F88，截止日期：2026 年 12 月 31 日。
 
 ---
-
-<details><summary>更多历史新闻（39 条）</summary>
 
 **[DengTa灯塔加速器机场](https://vpspo.net/introductions/dengta/)** · 2026-12-09  
 [解除学术网站.gov域名访问限制](https://vpspo.net/news/#news-20261209-dengta-gov-access-unlocked)  
@@ -1962,7 +1968,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-12**：同步 VPSPO 正式公开数据（46 条推荐 / 31 家实机测评 / 49 条新闻）
+- **2026-12-12**：同步 VPSPO 正式公开数据（46 条推荐 / 31 家实机测评 / 50 条新闻）
 
 </details>
 
