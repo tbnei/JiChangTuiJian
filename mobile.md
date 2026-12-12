@@ -6,7 +6,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-46 条推荐 · 45 家机场 · 31 家实机测评 · 50 条新闻  
+46 条推荐 · 45 家机场 · 31 家实机测评 · 51 条新闻  
 🕒 公开内容更新：`2026-12-12`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -78,6 +78,12 @@ NIVA｜关于近期网络质量及未来发展的说明 近期，NIVA 部分普�
 
 ---
 
+**[GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/)** · 2026-12-12  
+[联通主线路故障，受影响流量已切至备用线路](https://vpspo.net/news/#news-20261212-guga-cug-failover)  
+尊敬的用户： 接上游运营商中国联通（CUG）通知，由于部分网络设备出现异常，与网管系统失去连接，导致主线路服务受到影响。目前联通工程师正在联合总部进行紧急处理及路由调整。 为尽可能…
+
+---
+
 **[OKyun(OK云)机场](https://vpspo.net/introductions/ok/)** · 2026-12-11  
 [苹果共享ID难保可用，建议自注册外区ID](https://vpspo.net/news/#news-20261211-ok-apple-id-notice)  
 近日因Apple增强了对AppleID共享的检测力度，本站提供的共享ID无法保证持续可用，您可通过自行注册外区ID以解决该问题，注册时手机可通过其他设备局域网共享代理以实现全局代理…
@@ -120,13 +126,13 @@ taffy官网域名调整 国内直连官网：taffy.wanwan.eu.cc 海外官网：v
 
 ---
 
+<details><summary>更多历史新闻（41 条）</summary>
+
 **[YifenCloud一分机场](https://vpspo.net/introductions/yifen/)** · 2026-12-09  
 [补充新加坡节点，AWS日本三倍扩容](https://vpspo.net/news/#news-20261209-yifen-sg-jp-upgrade)  
 📢优化升级公告 1、补充了新加坡节点，新加坡专线供移动用户使用，新加坡三网供电信用户使用；联通用户请使用 AWS 日本节点。 2、AWS日本三倍扩容，优化了节点延时表现。 ⚠️注意…
 
 ---
-
-<details><summary>更多历史新闻（40 条）</summary>
 
 **[SpiderVenomous毒蜘蛛机场](https://vpspo.net/introductions/duzhizhu/)** · 2026-12-09  
 [9折优惠码66F88，12.31到期](https://vpspo.net/news/#news-20261209-duzhizhu-coupon)  
@@ -1968,7 +1974,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-12**：同步 VPSPO 正式公开数据（46 条推荐 / 31 家实机测评 / 50 条新闻）
+- **2026-12-12**：同步 VPSPO 正式公开数据（46 条推荐 / 31 家实机测评 / 51 条新闻）
 
 </details>
 
