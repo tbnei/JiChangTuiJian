@@ -371,7 +371,7 @@ GFW持续干扰，会标记用户的出口国内 IP 进行反向墙，造成服�
 ## 📊 最新机场实机测评
 
 **[KenDeJi肯の机](https://to.iix.im/kdj01)**  
-2026-12-12 · 首次  
+2026-12-12 · 复测  
 Speedtest 173 / 23.2 Mbps；延迟 107ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 14.7s；IPPure 77%  
 [实机测评](https://vpspo.net/airports/552e7d406ce6f9b58ea2a70e24c434c4/latest/) · [历史测评](https://vpspo.net/airports/552e7d406ce6f9b58ea2a70e24c434c4/history/)
 
