@@ -108,6 +108,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 机场 | 测评日期 | 核心测评摘要 | 完整报告 |
 |---|---|---|---|
+| [GugaCloud咕嘎云(奈云)](https://to.iix.im/gu01) | 2026-12-12（复测） | Speedtest 310 / 115 Mbps；延迟 102ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 10.9s；IPPure 45% | [查看报告](https://vpspo.net/airports/26ca312dccd9826992d1587d366a84f4/latest/) |
 | [KenDeJi肯の机](https://to.iix.im/kdj01) | 2026-12-12（复测） | Speedtest 173 / 23.2 Mbps；延迟 107ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 14.7s；IPPure 77% | [查看报告](https://vpspo.net/airports/552e7d406ce6f9b58ea2a70e24c434c4/latest/) |
 | [FlyRoute航线网络](https://to.iix.im/fr01) | 2026-12-12（复测） | Speedtest 343 / 112 Mbps；延迟 64ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 12.4s；IPPure 39% | [查看报告](https://vpspo.net/airports/5aecdb4ee245677c59c0a8ec5b9c09c4/latest/) |
 | [YangFanCloud扬帆云](https://to.iix.im/yang01) | 2026-12-08（首次） | Speedtest 12.58 / 38.51 Mbps；延迟 62ms；YouTube 失败；ChatGPT 未完成；IPPure 88% | [查看报告](https://vpspo.net/airports/5b117427bbc7024c2a9a5fc922a2de0c/latest/) |
@@ -119,12 +120,12 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | [NianYun念云](https://to.iix.im/xny01) | 2026-12-06（首次） | Speedtest 126 / 127 Mbps；延迟 58ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 64% | [查看报告](https://vpspo.net/airports/ba7f74d5f273313de0eab73df6a09add/latest/) |
 | [FlowerCloud花云](https://to.iix.im/fc01) | 2026-12-04（首次） | Speedtest 382 / 170 Mbps；延迟 146ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 84% | [查看报告](https://vpspo.net/airports/5f2507c92a92ad74a3066884a9c29623/latest/) |
 | [M78星云](https://to.iix.im/xy03) | 2026-12-03（首次） | Speedtest 82.8 / 205 Mbps；延迟 —；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 89% | [查看报告](https://vpspo.net/airports/6bf8efe7118dc7464f710176a4824e56/latest/) |
-| [NiceCloud耐思云](https://to.iix.im/nc03) | 2026-12-02（复测） | Speedtest 未取得 / 未取得 Mbps；延迟 116ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 60% | [查看报告](https://vpspo.net/airports/873a7a54059f1c882bf5c04a06b4ef0e/latest/) |
 
 <details><summary>展开更多历史实机测评（共 19 家，或查看完整 <a href="reviews.md">reviews.md</a>）</summary>
 
 | 机场 | 测评日期 | 核心测评摘要 | 完整报告 |
 |---|---|---|---|
+| [NiceCloud耐思云](https://to.iix.im/nc03) | 2026-12-02（复测） | Speedtest 未取得 / 未取得 Mbps；延迟 116ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 60% | [查看报告](https://vpspo.net/airports/873a7a54059f1c882bf5c04a06b4ef0e/latest/) |
 | [YifenCloud一分](https://to.iix.im/yf01) | 2026-11-28（首次） | Speedtest 102 / 103 Mbps；延迟 364ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 30.0s；IPPure 57% | [查看报告](https://vpspo.net/airports/5a0c7dcb36b5362b67f6b5060962045e/latest/) |
 | [Taffy塔菲云](https://to.iix.im/vanq01) | 2026-11-28（首次） | Speedtest 未取得 / 未取得 Mbps；延迟 226ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 23.7s；IPPure 33% | [查看报告](https://vpspo.net/airports/8e1ae303101c462f8e8baed2e378644f/latest/) |
 | [EdNovas云](https://to.iix.im/ed01) | 2026-11-28（首次） | Speedtest 339 / 52.1 Mbps；延迟 61ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 19.1s；IPPure 52% | [查看报告](https://vpspo.net/airports/1514b53556cd2df59837821edd731d2b/latest/) |
@@ -143,7 +144,6 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | [DoroCloud](https://to.iix.im/doro01) | 2026-11-22（复测） | Speedtest 214 / 160 Mbps；延迟 100ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 19.9s；IPPure 7% | [查看报告](https://vpspo.net/airports/d86e85fc27bf9fc221e331a79ed518e7/latest/) |
 | [bygcloud白月光专线](https://to.iix.im/byg02) | 2026-11-21（复测） | Speedtest 12.89 / 48.25 Mbps；延迟 97ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 86% | [查看报告](https://vpspo.net/airports/51ea2a9edd5623e565e12f962b36326f/latest/) |
 | [ChuiXueCloud吹雪云](https://to.iix.im/cx01) | 2026-11-13（复测） | Speedtest 370.69 / 105.88 Mbps；延迟 95ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 28.6s；IPPure 43% | [查看报告](https://vpspo.net/airports/31e2e637f01f1b465d023e476cb94c45/latest/) |
-| [GugaCloud咕嘎云(奈云)](https://to.iix.im/gu01) | 2026-11-12（复测） | Speedtest 366.55 / 88.17 Mbps；延迟 97ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 101.7s；IPPure 47% | [查看报告](https://vpspo.net/airports/26ca312dccd9826992d1587d366a84f4/latest/) |
 
 </details>
 
