@@ -1,9 +1,10 @@
 # 机场新闻完整历史索引
 
-共 **53** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
+共 **54** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-13 | [Qcloud(Ping)机场](https://vpspo.net/introductions/qcloud/) | [QCloud接手运营，换新官网不限时翻倍](https://vpspo.net/news/#news-20261213-qcloud-handover-unlimited-update)<br>Ping Network 运营交接及不限时套餐更新公告 尊敬的用户，您好： Ping Network 现已由 Q Cloud 团队接手运营。Q Cloud 运营团队全员均常驻马来亚… |
 | 2026-12-13 | [NianYun念云机场](https://vpspo.net/introductions/nianyun/) | [港台日新美五区扩容，香港4暂缓上线](https://vpspo.net/news/#news-20261213-nianyun-node-expansion)<br>正在扩容： 🇭🇰香港 状态：✅ 🇹🇼台湾 状态：✅ 🇯🇵日本 状态：✅ 🇸🇬新加坡 状态：✅ 🇺🇸美国 状态：✅ 预计扩充节点与尝试优化部分连接 GPT 6.3 ASTRAS 更新… |
 | 2026-12-13 | [GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/) | [联通国际骨干故障已通过路由调整恢复](https://vpspo.net/news/#news-20261213-guga-cug-recovery)<br>【咕嘎云 GUGA Cloud】网络故障恢复公告 尊敬的用户： 针对 12 月 12 日发生的网络异常事件，中国联通（CUG）已正式确认，本次故障由其国际骨干网络中断引起，导致相关… |
 | 2026-12-12 | [NIVA Network机场](https://vpspo.net/introductions/niva/) | [网络质量下降及未来发展说明](https://vpspo.net/news/#news-20261212-niva-network-quality-future)<br>NIVA｜关于近期网络质量及未来发展的说明 近期，NIVA 部分普通节点的网络质量出现明显下降，尤其是移动、联通用户在晚高峰时段的使用体验。 移动跨境连接出现阶段性阻断及严重降速… |
@@ -36,7 +37,7 @@
 | 2026-12-05 | [GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/) | [新增10个3.5倍IEPL节点](https://vpspo.net/news/#news-20261205-guga-iepl-nodes)<br>3.5 倍 IEPL 专线节点上线通知 我们已上线 3.5 倍 IEPL 节点，覆盖香港、日本、新加坡、台湾和美国 5 个地区，每个地区 2 个节点，共 10 个节点。 上线节点与… |
 | 2026-12-04 | [EdNovas云机场](https://vpspo.net/introductions/ednovas/) | [新增5个加拿大Telus家宽节点](https://vpspo.net/news/#news-20261204-ednovas-telus-nodes)<br>新上加拿大Telus家宽节点X5（5个不同IP的） 需要更新订阅获取，仅限权宜/拮据及以上套餐有。目前是测试阶段，看下效果怎么样，后期可能持续上新法国和美国的同样的高质量家宽IP节… |
 | 2026-12-04 | [DengTa灯塔加速器机场](https://vpspo.net/introductions/dengta/) | [洛杉矶和东京家宽节点扩容](https://vpspo.net/news/#news-20261204-dengta-residential-expansion)<br>【线路扩容通知】 近期我们上线了美国家宽节点，和部分日本家宽节点 广受大家好评 每一个家宽节点，我们为了保证大家的体验和IP纯净度，我们实行容量限制策略，每一个节点最多连接20用户… |
-| 2026-12-03 | [PingNetwork机场](https://vpspo.net/introductions/ping/) | [服务已恢复，补偿100G和10天](https://vpspo.net/news/#news-20261203-ping-service-restored)<br>维护通知 近日，上游服务商质量明显裂化，我们将着手更换上游服务商，预计将于20分钟后开始切割入口路由，预计将有数秒的抖动，更换完成后将会给予所有今日受此事件影响的用户补偿。 Pin… |
+| 2026-12-03 | [Qcloud(Ping)机场](https://vpspo.net/introductions/qcloud/) | [服务已恢复，补偿100G和10天](https://vpspo.net/news/#news-20261203-ping-service-restored)<br>维护通知 近日，上游服务商质量明显裂化，我们将着手更换上游服务商，预计将于20分钟后开始切割入口路由，预计将有数秒的抖动，更换完成后将会给予所有今日受此事件影响的用户补偿。 Pin… |
 | 2026-12-03 | [KenDeJi肯の机机场](https://vpspo.net/introductions/kendeji/) | [入口切换完成，七天补偿生效，建议更新订阅](https://vpspo.net/news/#news-20261203-kendeji-service-restored-compensation)<br>经过一段时间的稳定观察，目前我们的服务调整已全部就绪。现将最新进展及后续使用注意事项同步如下： 一、入口切换完成 所有入口现已全面替换并稳定运行在预期的主力入口上，前期波动已得到妥… |
 | 2026-12-02 | [Taffy塔菲云机场](https://vpspo.net/introductions/taffy/) | [台湾实验节点恢复上架，多地扩容优化线路](https://vpspo.net/news/#news-20261202-taffy-network-optimization)<br>已恢复上架实验性TW🇹🇼 已对🇺🇸Dmit美区增设多台机器应对负载，带宽最低冗余20gbps。 已对🇩🇪Gomami德区增设一台，带宽冗余10gbps。 已对🇭🇰HK港区做出必要改… |
 | 2026-12-02 | [NiuNiu牛牛机场](https://vpspo.net/introductions/niuniu/) | [CF优选可按运营商选入口，适配Surge](https://vpspo.net/news/#news-20261202-niuniu-cf-entry-surge-support)<br>🚀 大牛牛机场｜CF 优选入口与 Surge 支持 CF 优选节点可按运营商选择入口。订阅地址末尾加一个参数后更新： • 电信 isp=ct → 172.**.**.** • 移动… |
@@ -53,7 +54,7 @@
 | 2026-11-28 | [EdNovas云机场](https://vpspo.net/introductions/ednovas/) | [影视网站更新主题搜片功能并重构电视端体验](https://vpspo.net/news/#news-20261128-ednovas-video-update)<br>正经视频网站 ednovas.video 大更新，添加了多套主题，添加了白天黑夜模式，添加了评论功能，添加了追剧日历，添加了短剧功能，添加了AI文字/图片搜片功能，添加了语言搜索功… |
 | 2026-11-27 | [GouGouCloud狗狗加速机场](https://vpspo.net/introductions/gougou/) | [官方称遭干扰，建议换网重启并筛选节点](https://vpspo.net/news/#news-20261127-gougou-connectivity-guidance)<br>GFW持续干扰，会标记用户的出口国内 IP 进行反向墙，造成服务不稳定的假象；解决方法： 1.请换个网络环境试一下（切换电信、联通、移动 WiFi 热点等方式） 2.重启光猫和路由… |
 | 2026-11-25 | [Taffy塔菲云机场](https://vpspo.net/introductions/taffy/) | [黑五指定套餐七折，两款限量套餐各十席](https://vpspo.net/news/#news-20261125-taffy-black-friday-offers)<br>❤️taffy云·黑五来袭【11.25-28】 各位股东们，总裁们晚上好！ 本来想了很多要与大家说的话，但是落笔又不知该如何表达了 一路走来，也感谢站内会员用户的支持与affman… |
-| 2026-11-25 | [PingNetwork机场](https://vpspo.net/introductions/ping/) | [启用全新官网域名，账号套餐及订阅不受影响](https://vpspo.net/news/#news-20261125-ping-official-domain-change)<br>关于 PingNetwork 官网域名变更的通知 尊敬的 PingNetwork 用户： 为进一步保障官网访问的稳定性与用户体验，PingNetwork 现已正式启用全新官网域名：… |
+| 2026-11-25 | [Qcloud(Ping)机场](https://vpspo.net/introductions/qcloud/) | [启用全新官网域名，账号套餐及订阅不受影响](https://vpspo.net/news/#news-20261125-ping-official-domain-change)<br>关于 PingNetwork 官网域名变更的通知 尊敬的 PingNetwork 用户： 为进一步保障官网访问的稳定性与用户体验，PingNetwork 现已正式启用全新官网域名：… |
 | 2026-11-25 | [NowHere机场](https://vpspo.net/introductions/nowhere/) | [旧址访问异常启用新域名，账号订阅不受影响](https://vpspo.net/news/#news-20261125-nowhere-official-domain-change)<br>关于启用新用户官网域名的通知 各位 Nowhere Network 用户： 近期旧官网地址在部分地区和网络环境下无法正常访问。为保障大家正常登录与使用，我们已启用全新官网地址： 最… |
 | 2026-11-20 | [pikayun皮卡云机场](https://vpspo.net/introductions/pikayun/) | [服务已恢复，所有用户已获三天时长补偿](https://vpspo.net/news/#news-20261120-pikayun-service-compensation)<br>每个用户已补偿3天时长，最近有点不稳定，恢复了。继续冲 皮卡云 |
 | 2026-11-20 | [NIVA Network机场](https://vpspo.net/introductions/niva/) | [联通国际线路异常，美国及经美中转节点受扰](https://vpspo.net/news/#news-20261120-niva-unicom-international-outage)<br>⚠️ NIVA 网络故障公告｜中国联通国际线路异常 中国联通承载美国与中国大陆之间流量的 AS4837、AS9929 路径出现异常。根据上游状态通报，部分 AS4837 路径因海缆… |

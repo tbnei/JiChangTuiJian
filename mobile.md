@@ -6,7 +6,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-46 条推荐 · 45 家机场 · 32 家实机测评 · 53 条新闻  
+46 条推荐 · 45 家机场 · 32 家实机测评 · 54 条新闻  
 🕒 公开内容更新：`2026-12-13`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -66,6 +66,12 @@
 
 ## 📰 最新机场新闻
 
+**[Qcloud(Ping)机场](https://vpspo.net/introductions/qcloud/)** · 2026-12-13  
+[QCloud接手运营，换新官网不限时翻倍](https://vpspo.net/news/#news-20261213-qcloud-handover-unlimited-update)  
+Ping Network 运营交接及不限时套餐更新公告 尊敬的用户，您好： Ping Network 现已由 Q Cloud 团队接手运营。Q Cloud 运营团队全员均常驻马来亚…
+
+---
+
 **[NianYun念云机场](https://vpspo.net/introductions/nianyun/)** · 2026-12-13  
 [港台日新美五区扩容，香港4暂缓上线](https://vpspo.net/news/#news-20261213-nianyun-node-expansion)  
 正在扩容： 🇭🇰香港 状态：✅ 🇹🇼台湾 状态：✅ 🇯🇵日本 状态：✅ 🇸🇬新加坡 状态：✅ 🇺🇸美国 状态：✅ 预计扩充节点与尝试优化部分连接 GPT 6.3 ASTRAS 更新…
@@ -120,13 +126,13 @@ NIVA｜关于近期网络质量及未来发展的说明 近期，NIVA 部分普�
 
 ---
 
+<details><summary>更多历史新闻（44 条）</summary>
+
 **[Taffy塔菲云机场](https://vpspo.net/introductions/taffy/)** · 2026-12-10  
 [官网域名调整，新增主站taffy.my](https://vpspo.net/news/#news-20261210-taffy-official-domain-taffy-my)  
 taffy官网域名调整 国内直连官网：taffy.wanwan.eu.cc 海外官网：vq.wanwan.biz.id 主站：taffy.my
 
 ---
-
-<details><summary>更多历史新闻（43 条）</summary>
 
 **[LiuLianCloud榴莲云机场](https://vpspo.net/introductions/liulian/)** · 2026-12-10  
 [连接超时排查指南](https://vpspo.net/news/#news-20261210-liulian-connection-timeout-guide)  
@@ -260,7 +266,7 @@ M78星云双十二特别活动！ 一、优惠码 1. 季付 8.5 折优惠码：s
 
 ---
 
-**[PingNetwork机场](https://vpspo.net/introductions/ping/)** · 2026-12-03  
+**[Qcloud(Ping)机场](https://vpspo.net/introductions/qcloud/)** · 2026-12-03  
 [服务已恢复，补偿100G和10天](https://vpspo.net/news/#news-20261203-ping-service-restored)  
 维护通知 近日，上游服务商质量明显裂化，我们将着手更换上游服务商，预计将于20分钟后开始切割入口路由，预计将有数秒的抖动，更换完成后将会给予所有今日受此事件影响的用户补偿。 Pin…
 
@@ -362,7 +368,7 @@ GFW持续干扰，会标记用户的出口国内 IP 进行反向墙，造成服�
 
 ---
 
-**[PingNetwork机场](https://vpspo.net/introductions/ping/)** · 2026-11-25  
+**[Qcloud(Ping)机场](https://vpspo.net/introductions/qcloud/)** · 2026-11-25  
 [启用全新官网域名，账号套餐及订阅不受影响](https://vpspo.net/news/#news-20261125-ping-official-domain-change)  
 关于 PingNetwork 官网域名变更的通知 尊敬的 PingNetwork 用户： 为进一步保障官网访问的稳定性与用户体验，PingNetwork 现已正式启用全新官网域名：…
 
@@ -996,8 +1002,8 @@ Speedtest 370.69 / 105.88 Mbps；延迟 95ms；YouTube 3840x2160@30 / 3840x2160@
 
 ---
 
-**PingNetwork机场**  
-[官网入口](https://to.iix.im/ping01) · ~~实机测评~~ · [Bot测评](https://vpspo.net/introductions/ping/)  
+**Qcloud(Ping)机场**  
+[官网入口](https://to.iix.im/ping01) · ~~实机测评~~ · [Bot测评](https://vpspo.net/introductions/qcloud/)  
 **💰 套餐：** 年付¥19(150G/月) · 永久1T¥68 · 新疆可用  
 **📝 简介：** 要求不高，预算有限的，年付19元  
 **🏷️ 标签：** 周期性套餐 · 不限时套餐
@@ -1327,6 +1333,16 @@ E364E28AMZ5D
 
 来源：[主站机场官网动态](https://vpspo.net/officials/)。官网入口沿用主站维护的短链。
 
+**Qcloud(Ping)机场** · 2026-12-13
+
+QCloud接手运营，换新官网不限时翻倍
+
+展示网址已更新：dashboard.pingnetwork.org → qcloud.click
+
+[qcloud.click](https://to.iix.im/ping01) · [原始公告](https://vpspo.net/news/#news-20261213-qcloud-handover-unlimited-update)
+
+---
+
 **FlyRoute航线网络机场** · 2026-12-11
 
 新增机场官网入口与介绍文章
@@ -1357,11 +1373,11 @@ E364E28AMZ5D
 
 ---
 
-**PingNetwork机场** · 2026-11-25
+**Qcloud(Ping)机场** · 2026-11-25
 
 启用全新官网域名，账号套餐及订阅不受影响
 
-当前展示网址：dashboard.pingnetwork.org
+展示网址已更新：qcloud.click → dashboard.pingnetwork.org
 
 [dashboard.pingnetwork.org](https://to.iix.im/ping01) · [原始公告](https://vpspo.net/news/#news-20261125-ping-official-domain-change)
 
@@ -1660,8 +1676,8 @@ NiuNiu牛牛机场是一家于2022年12月开业的网络加速服务商，主�
 
 ---
 
-**[PingNetwork机场](https://vpspo.net/introductions/ping/)**  
-PingNetwork机场 是一家 2026 年上线的网络加速服务商，主打低价直连线路，采用 VLESS、AnyTLS 等协议，提供年付及一次性流量套餐。整体定位偏轻量与高性价比，适合日常浏览、影音娱乐、文件下载以及作…  
+**[Qcloud(Ping)机场](https://vpspo.net/introductions/qcloud/)**  
+Qcloud(Ping)机场 是一家 2026 年上线的网络加速服务商，主打低价直连线路，采用 VLESS、AnyTLS 等协议，提供年付及一次性流量套餐。整体定位偏轻量与高性价比，适合日常浏览、影音娱乐、文件下载以及…  
 
 成长系列
 
@@ -1993,7 +2009,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-13**：同步 VPSPO 正式公开数据（46 条推荐 / 32 家实机测评 / 53 条新闻）
+- **2026-12-13**：同步 VPSPO 正式公开数据（46 条推荐 / 32 家实机测评 / 54 条新闻）
 
 </details>
 

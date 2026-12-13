@@ -16,7 +16,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 - 🌐 **正式测评网站**：[https://vpspo.net/](https://vpspo.net/)
 - 🧭 **永久官方导航**：[https://vpspo.com/](https://vpspo.com/)
-- 📈 **公开数据统计**：共 **46** 条推荐记录（**45** 家独立机场）｜**32** 家实机测评｜**53** 条正式新闻｜**86** 篇机场介绍
+- 📈 **公开数据统计**：共 **46** 条推荐记录（**45** 家独立机场）｜**32** 家实机测评｜**54** 条正式新闻｜**86** 篇机场介绍
 - 🕒 **最后一次真实公开内容更新**：`2026-12-13`
 
 <a id="快速导航"></a>
@@ -41,6 +41,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-13 | [Qcloud(Ping)机场](https://vpspo.net/introductions/qcloud/) | [QCloud接手运营，换新官网不限时翻倍](https://vpspo.net/news/#news-20261213-qcloud-handover-unlimited-update)<br>Ping Network 运营交接及不限时套餐更新公告 尊敬的用户，您好： Ping Network 现已由 Q Cloud 团队接手运营。Q Cloud 运营团队全员均常驻马来亚… |
 | 2026-12-13 | [NianYun念云机场](https://vpspo.net/introductions/nianyun/) | [港台日新美五区扩容，香港4暂缓上线](https://vpspo.net/news/#news-20261213-nianyun-node-expansion)<br>正在扩容： 🇭🇰香港 状态：✅ 🇹🇼台湾 状态：✅ 🇯🇵日本 状态：✅ 🇸🇬新加坡 状态：✅ 🇺🇸美国 状态：✅ 预计扩充节点与尝试优化部分连接 GPT 6.3 ASTRAS 更新… |
 | 2026-12-13 | [GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/) | [联通国际骨干故障已通过路由调整恢复](https://vpspo.net/news/#news-20261213-guga-cug-recovery)<br>【咕嘎云 GUGA Cloud】网络故障恢复公告 尊敬的用户： 针对 12 月 12 日发生的网络异常事件，中国联通（CUG）已正式确认，本次故障由其国际骨干网络中断引起，导致相关… |
 | 2026-12-12 | [NIVA Network机场](https://vpspo.net/introductions/niva/) | [网络质量下降及未来发展说明](https://vpspo.net/news/#news-20261212-niva-network-quality-future)<br>NIVA｜关于近期网络质量及未来发展的说明 近期，NIVA 部分普通节点的网络质量出现明显下降，尤其是移动、联通用户在晚高峰时段的使用体验。 移动跨境连接出现阶段性阻断及严重降速… |
@@ -50,12 +51,12 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | 2026-12-11 | [NianYun念云机场](https://vpspo.net/introductions/nianyun/) | [双12月付季付8.6折至25日晚](https://vpspo.net/news/#news-20261211-nianyun-double12-discount)<br>双12提前开了，不等明天了🤓 优惠码：1212 小而美、恰到好、大满足、大满足Pro，月付和季付都打8.6折。 活动到12月25号晚上，买的时候记得填码，别付完了才想起来（发工单也… |
 | 2026-12-11 | [FlyRoute航线网络机场](https://vpspo.net/introductions/FlyRoute/) | [新增机场官网入口与介绍文章](https://vpspo.net/news/#news-20261211-flyroute-official-directory-added)<br>本站新增收录 FlyRoute航线网络机场官网入口及介绍文章。 官网域名：fryun.net 点击官网入口使用本站维护的短链。 本条为本站收录动态，日期采用本次预览录入日期。 |
 | 2026-12-11 | [DengTa灯塔加速器机场](https://vpspo.net/introductions/dengta/) | [双十二四档限量优惠，最低7.5折至12日](https://vpspo.net/news/#news-20261211-dengta-double12-offers)<br>【双十二活动福利 🎁】 入门套餐 · 8.0 折 200份： ZK8MCA9HUQAW 轻量套餐 · 8.0 折 100份： M7EGFNXA3DBD VIP套餐 · 7.5 折：… |
-| 2026-12-10 | [Taffy塔菲云机场](https://vpspo.net/introductions/taffy/) | [官网域名调整，新增主站taffy.my](https://vpspo.net/news/#news-20261210-taffy-official-domain-taffy-my)<br>taffy官网域名调整 国内直连官网：taffy.wanwan.eu.cc 海外官网：vq.wanwan.biz.id 主站：taffy.my |
 
-<details><summary>展开更多历史新闻（共 43 条，或查看完整 <a href="news.md">news.md</a>）</summary>
+<details><summary>展开更多历史新闻（共 44 条，或查看完整 <a href="news.md">news.md</a>）</summary>
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-10 | [Taffy塔菲云机场](https://vpspo.net/introductions/taffy/) | [官网域名调整，新增主站taffy.my](https://vpspo.net/news/#news-20261210-taffy-official-domain-taffy-my) — taffy官网域名调整 国内直连官网：taffy.wanwan.eu.cc 海外官网：vq.wanwan.biz.id 主站：taffy.my |
 | 2026-12-10 | [LiuLianCloud榴莲云机场](https://vpspo.net/introductions/liulian/) | [连接超时排查指南](https://vpspo.net/news/#news-20261210-liulian-connection-timeout-guide) — 您好老板，如果您这边遇到连接超时的情况，请按以下步骤逐一排查： 1. 确认网络环境：请确认当前是否处于公司内网或校园网环境中（此类网络通常会限制端口或屏蔽连接，建议切换手机热点测试… |
 | 2026-12-10 | [GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/) | [双十二优惠：常规7折，Basic 85折](https://vpspo.net/news/#news-20261210-guga-double-twelve-offers) — 🎉 2026 双十二限时优惠活动 双十二福利如约而至！为感谢大家一直以来的支持，我们现推出年度双十二限时优惠活动。 🎁 优惠详情 • 常规套餐：全场 7 折 优惠码：2026DOU… |
 | 2026-12-09 | [YifenCloud一分机场](https://vpspo.net/introductions/yifen/) | [补充新加坡节点，AWS日本三倍扩容](https://vpspo.net/news/#news-20261209-yifen-sg-jp-upgrade) — 📢优化升级公告 1、补充了新加坡节点，新加坡专线供移动用户使用，新加坡三网供电信用户使用；联通用户请使用 AWS 日本节点。 2、AWS日本三倍扩容，优化了节点延时表现。 ⚠️注意… |
@@ -78,7 +79,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | 2026-12-05 | [GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/) | [新增10个3.5倍IEPL节点](https://vpspo.net/news/#news-20261205-guga-iepl-nodes) — 3.5 倍 IEPL 专线节点上线通知 我们已上线 3.5 倍 IEPL 节点，覆盖香港、日本、新加坡、台湾和美国 5 个地区，每个地区 2 个节点，共 10 个节点。 上线节点与… |
 | 2026-12-04 | [EdNovas云机场](https://vpspo.net/introductions/ednovas/) | [新增5个加拿大Telus家宽节点](https://vpspo.net/news/#news-20261204-ednovas-telus-nodes) — 新上加拿大Telus家宽节点X5（5个不同IP的） 需要更新订阅获取，仅限权宜/拮据及以上套餐有。目前是测试阶段，看下效果怎么样，后期可能持续上新法国和美国的同样的高质量家宽IP节… |
 | 2026-12-04 | [DengTa灯塔加速器机场](https://vpspo.net/introductions/dengta/) | [洛杉矶和东京家宽节点扩容](https://vpspo.net/news/#news-20261204-dengta-residential-expansion) — 【线路扩容通知】 近期我们上线了美国家宽节点，和部分日本家宽节点 广受大家好评 每一个家宽节点，我们为了保证大家的体验和IP纯净度，我们实行容量限制策略，每一个节点最多连接20用户… |
-| 2026-12-03 | [PingNetwork机场](https://vpspo.net/introductions/ping/) | [服务已恢复，补偿100G和10天](https://vpspo.net/news/#news-20261203-ping-service-restored) — 维护通知 近日，上游服务商质量明显裂化，我们将着手更换上游服务商，预计将于20分钟后开始切割入口路由，预计将有数秒的抖动，更换完成后将会给予所有今日受此事件影响的用户补偿。 Pin… |
+| 2026-12-03 | [Qcloud(Ping)机场](https://vpspo.net/introductions/qcloud/) | [服务已恢复，补偿100G和10天](https://vpspo.net/news/#news-20261203-ping-service-restored) — 维护通知 近日，上游服务商质量明显裂化，我们将着手更换上游服务商，预计将于20分钟后开始切割入口路由，预计将有数秒的抖动，更换完成后将会给予所有今日受此事件影响的用户补偿。 Pin… |
 | 2026-12-03 | [KenDeJi肯の机机场](https://vpspo.net/introductions/kendeji/) | [入口切换完成，七天补偿生效，建议更新订阅](https://vpspo.net/news/#news-20261203-kendeji-service-restored-compensation) — 经过一段时间的稳定观察，目前我们的服务调整已全部就绪。现将最新进展及后续使用注意事项同步如下： 一、入口切换完成 所有入口现已全面替换并稳定运行在预期的主力入口上，前期波动已得到妥… |
 | 2026-12-02 | [Taffy塔菲云机场](https://vpspo.net/introductions/taffy/) | [台湾实验节点恢复上架，多地扩容优化线路](https://vpspo.net/news/#news-20261202-taffy-network-optimization) — 已恢复上架实验性TW🇹🇼 已对🇺🇸Dmit美区增设多台机器应对负载，带宽最低冗余20gbps。 已对🇩🇪Gomami德区增设一台，带宽冗余10gbps。 已对🇭🇰HK港区做出必要改… |
 | 2026-12-02 | [NiuNiu牛牛机场](https://vpspo.net/introductions/niuniu/) | [CF优选可按运营商选入口，适配Surge](https://vpspo.net/news/#news-20261202-niuniu-cf-entry-surge-support) — 🚀 大牛牛机场｜CF 优选入口与 Surge 支持 CF 优选节点可按运营商选择入口。订阅地址末尾加一个参数后更新： • 电信 isp=ct → 172.**.**.** • 移动… |
@@ -95,7 +96,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | 2026-11-28 | [EdNovas云机场](https://vpspo.net/introductions/ednovas/) | [影视网站更新主题搜片功能并重构电视端体验](https://vpspo.net/news/#news-20261128-ednovas-video-update) — 正经视频网站 ednovas.video 大更新，添加了多套主题，添加了白天黑夜模式，添加了评论功能，添加了追剧日历，添加了短剧功能，添加了AI文字/图片搜片功能，添加了语言搜索功… |
 | 2026-11-27 | [GouGouCloud狗狗加速机场](https://vpspo.net/introductions/gougou/) | [官方称遭干扰，建议换网重启并筛选节点](https://vpspo.net/news/#news-20261127-gougou-connectivity-guidance) — GFW持续干扰，会标记用户的出口国内 IP 进行反向墙，造成服务不稳定的假象；解决方法： 1.请换个网络环境试一下（切换电信、联通、移动 WiFi 热点等方式） 2.重启光猫和路由… |
 | 2026-11-25 | [Taffy塔菲云机场](https://vpspo.net/introductions/taffy/) | [黑五指定套餐七折，两款限量套餐各十席](https://vpspo.net/news/#news-20261125-taffy-black-friday-offers) — ❤️taffy云·黑五来袭【11.25-28】 各位股东们，总裁们晚上好！ 本来想了很多要与大家说的话，但是落笔又不知该如何表达了 一路走来，也感谢站内会员用户的支持与affman… |
-| 2026-11-25 | [PingNetwork机场](https://vpspo.net/introductions/ping/) | [启用全新官网域名，账号套餐及订阅不受影响](https://vpspo.net/news/#news-20261125-ping-official-domain-change) — 关于 PingNetwork 官网域名变更的通知 尊敬的 PingNetwork 用户： 为进一步保障官网访问的稳定性与用户体验，PingNetwork 现已正式启用全新官网域名：… |
+| 2026-11-25 | [Qcloud(Ping)机场](https://vpspo.net/introductions/qcloud/) | [启用全新官网域名，账号套餐及订阅不受影响](https://vpspo.net/news/#news-20261125-ping-official-domain-change) — 关于 PingNetwork 官网域名变更的通知 尊敬的 PingNetwork 用户： 为进一步保障官网访问的稳定性与用户体验，PingNetwork 现已正式启用全新官网域名：… |
 | 2026-11-25 | [NowHere机场](https://vpspo.net/introductions/nowhere/) | [旧址访问异常启用新域名，账号订阅不受影响](https://vpspo.net/news/#news-20261125-nowhere-official-domain-change) — 关于启用新用户官网域名的通知 各位 Nowhere Network 用户： 近期旧官网地址在部分地区和网络环境下无法正常访问。为保障大家正常登录与使用，我们已启用全新官网地址： 最… |
 | 2026-11-20 | [pikayun皮卡云机场](https://vpspo.net/introductions/pikayun/) | [服务已恢复，所有用户已获三天时长补偿](https://vpspo.net/news/#news-20261120-pikayun-service-compensation) — 每个用户已补偿3天时长，最近有点不稳定，恢复了。继续冲 皮卡云 |
 | 2026-11-20 | [NIVA Network机场](https://vpspo.net/introductions/niva/) | [联通国际线路异常，美国及经美中转节点受扰](https://vpspo.net/news/#news-20261120-niva-unicom-international-outage) — ⚠️ NIVA 网络故障公告｜中国联通国际线路异常 中国联通承载美国与中国大陆之间流量的 AS4837、AS9929 路径出现异常。根据上游状态通报，部分 AS4837 路径因海缆… |
@@ -251,7 +252,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | [SpiderVenomous毒蜘蛛机场](https://vpspo.net/introductions/duzhizhu/) | ¥9.9/月50G起 · 永久300G¥100 · 新疆可用 | 用量不大的，季付可到10元/月，支持订阅链接和客户端<br>标签：周期性套餐 · 不限时套餐 · 专线 | 9.0折 `66F88` 🟢 剩18天 | [官网入口](https://to.iix.im/yh03) · [实机测评](https://vpspo.net/airports/ea2f6d3d6df71371facbddedff7abae7/latest/) · [Bot测评](https://vpspo.net/introductions/duzhizhu/) |
 | [DengTa灯塔加速器机场](https://vpspo.net/introductions/dengta/) | 注册送4天试用 · 60G~800G专线 · 超量不断网 | 可注册试用，小流量套餐年付可到10元/月，现在支持订阅链接和客户端，客户端很成熟<br>标签：周期性套餐 · 不限时套餐 · 家宽 · 专线 | — | [官网入口](https://to.iix.im/dt01) · [实机测评](https://vpspo.net/airports/63e63f21b920f5cdc2d1e27701b88bc4/latest/) · [Bot测评](https://vpspo.net/introductions/dengta/) |
 | [NiuNiu牛牛机场](https://vpspo.net/introductions/niuniu/) | ¥3.6/月起 · 0.05倍率约200G · 有不限时 | 可注册试用，用量不多的，可3.6元/月，有0.05倍节点<br>标签：周期性套餐 · 不限设备数 | — | [官网入口](https://to.iix.im/nn01) · ~~实机测评~~ · [Bot测评](https://vpspo.net/introductions/niuniu/) |
-| [PingNetwork机场](https://vpspo.net/introductions/ping/) | 年付¥19(150G/月) · 永久1T¥68 · 新疆可用 | 要求不高，预算有限的，年付19元<br>标签：周期性套餐 · 不限时套餐 | — | [官网入口](https://to.iix.im/ping01) · ~~实机测评~~ · [Bot测评](https://vpspo.net/introductions/ping/) |
+| [Qcloud(Ping)机场](https://vpspo.net/introductions/qcloud/) | 年付¥19(150G/月) · 永久1T¥68 · 新疆可用 | 要求不高，预算有限的，年付19元<br>标签：周期性套餐 · 不限时套餐 | — | [官网入口](https://to.iix.im/ping01) · ~~实机测评~~ · [Bot测评](https://vpspo.net/introductions/qcloud/) |
 | [OKyun(OK云)机场](https://vpspo.net/introductions/ok/) | ¥10/月50G起 · 全节点1倍专线 · 全解锁AI | 优先客户端使用，是专线线路。订阅是直连。10元/月<br>标签：周期性套餐 · 不限时套餐 · 不限设备数 · 专线 | — | [官网入口](https://to.iix.im/ok01) · [实机测评](https://vpspo.net/airports/59d0216d1ac761fa58eedc0749c96ddd/latest/) · [Bot测评](https://vpspo.net/introductions/ok/) |
 | [Taffy塔菲云机场](https://vpspo.net/introductions/taffy/) | ¥26/月350G起 · 永久1TB¥266 · 含住宅IP | 注册可试用，新疆可用专线，带家宽，26元/月<br>标签：周期性套餐 · 不限时套餐 · 家宽 · 不限设备数 | — | [官网入口](https://to.iix.im/vanq02) · [实机测评](https://vpspo.net/airports/8e1ae303101c462f8e8baed2e378644f/latest/) · [Bot测评](https://vpspo.net/introductions/taffy/) |
 | [Jeeyio鸡油机场](https://vpspo.net/introductions/jeeyio/) | ¥12/月60G起 · 不限速并发 · AnyTLS | 属于小而美，速度快，12元/月，50+节点，入口多样<br>标签：周期性套餐 · 专线 | — | [官网入口](https://to.iix.im/jy01) · ~~实机测评~~ · [Bot测评](https://vpspo.net/introductions/jeeyio/) |
@@ -306,10 +307,11 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 日期 | 机场 | 官网动态 | 官网入口 | 公告 |
 |---|---|---|---|---|
+| 2026-12-13 | Qcloud(Ping)机场 | QCloud接手运营，换新官网不限时翻倍 | [qcloud.click](https://to.iix.im/ping01) | [原始公告](https://vpspo.net/news/#news-20261213-qcloud-handover-unlimited-update) |
 | 2026-12-11 | FlyRoute航线网络机场 | 新增机场官网入口与介绍文章 | [fryun.net](https://to.iix.im/fr01) | [原始公告](https://vpspo.net/news/#news-20261211-flyroute-official-directory-added) |
 | 2026-12-10 | Taffy塔菲云机场 | 官网域名调整，新增主站taffy.my | [taffy.my](https://to.iix.im/vanq03) | [原始公告](https://vpspo.net/news/#news-20261210-taffy-official-domain-taffy-my) |
 | 2026-12-05 | Taffy塔菲云机场 | 新增国内直连官网，订阅需重新获取 | [taffy.wanwan.eu.cc](https://to.iix.im/vanq02) | [原始公告](https://vpspo.net/news/#news-20261205-taffy-direct-official-site) |
-| 2026-11-25 | PingNetwork机场 | 启用全新官网域名，账号套餐及订阅不受影响 | [dashboard.pingnetwork.org](https://to.iix.im/ping01) | [原始公告](https://vpspo.net/news/#news-20261125-ping-official-domain-change) |
+| 2026-11-25 | Qcloud(Ping)机场 | 启用全新官网域名，账号套餐及订阅不受影响 | [dashboard.pingnetwork.org](https://to.iix.im/ping01) | [原始公告](https://vpspo.net/news/#news-20261125-ping-official-domain-change) |
 | 2026-11-25 | NowHere机场 | 旧址访问异常启用新域名，账号订阅不受影响 | [app.nowhere.best](https://to.iix.im/nw01) | [原始公告](https://vpspo.net/news/#news-20261125-nowhere-official-domain-change) |
 
 <details><summary>展开完整机场介绍索引（共 86 篇）</summary>
@@ -356,7 +358,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | [SpiderVenomous毒蜘蛛机场](https://vpspo.net/introductions/duzhizhu/) | SpiderVenomous 毒蜘蛛VPN是一家2026年上线的网络加速服务商，主打优化直连线路，采用VMess协议，节点覆盖香港、台湾、日本、新加坡、马来西亚及美国等地区。提供月付、季付及不限时流量套餐，支持Netf… |
 | [DengTa灯塔加速器机场](https://vpspo.net/introductions/dengta/) | Dengta（灯塔加速器）是一家主打企业级专线与智能网络加速的服务商，采用BGP及IEPL等优化线路，提供40多个全球节点，覆盖香港、日本、台湾、新加坡及欧美地区。支持Windows、macOS、iOS、Android… |
 | [NiuNiu牛牛机场](https://vpspo.net/introductions/niuniu/) | NiuNiu牛牛机场是一家于2022年12月开业的网络加速服务商，主打国际中转与三网优化BGP线路，节点覆盖香港、台湾、日本、新加坡、美国及多个东南亚国家。提供月付、季付、年付及一次性流量套餐，支持流媒体和AI工具访问… |
-| [PingNetwork机场](https://vpspo.net/introductions/ping/) | PingNetwork机场 是一家 2026 年上线的网络加速服务商，主打低价直连线路，采用 VLESS、AnyTLS 等协议，提供年付及一次性流量套餐。整体定位偏轻量与高性价比，适合日常浏览、影音娱乐、文件下载以及作… |
+| [Qcloud(Ping)机场](https://vpspo.net/introductions/qcloud/) | Qcloud(Ping)机场 是一家 2026 年上线的网络加速服务商，主打低价直连线路，采用 VLESS、AnyTLS 等协议，提供年付及一次性流量套餐。整体定位偏轻量与高性价比，适合日常浏览、影音娱乐、文件下载以及… |
 | [OKyun(OK云)机场](https://vpspo.net/introductions/ok/) | OKyun（OK云）是一家主打高速公网中转与海外中转线路的网络加速服务商，采用 VLESS 协议，提供国内三线入口及海外中转节点。支持 Windows、macOS、Linux、Android 和 iOS 等平台，配备专… |
 | [Taffy塔菲云机场](https://vpspo.net/introductions/taffy/) | Taffy 塔菲云机场是一家于2026年7月24日开业的网络加速服务商，主打海外中转线路，支持VMess、VLESS等协议。提供350GB至1350GB不同流量档位，以及一次性流量包，面向日常上网、流媒体观看、AI工具… |
 | [Jeeyio鸡油机场](https://vpspo.net/introductions/jeeyio/) | Jeeyio（鸡油）是一款面向跨境网络访问需求的代理服务，支持 VLESS、AnyTLS 等协议。整体定位简洁实用，适合日常网页访问、社交媒体、流媒体以及学习办公等场景，为用户提供更顺畅、灵活的海外网络连接体验。 Je… |
@@ -413,7 +415,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 仅在真实公开内容发生变化时记录更新，完整历史同步日志见 [CHANGELOG.md](CHANGELOG.md)。
 
-- `2026-12-13`：同步 VPSPO 正式公开数据（46 条推荐 / 32 家实机测评 / 53 条新闻 / 86 篇介绍）。
+- `2026-12-13`：同步 VPSPO 正式公开数据（46 条推荐 / 32 家实机测评 / 54 条新闻 / 86 篇介绍）。
 
 [↑ 返回目录](#快速导航)
 
