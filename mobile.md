@@ -384,7 +384,7 @@ GFW持续干扰，会标记用户的出口国内 IP 进行反向墙，造成服�
 
 **[YtooVPN歪兔专线](https://to.iix.im/yt01)**  
 2026-12-13 · 复测  
-Speedtest 381 / 22.2 Mbps；延迟 125ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 90%  
+Speedtest 381 / 22.2 Mbps；延迟 125ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 19.1s；IPPure 90%  
 [实机测评](https://vpspo.net/airports/b89d69be5f7236b78267bd545e398c6f/latest/) · [历史测评](https://vpspo.net/airports/b89d69be5f7236b78267bd545e398c6f/history/)
 
 ---
