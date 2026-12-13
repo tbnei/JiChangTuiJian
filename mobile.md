@@ -382,6 +382,13 @@ GFW持续干扰，会标记用户的出口国内 IP 进行反向墙，造成服�
 
 ## 📊 最新机场实机测评
 
+**[bygcloud白月光专线](https://to.iix.im/byg02)**  
+2026-12-13 · 复测  
+Speedtest 298 / 52 Mbps；延迟 86ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 18.7s；IPPure 89%  
+[实机测评](https://vpspo.net/airports/51ea2a9edd5623e565e12f962b36326f/latest/) · [历史测评](https://vpspo.net/airports/51ea2a9edd5623e565e12f962b36326f/history/)
+
+---
+
 **[YtooVPN歪兔专线](https://to.iix.im/yt01)**  
 2026-12-13 · 复测  
 Speedtest 381 / 22.2 Mbps；延迟 125ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 19.1s；IPPure 90%  
@@ -459,14 +466,14 @@ Speedtest 126 / 127 Mbps；延迟 58ms；YouTube 3840x2160@30 / 3840x2160@30；C
 
 ---
 
+<details><summary>更多历史实机测评（20 家）</summary>
+
 **[FlowerCloud花云](https://to.iix.im/fc01)**  
 2026-12-04 · 首次  
 Speedtest 382 / 170 Mbps；延迟 146ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 84%  
 [实机测评](https://vpspo.net/airports/5f2507c92a92ad74a3066884a9c29623/latest/) · [历史测评](https://vpspo.net/airports/5f2507c92a92ad74a3066884a9c29623/history/)
 
 ---
-
-<details><summary>更多历史实机测评（20 家）</summary>
 
 **[M78星云](https://to.iix.im/xy03)**  
 2026-12-03 · 首次  
@@ -591,13 +598,6 @@ Speedtest 160 / 163 Mbps；延迟 43ms；YouTube 3840x2160@30 / 3840x2160@30；C
 2026-11-22 · 复测  
 Speedtest 214 / 160 Mbps；延迟 100ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 19.9s；IPPure 7%  
 [实机测评](https://vpspo.net/airports/d86e85fc27bf9fc221e331a79ed518e7/latest/) · [历史测评](https://vpspo.net/airports/d86e85fc27bf9fc221e331a79ed518e7/history/)
-
----
-
-**[bygcloud白月光专线](https://to.iix.im/byg02)**  
-2026-11-21 · 复测  
-Speedtest 12.89 / 48.25 Mbps；延迟 97ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 86%  
-[实机测评](https://vpspo.net/airports/51ea2a9edd5623e565e12f962b36326f/latest/) · [历史测评](https://vpspo.net/airports/51ea2a9edd5623e565e12f962b36326f/history/)
 
 ---
 
