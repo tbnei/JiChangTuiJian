@@ -6,7 +6,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-46 条推荐 · 45 家机场 · 32 家实机测评 · 54 条新闻  
+46 条推荐 · 45 家机场 · 32 家实机测评 · 55 条新闻  
 🕒 公开内容更新：`2026-12-13`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -84,6 +84,12 @@ Ping Network 运营交接及不限时套餐更新公告 尊敬的用户，您好
 
 ---
 
+**[XingDaoMeng星岛梦机场](https://vpspo.net/introductions/xingdaomeng/)** · 2026-12-12  
+[机房起火抢修后，节点和登录基本恢复](https://vpspo.net/news/#news-20261212-xingdaomeng-datacenter-recovery)  
+因为机房管理人员的疏忽导致机房燃烧，目前正在重启和恢复机器，实在抱歉各位带来的困扰，我们会尽快抢修恢复 节点和登录基本上恢复了，有问题的都反馈给客服
+
+---
+
 **[NIVA Network机场](https://vpspo.net/introductions/niva/)** · 2026-12-12  
 [网络质量下降及未来发展说明](https://vpspo.net/news/#news-20261212-niva-network-quality-future)  
 NIVA｜关于近期网络质量及未来发展的说明 近期，NIVA 部分普通节点的网络质量出现明显下降，尤其是移动、联通用户在晚高峰时段的使用体验。 移动跨境连接出现阶段性阻断及严重降速…
@@ -120,13 +126,13 @@ NIVA｜关于近期网络质量及未来发展的说明 近期，NIVA 部分普�
 
 ---
 
+<details><summary>更多历史新闻（45 条）</summary>
+
 **[DengTa灯塔加速器机场](https://vpspo.net/introductions/dengta/)** · 2026-12-11  
 [双十二四档限量优惠，最低7.5折至12日](https://vpspo.net/news/#news-20261211-dengta-double12-offers)  
 【双十二活动福利 🎁】 入门套餐 · 8.0 折 200份： ZK8MCA9HUQAW 轻量套餐 · 8.0 折 100份： M7EGFNXA3DBD VIP套餐 · 7.5 折：…
 
 ---
-
-<details><summary>更多历史新闻（44 条）</summary>
 
 **[Taffy塔菲云机场](https://vpspo.net/introductions/taffy/)** · 2026-12-10  
 [官网域名调整，新增主站taffy.my](https://vpspo.net/news/#news-20261210-taffy-official-domain-taffy-my)  
@@ -2009,7 +2015,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-13**：同步 VPSPO 正式公开数据（46 条推荐 / 32 家实机测评 / 54 条新闻）
+- **2026-12-13**：同步 VPSPO 正式公开数据（46 条推荐 / 32 家实机测评 / 55 条新闻）
 
 </details>
 
