@@ -16,7 +16,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 - 🌐 **正式测评网站**：[https://vpspo.net/](https://vpspo.net/)
 - 🧭 **永久官方导航**：[https://vpspo.com/](https://vpspo.com/)
-- 📈 **公开数据统计**：共 **46** 条推荐记录（**45** 家独立机场）｜**32** 家实机测评｜**51** 条正式新闻｜**86** 篇机场介绍
+- 📈 **公开数据统计**：共 **46** 条推荐记录（**45** 家独立机场）｜**32** 家实机测评｜**53** 条正式新闻｜**86** 篇机场介绍
 - 🕒 **最后一次真实公开内容更新**：`2026-12-13`
 
 <a id="快速导航"></a>
@@ -41,6 +41,8 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-13 | [NianYun念云机场](https://vpspo.net/introductions/nianyun/) | [港台日新美五区扩容，香港4暂缓上线](https://vpspo.net/news/#news-20261213-nianyun-node-expansion)<br>正在扩容： 🇭🇰香港 状态：✅ 🇹🇼台湾 状态：✅ 🇯🇵日本 状态：✅ 🇸🇬新加坡 状态：✅ 🇺🇸美国 状态：✅ 预计扩充节点与尝试优化部分连接 GPT 6.3 ASTRAS 更新… |
+| 2026-12-13 | [GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/) | [联通国际骨干故障已通过路由调整恢复](https://vpspo.net/news/#news-20261213-guga-cug-recovery)<br>【咕嘎云 GUGA Cloud】网络故障恢复公告 尊敬的用户： 针对 12 月 12 日发生的网络异常事件，中国联通（CUG）已正式确认，本次故障由其国际骨干网络中断引起，导致相关… |
 | 2026-12-12 | [NIVA Network机场](https://vpspo.net/introductions/niva/) | [网络质量下降及未来发展说明](https://vpspo.net/news/#news-20261212-niva-network-quality-future)<br>NIVA｜关于近期网络质量及未来发展的说明 近期，NIVA 部分普通节点的网络质量出现明显下降，尤其是移动、联通用户在晚高峰时段的使用体验。 移动跨境连接出现阶段性阻断及严重降速… |
 | 2026-12-12 | [Mitce机场](https://vpspo.net/introductions/mitce/) | [2.0版本进入最后收尾，即将正式发布](https://vpspo.net/news/#news-20261212-mitce-v2-coming-soon)<br>朋友们，大家好： 非常抱歉，这段时间给大家带来了不好的使用体验。因为遇到了一些客观的不可抗力因素，我们被迫经历了一段艰难的调整期。 好在最艰难的时刻马上就要过去了。目前我们的 2.… |
 | 2026-12-12 | [GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/) | [联通主线路故障，受影响流量已切至备用线路](https://vpspo.net/news/#news-20261212-guga-cug-failover)<br>尊敬的用户： 接上游运营商中国联通（CUG）通知，由于部分网络设备出现异常，与网管系统失去连接，导致主线路服务受到影响。目前联通工程师正在联合总部进行紧急处理及路由调整。 为尽可能… |
@@ -49,13 +51,13 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | 2026-12-11 | [FlyRoute航线网络机场](https://vpspo.net/introductions/FlyRoute/) | [新增机场官网入口与介绍文章](https://vpspo.net/news/#news-20261211-flyroute-official-directory-added)<br>本站新增收录 FlyRoute航线网络机场官网入口及介绍文章。 官网域名：fryun.net 点击官网入口使用本站维护的短链。 本条为本站收录动态，日期采用本次预览录入日期。 |
 | 2026-12-11 | [DengTa灯塔加速器机场](https://vpspo.net/introductions/dengta/) | [双十二四档限量优惠，最低7.5折至12日](https://vpspo.net/news/#news-20261211-dengta-double12-offers)<br>【双十二活动福利 🎁】 入门套餐 · 8.0 折 200份： ZK8MCA9HUQAW 轻量套餐 · 8.0 折 100份： M7EGFNXA3DBD VIP套餐 · 7.5 折：… |
 | 2026-12-10 | [Taffy塔菲云机场](https://vpspo.net/introductions/taffy/) | [官网域名调整，新增主站taffy.my](https://vpspo.net/news/#news-20261210-taffy-official-domain-taffy-my)<br>taffy官网域名调整 国内直连官网：taffy.wanwan.eu.cc 海外官网：vq.wanwan.biz.id 主站：taffy.my |
-| 2026-12-10 | [LiuLianCloud榴莲云机场](https://vpspo.net/introductions/liulian/) | [连接超时排查指南](https://vpspo.net/news/#news-20261210-liulian-connection-timeout-guide)<br>您好老板，如果您这边遇到连接超时的情况，请按以下步骤逐一排查： 1. 确认网络环境：请确认当前是否处于公司内网或校园网环境中（此类网络通常会限制端口或屏蔽连接，建议切换手机热点测试… |
-| 2026-12-10 | [GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/) | [双十二优惠：常规7折，Basic 85折](https://vpspo.net/news/#news-20261210-guga-double-twelve-offers)<br>🎉 2026 双十二限时优惠活动 双十二福利如约而至！为感谢大家一直以来的支持，我们现推出年度双十二限时优惠活动。 🎁 优惠详情 • 常规套餐：全场 7 折 优惠码：2026DOU… |
 
-<details><summary>展开更多历史新闻（共 41 条，或查看完整 <a href="news.md">news.md</a>）</summary>
+<details><summary>展开更多历史新闻（共 43 条，或查看完整 <a href="news.md">news.md</a>）</summary>
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-10 | [LiuLianCloud榴莲云机场](https://vpspo.net/introductions/liulian/) | [连接超时排查指南](https://vpspo.net/news/#news-20261210-liulian-connection-timeout-guide) — 您好老板，如果您这边遇到连接超时的情况，请按以下步骤逐一排查： 1. 确认网络环境：请确认当前是否处于公司内网或校园网环境中（此类网络通常会限制端口或屏蔽连接，建议切换手机热点测试… |
+| 2026-12-10 | [GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/) | [双十二优惠：常规7折，Basic 85折](https://vpspo.net/news/#news-20261210-guga-double-twelve-offers) — 🎉 2026 双十二限时优惠活动 双十二福利如约而至！为感谢大家一直以来的支持，我们现推出年度双十二限时优惠活动。 🎁 优惠详情 • 常规套餐：全场 7 折 优惠码：2026DOU… |
 | 2026-12-09 | [YifenCloud一分机场](https://vpspo.net/introductions/yifen/) | [补充新加坡节点，AWS日本三倍扩容](https://vpspo.net/news/#news-20261209-yifen-sg-jp-upgrade) — 📢优化升级公告 1、补充了新加坡节点，新加坡专线供移动用户使用，新加坡三网供电信用户使用；联通用户请使用 AWS 日本节点。 2、AWS日本三倍扩容，优化了节点延时表现。 ⚠️注意… |
 | 2026-12-09 | [SpiderVenomous毒蜘蛛机场](https://vpspo.net/introductions/duzhizhu/) | [9折优惠码66F88，12.31到期](https://vpspo.net/news/#news-20261209-duzhizhu-coupon) — 9折优惠，优惠码：66F88，截止日期：2026 年 12 月 31 日。 |
 | 2026-12-09 | [DengTa灯塔加速器机场](https://vpspo.net/introductions/dengta/) | [解除学术网站.gov域名访问限制](https://vpspo.net/news/#news-20261209-dengta-gov-access-unlocked) — 关于学术资源访问优化的通知 近期，灯塔加速器已完成相关网络访问策略调整，正式解除对学术相关网站 .gov 域名的访问限制。 目前，用户可通过灯塔正常访问相关学术研究资源及公开信息网… |
@@ -411,7 +413,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 仅在真实公开内容发生变化时记录更新，完整历史同步日志见 [CHANGELOG.md](CHANGELOG.md)。
 
-- `2026-12-13`：同步 VPSPO 正式公开数据（46 条推荐 / 32 家实机测评 / 51 条新闻 / 86 篇介绍）。
+- `2026-12-13`：同步 VPSPO 正式公开数据（46 条推荐 / 32 家实机测评 / 53 条新闻 / 86 篇介绍）。
 
 [↑ 返回目录](#快速导航)
 

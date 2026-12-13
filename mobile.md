@@ -6,7 +6,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-46 条推荐 · 45 家机场 · 32 家实机测评 · 51 条新闻  
+46 条推荐 · 45 家机场 · 32 家实机测评 · 53 条新闻  
 🕒 公开内容更新：`2026-12-13`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -66,6 +66,18 @@
 
 ## 📰 最新机场新闻
 
+**[NianYun念云机场](https://vpspo.net/introductions/nianyun/)** · 2026-12-13  
+[港台日新美五区扩容，香港4暂缓上线](https://vpspo.net/news/#news-20261213-nianyun-node-expansion)  
+正在扩容： 🇭🇰香港 状态：✅ 🇹🇼台湾 状态：✅ 🇯🇵日本 状态：✅ 🇸🇬新加坡 状态：✅ 🇺🇸美国 状态：✅ 预计扩充节点与尝试优化部分连接 GPT 6.3 ASTRAS 更新…
+
+---
+
+**[GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/)** · 2026-12-13  
+[联通国际骨干故障已通过路由调整恢复](https://vpspo.net/news/#news-20261213-guga-cug-recovery)  
+【咕嘎云 GUGA Cloud】网络故障恢复公告 尊敬的用户： 针对 12 月 12 日发生的网络异常事件，中国联通（CUG）已正式确认，本次故障由其国际骨干网络中断引起，导致相关…
+
+---
+
 **[NIVA Network机场](https://vpspo.net/introductions/niva/)** · 2026-12-12  
 [网络质量下降及未来发展说明](https://vpspo.net/news/#news-20261212-niva-network-quality-future)  
 NIVA｜关于近期网络质量及未来发展的说明 近期，NIVA 部分普通节点的网络质量出现明显下降，尤其是移动、联通用户在晚高峰时段的使用体验。 移动跨境连接出现阶段性阻断及严重降速…
@@ -114,6 +126,8 @@ taffy官网域名调整 国内直连官网：taffy.wanwan.eu.cc 海外官网：v
 
 ---
 
+<details><summary>更多历史新闻（43 条）</summary>
+
 **[LiuLianCloud榴莲云机场](https://vpspo.net/introductions/liulian/)** · 2026-12-10  
 [连接超时排查指南](https://vpspo.net/news/#news-20261210-liulian-connection-timeout-guide)  
 您好老板，如果您这边遇到连接超时的情况，请按以下步骤逐一排查： 1. 确认网络环境：请确认当前是否处于公司内网或校园网环境中（此类网络通常会限制端口或屏蔽连接，建议切换手机热点测试…
@@ -125,8 +139,6 @@ taffy官网域名调整 国内直连官网：taffy.wanwan.eu.cc 海外官网：v
 🎉 2026 双十二限时优惠活动 双十二福利如约而至！为感谢大家一直以来的支持，我们现推出年度双十二限时优惠活动。 🎁 优惠详情 • 常规套餐：全场 7 折 优惠码：2026DOU…
 
 ---
-
-<details><summary>更多历史新闻（41 条）</summary>
 
 **[YifenCloud一分机场](https://vpspo.net/introductions/yifen/)** · 2026-12-09  
 [补充新加坡节点，AWS日本三倍扩容](https://vpspo.net/news/#news-20261209-yifen-sg-jp-upgrade)  
@@ -1981,7 +1993,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-13**：同步 VPSPO 正式公开数据（46 条推荐 / 32 家实机测评 / 51 条新闻）
+- **2026-12-13**：同步 VPSPO 正式公开数据（46 条推荐 / 32 家实机测评 / 53 条新闻）
 
 </details>
 
