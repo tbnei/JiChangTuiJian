@@ -6,7 +6,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-46 条推荐 · 45 家机场 · 33 家实机测评 · 58 条新闻  
+46 条推荐 · 45 家机场 · 33 家实机测评 · 59 条新闻  
 🕒 公开内容更新：`2026-12-14`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -84,6 +84,12 @@
 
 ---
 
+**[DoroCloud机场](https://vpspo.net/introductions/doro/)** · 2026-12-14  
+[普通与中转套餐新增韩国KT家宽节点](https://vpspo.net/news/20261214-doro-korea-kt-isp-nodes/)  
+普通套餐新增 🇰🇷Korea KT家宽 🇰🇷Korea KT家宽aws中转 🇰🇷Korea KT家宽 专线 🇰🇷Korea KT家宽 神秘优化 中转套餐新增 🇰🇷Korea KT家…
+
+---
+
 **[Qcloud(Ping)机场](https://vpspo.net/introductions/qcloud/)** · 2026-12-13  
 [QCloud接手运营，换新官网不限时翻倍](https://vpspo.net/news/20261213-qcloud-handover-unlimited-update/)  
 Ping Network 运营交接及不限时套餐更新公告 尊敬的用户，您好： Ping Network 现已由 Q Cloud 团队接手运营。Q Cloud 运营团队全员均常驻马来亚…
@@ -120,13 +126,13 @@ NIVA｜关于近期网络质量及未来发展的说明 近期，NIVA 部分普�
 
 ---
 
+<details><summary>更多历史新闻（49 条）</summary>
+
 **[GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/)** · 2026-12-12  
 [联通主线路故障，受影响流量已切至备用线路](https://vpspo.net/news/20261212-guga-cug-failover/)  
 尊敬的用户： 接上游运营商中国联通（CUG）通知，由于部分网络设备出现异常，与网管系统失去连接，导致主线路服务受到影响。目前联通工程师正在联合总部进行紧急处理及路由调整。 为尽可能…
 
 ---
-
-<details><summary>更多历史新闻（48 条）</summary>
 
 **[OKyun(OK云)机场](https://vpspo.net/introductions/ok/)** · 2026-12-11  
 [苹果共享ID难保可用，建议自注册外区ID](https://vpspo.net/news/20261211-ok-apple-id-notice/)  
@@ -2070,7 +2076,7 @@ HuaHai花海云是一家2026年上线的网络加速服务商，主打精品直�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-14**：同步 VPSPO 正式公开数据（46 条推荐 / 33 家实机测评 / 58 条新闻）
+- **2026-12-14**：同步 VPSPO 正式公开数据（46 条推荐 / 33 家实机测评 / 59 条新闻）
 
 </details>
 
