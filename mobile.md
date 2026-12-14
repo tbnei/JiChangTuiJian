@@ -6,8 +6,8 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-46 条推荐 · 45 家机场 · 32 家实机测评 · 55 条新闻  
-🕒 公开内容更新：`2026-12-13`  
+46 条推荐 · 45 家机场 · 33 家实机测评 · 57 条新闻  
+🕒 公开内容更新：`2026-12-14`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
 <a id="快速导航"></a>
@@ -66,6 +66,18 @@
 
 ## 📰 最新机场新闻
 
+**[Taffy塔菲云机场](https://vpspo.net/introductions/taffy/)** · 2026-12-14  
+[美区Dmit维护，新上0.5x美区线路](https://vpspo.net/news/20261214-taffy-us-dmit-maintenance/)  
+❤️美区🇺🇸Dmit直连系列已进入维护 请使用其他US美区线路 已上架0.5x 🇺🇸US线路 请手动同步订阅 将对🇧🇷中转进行更换。
+
+---
+
+**[HuaHai花海云机场](https://vpspo.net/introductions/huahai/)** · 2026-12-14  
+[新增机场官网入口与介绍文章](https://vpspo.net/news/20261214-huahai-official-directory-added/)  
+本站新增收录 HuaHai花海云机场官网入口及介绍文章。 官网域名：huahaiyun.online、huahaiyun.xyz、huahaiyun.linhai666.org 点…
+
+---
+
 **[Qcloud(Ping)机场](https://vpspo.net/introductions/qcloud/)** · 2026-12-13  
 [QCloud接手运营，换新官网不限时翻倍](https://vpspo.net/news/20261213-qcloud-handover-unlimited-update/)  
 Ping Network 运营交接及不限时套餐更新公告 尊敬的用户，您好： Ping Network 现已由 Q Cloud 团队接手运营。Q Cloud 运营团队全员均常驻马来亚…
@@ -114,6 +126,8 @@ NIVA｜关于近期网络质量及未来发展的说明 近期，NIVA 部分普�
 
 ---
 
+<details><summary>更多历史新闻（47 条）</summary>
+
 **[NianYun念云机场](https://vpspo.net/introductions/nianyun/)** · 2026-12-11  
 [双12月付季付8.6折至25日晚](https://vpspo.net/news/20261211-nianyun-double12-discount/)  
 双12提前开了，不等明天了🤓 优惠码：1212 小而美、恰到好、大满足、大满足Pro，月付和季付都打8.6折。 活动到12月25号晚上，买的时候记得填码，别付完了才想起来（发工单也…
@@ -125,8 +139,6 @@ NIVA｜关于近期网络质量及未来发展的说明 近期，NIVA 部分普�
 本站新增收录 FlyRoute航线网络机场官网入口及介绍文章。 官网域名：fryun.net 点击官网入口使用本站维护的短链。 本条为本站收录动态，日期采用本次预览录入日期。
 
 ---
-
-<details><summary>更多历史新闻（45 条）</summary>
 
 **[DengTa灯塔加速器机场](https://vpspo.net/introductions/dengta/)** · 2026-12-11  
 [双十二四档限量优惠，最低7.5折至12日](https://vpspo.net/news/20261211-dengta-double12-offers/)  
@@ -406,6 +418,13 @@ GFW持续干扰，会标记用户的出口国内 IP 进行反向墙，造成服�
 
 ## 📊 最新机场实机测评
 
+**[XSUS十八线小](https://to.iix.im/xsus02)**  
+2026-12-14 · 复测  
+Speedtest 327 / 14.6 Mbps；延迟 229ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 31.1s；IPPure 65%  
+[实机测评](https://vpspo.net/airports/074a1e8a5dbfa0b0c1e758a82d7f3247/latest/) · [历史测评](https://vpspo.net/airports/074a1e8a5dbfa0b0c1e758a82d7f3247/history/)
+
+---
+
 **[bygcloud白月光专线](https://to.iix.im/byg02)**  
 2026-12-13 · 复测  
 Speedtest 298 / 52 Mbps；延迟 86ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 18.7s；IPPure 89%  
@@ -483,14 +502,14 @@ Speedtest 28.9 / 98.4 Mbps；延迟 431ms；YouTube 3840x2160@30 / 3840x2160@30�
 
 ---
 
+<details><summary>更多历史实机测评（21 家）</summary>
+
 **[NianYun念云](https://to.iix.im/xny01)**  
 2026-12-06 · 首次  
 Speedtest 126 / 127 Mbps；延迟 58ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 64%  
 [实机测评](https://vpspo.net/airports/ba7f74d5f273313de0eab73df6a09add/latest/) · [历史测评](https://vpspo.net/airports/ba7f74d5f273313de0eab73df6a09add/history/)
 
 ---
-
-<details><summary>更多历史实机测评（20 家）</summary>
 
 **[FlowerCloud花云](https://to.iix.im/fc01)**  
 2026-12-04 · 首次  
@@ -673,7 +692,7 @@ Speedtest 370.69 / 105.88 Mbps；延迟 95ms；YouTube 3840x2160@30 / 3840x2160@
 ---
 
 **XSUS十八线小机场**  
-[官网入口](https://to.iix.im/xsus02) · ~~实机测评~~ · [Bot测评](https://vpspo.net/introductions/xsus/)  
+[官网入口](https://to.iix.im/xsus02) · [实机测评](https://vpspo.net/airports/074a1e8a5dbfa0b0c1e758a82d7f3247/latest/) · [Bot测评](https://vpspo.net/introductions/xsus/)  
 **💰 套餐：** ¥12/月168G起 · IEPL¥52/季 · 不限时  
 **📝 简介：** 老牌机场，稳定性很好，什么套餐都有，推荐不想折腾的用户  
 **🏷️ 标签：** 周期性套餐 · 不限时套餐 · 专线
@@ -1063,7 +1082,7 @@ Speedtest 370.69 / 105.88 Mbps；延迟 95ms；YouTube 3840x2160@30 / 3840x2160@
 1212
 ```
 
-🟢 剩12天
+🟢 剩11天
 适用条件：下单时填写优惠码；付款后不补优惠。公告截止表述为12月25号晚上，未提供具体时刻。
 
 ---
@@ -1077,7 +1096,7 @@ Speedtest 370.69 / 105.88 Mbps；延迟 95ms；YouTube 3840x2160@30 / 3840x2160@
 2026DOUBLE12BASIC
 ```
 
-🟢 剩4天
+🟢 剩3天
 
 ---
 
@@ -1090,7 +1109,7 @@ Speedtest 370.69 / 105.88 Mbps；延迟 95ms；YouTube 3840x2160@30 / 3840x2160@
 2026DOUBLE12
 ```
 
-🟢 剩4天
+🟢 剩3天
 
 ---
 
@@ -1103,7 +1122,7 @@ Speedtest 370.69 / 105.88 Mbps；延迟 95ms；YouTube 3840x2160@30 / 3840x2160@
 66F88
 ```
 
-🟢 剩18天
+🟢 剩17天
 
 ---
 
@@ -1116,7 +1135,7 @@ Speedtest 370.69 / 105.88 Mbps；延迟 95ms；YouTube 3840x2160@30 / 3840x2160@
 stepfly
 ```
 
-🟢 剩18天
+🟢 剩17天
 
 ---
 
@@ -1129,7 +1148,7 @@ stepfly
 halfyear9
 ```
 
-🟢 剩18天
+🟢 剩17天
 
 ---
 
@@ -1142,7 +1161,7 @@ halfyear9
 jf5169
 ```
 
-🟢 剩18天
+🟢 剩17天
 
 ---
 
@@ -1155,7 +1174,7 @@ jf5169
 jff5165
 ```
 
-🟢 剩18天
+🟢 剩17天
 
 ---
 
@@ -1168,7 +1187,7 @@ jff5165
 halfyear9
 ```
 
-🟢 剩18天
+🟢 剩17天
 
 ---
 
@@ -1181,7 +1200,7 @@ halfyear9
 yf5169
 ```
 
-🟢 剩18天
+🟢 剩17天
 
 ---
 
@@ -1194,7 +1213,7 @@ yf5169
 yf5165
 ```
 
-🟢 剩18天
+🟢 剩17天
 
 ---
 
@@ -1207,7 +1226,7 @@ yf5165
 season85
 ```
 
-🟢 剩3天
+🟢 剩2天
 适用条件：可在商店购买，iOS 用户需通过官网购买
 
 ---
@@ -1221,7 +1240,7 @@ season85
 halfyear82
 ```
 
-🟢 剩3天
+🟢 剩2天
 适用条件：可在商店购买，iOS 用户需通过官网购买
 
 ---
@@ -1235,7 +1254,7 @@ halfyear82
 year80
 ```
 
-🟢 剩3天
+🟢 剩2天
 适用条件：可在商店购买，iOS 用户需通过官网购买
 
 ---
@@ -1249,7 +1268,7 @@ year80
 M7VL8SAK5R
 ```
 
-🟢 剩18天
+🟢 剩17天
 适用条件：不包括 Air / 企业套餐；依据已收录的花云官方公告
 
 ---
@@ -1334,10 +1353,20 @@ E364E28AMZ5D
 
 ## 📚 机场介绍索引
 
-共 **86** 篇正式发布的机场介绍。
+共 **87** 篇正式发布的机场介绍。
 
 
 来源：[主站机场官网动态](https://vpspo.net/officials/)。官网入口沿用主站维护的短链。
+
+**HuaHai花海云机场** · 2026-12-14
+
+新增机场官网入口与介绍文章
+
+当前展示网址：huahaiyun.online
+
+[huahaiyun.online](https://to.iix.im/hh01) · [原始公告](https://vpspo.net/news/#news-20261214-huahai-official-directory-added)
+
+---
 
 **Qcloud(Ping)机场** · 2026-12-13
 
@@ -1400,7 +1429,7 @@ QCloud接手运营，换新官网不限时翻倍
 ---
 
 
-<details><summary>展开全部机场介绍（86 篇）</summary>
+<details><summary>展开全部机场介绍（87 篇）</summary>
 
 **[NiceCloud耐思云机场](https://vpspo.net/introductions/nicecloud/)**  
 NiceCloud是一款专注于高速网络连接与全球节点优化的云VPN加速服务，为用户提供稳定、便捷的网络访问体验。通过多地区节点布局与智能线路优化，帮助用户提升访问速度，减少网络延迟，支持多平台设备连接，满足日常浏览、影…  
@@ -1425,7 +1454,7 @@ NiceCloud是一款专注于高速网络连接与全球节点优化的云VPN加�
 
 **[XSUS十八线小机场](https://vpspo.net/introductions/xsus/)**  
 XSUS是一个主打高性价比的高速网络代理服务（小机场）。配备多国优质节点与超低延迟线路，全平台即插即用，轻松满足4K视频、跨境电商及日常浏览等多样化需求，小巧稳定，贴心无忧。 稳定低延：采用优质中转线路，高峰期依然平稳…  
-
+[实机测评](https://vpspo.net/airports/074a1e8a5dbfa0b0c1e758a82d7f3247/latest/)
 普通系列
 
 ---
@@ -2004,6 +2033,13 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 ---
 
+**[HuaHai花海云机场](https://vpspo.net/introductions/huahai/)**  
+HuaHai花海云是一家2026年上线的网络加速服务商，主打精品直连、海外中转及云厂商优化线路，采用VLESS、Hysteria2等协议。节点覆盖香港、台湾、日本、韩国、新加坡、美国及欧洲部分地区，提供月付和不限时流量…  
+
+
+
+---
+
 </details>
 
 [↑ 返回目录](#快速导航)
@@ -2011,11 +2047,11 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 ## 🗓️ 历史更新记录
 
-当前正式公开版本内容日期：`2026-12-13`。完整历史见 [CHANGELOG.md](CHANGELOG.md)。
+当前正式公开版本内容日期：`2026-12-14`。完整历史见 [CHANGELOG.md](CHANGELOG.md)。
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-13**：同步 VPSPO 正式公开数据（46 条推荐 / 32 家实机测评 / 55 条新闻）
+- **2026-12-14**：同步 VPSPO 正式公开数据（46 条推荐 / 33 家实机测评 / 57 条新闻）
 
 </details>
 

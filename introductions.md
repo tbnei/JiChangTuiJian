@@ -1,6 +1,6 @@
 # 完整机场介绍索引
 
-共 **86** 篇已正式发布的机场介绍。返回 [README.md](README.md)。
+共 **87** 篇已正式发布的机场介绍。返回 [README.md](README.md)。
 
 | 机场介绍 | 所属系列 | 简介 |
 |---|---|---|
@@ -90,3 +90,4 @@
 | [YangFanCloud扬帆云机场](https://vpspo.net/introductions/yangfancloud/) | — | YangFanCloud扬帆云机场是一家提供全球网络加速服务的机场，覆盖多地区节点，支持日常上网、高清视频、游戏加速及跨境办公等场景。套餐涵盖周期流量、不限时流量和独享节点，流量档位丰富，设备数量灵活，适合个人、家庭及… |
 | [YinYun隐云机场](https://vpspo.net/introductions/yinyun/) | — | YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速稳定节点，支持流媒体、ChatGPT及多地区网络加速。 YinYun隐云机场采用专属客户端与通用订阅双模式设计，可按设备数或流量需求灵活选择。线路方面融合 I… |
 | [FlyRoute航线网络机场](https://vpspo.net/introductions/FlyRoute/) | — | 航线网络（FlyRoute Network，简称 FR Cloud）是一家于2026年9月上线的网络加速服务商，主打精品直连与海外中转线路，采用VLESS等协议。提供AWS低倍率直连、常规直连及三网优化节点，套餐涵盖6… |
+| [HuaHai花海云机场](https://vpspo.net/introductions/huahai/) | — | HuaHai花海云是一家2026年上线的网络加速服务商，主打精品直连、海外中转及云厂商优化线路，采用VLESS、Hysteria2等协议。节点覆盖香港、台湾、日本、韩国、新加坡、美国及欧洲部分地区，提供月付和不限时流量… |
