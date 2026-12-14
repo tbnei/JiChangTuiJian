@@ -16,7 +16,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 - 🌐 **正式测评网站**：[https://vpspo.net/](https://vpspo.net/)
 - 🧭 **永久官方导航**：[https://vpspo.com/](https://vpspo.com/)
-- 📈 **公开数据统计**：共 **46** 条推荐记录（**45** 家独立机场）｜**33** 家实机测评｜**57** 条正式新闻｜**87** 篇机场介绍
+- 📈 **公开数据统计**：共 **46** 条推荐记录（**45** 家独立机场）｜**33** 家实机测评｜**58** 条正式新闻｜**87** 篇机场介绍
 - 🕒 **最后一次真实公开内容更新**：`2026-12-14`
 
 <a id="快速导航"></a>
@@ -41,6 +41,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-14 | [YiYun逸云机场](https://vpspo.net/introductions/yiyun/) | [冬季9折优惠码YY90，至27年2月底](https://vpspo.net/news/20261214-yiyun-winter-coupon/)<br>❄️ 逸云 · 冬季九折 冬日福利，订阅立省 10%！结算时输入优惠码 YY90，即享 9 折。 活动截至 2027 年 2 月 28 日 23:59（北京时间）。 |
 | 2026-12-14 | [Taffy塔菲云机场](https://vpspo.net/introductions/taffy/) | [美区Dmit维护，新上0.5x美区线路](https://vpspo.net/news/20261214-taffy-us-dmit-maintenance/)<br>❤️美区🇺🇸Dmit直连系列已进入维护 请使用其他US美区线路 已上架0.5x 🇺🇸US线路 请手动同步订阅 将对🇧🇷中转进行更换。 |
 | 2026-12-14 | [HuaHai花海云机场](https://vpspo.net/introductions/huahai/) | [新增机场官网入口与介绍文章](https://vpspo.net/news/20261214-huahai-official-directory-added/)<br>本站新增收录 HuaHai花海云机场官网入口及介绍文章。 官网域名：huahaiyun.online、huahaiyun.xyz、huahaiyun.linhai666.org 点… |
 | 2026-12-13 | [Qcloud(Ping)机场](https://vpspo.net/introductions/qcloud/) | [QCloud接手运营，换新官网不限时翻倍](https://vpspo.net/news/20261213-qcloud-handover-unlimited-update/)<br>Ping Network 运营交接及不限时套餐更新公告 尊敬的用户，您好： Ping Network 现已由 Q Cloud 团队接手运营。Q Cloud 运营团队全员均常驻马来亚… |
@@ -50,12 +51,12 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | 2026-12-12 | [NIVA Network机场](https://vpspo.net/introductions/niva/) | [网络质量下降及未来发展说明](https://vpspo.net/news/20261212-niva-network-quality-future/)<br>NIVA｜关于近期网络质量及未来发展的说明 近期，NIVA 部分普通节点的网络质量出现明显下降，尤其是移动、联通用户在晚高峰时段的使用体验。 移动跨境连接出现阶段性阻断及严重降速… |
 | 2026-12-12 | [Mitce机场](https://vpspo.net/introductions/mitce/) | [2.0版本进入最后收尾，即将正式发布](https://vpspo.net/news/20261212-mitce-v2-coming-soon/)<br>朋友们，大家好： 非常抱歉，这段时间给大家带来了不好的使用体验。因为遇到了一些客观的不可抗力因素，我们被迫经历了一段艰难的调整期。 好在最艰难的时刻马上就要过去了。目前我们的 2.… |
 | 2026-12-12 | [GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/) | [联通主线路故障，受影响流量已切至备用线路](https://vpspo.net/news/20261212-guga-cug-failover/)<br>尊敬的用户： 接上游运营商中国联通（CUG）通知，由于部分网络设备出现异常，与网管系统失去连接，导致主线路服务受到影响。目前联通工程师正在联合总部进行紧急处理及路由调整。 为尽可能… |
-| 2026-12-11 | [OKyun(OK云)机场](https://vpspo.net/introductions/ok/) | [苹果共享ID难保可用，建议自注册外区ID](https://vpspo.net/news/20261211-ok-apple-id-notice/)<br>近日因Apple增强了对AppleID共享的检测力度，本站提供的共享ID无法保证持续可用，您可通过自行注册外区ID以解决该问题，注册时手机可通过其他设备局域网共享代理以实现全局代理… |
 
-<details><summary>展开更多历史新闻（共 47 条，或查看完整 <a href="news.md">news.md</a>）</summary>
+<details><summary>展开更多历史新闻（共 48 条，或查看完整 <a href="news.md">news.md</a>）</summary>
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-11 | [OKyun(OK云)机场](https://vpspo.net/introductions/ok/) | [苹果共享ID难保可用，建议自注册外区ID](https://vpspo.net/news/20261211-ok-apple-id-notice/) — 近日因Apple增强了对AppleID共享的检测力度，本站提供的共享ID无法保证持续可用，您可通过自行注册外区ID以解决该问题，注册时手机可通过其他设备局域网共享代理以实现全局代理… |
 | 2026-12-11 | [NianYun念云机场](https://vpspo.net/introductions/nianyun/) | [双12月付季付8.6折至25日晚](https://vpspo.net/news/20261211-nianyun-double12-discount/) — 双12提前开了，不等明天了🤓 优惠码：1212 小而美、恰到好、大满足、大满足Pro，月付和季付都打8.6折。 活动到12月25号晚上，买的时候记得填码，别付完了才想起来（发工单也… |
 | 2026-12-11 | [FlyRoute航线网络机场](https://vpspo.net/introductions/FlyRoute/) | [新增机场官网入口与介绍文章](https://vpspo.net/news/20261211-flyroute-official-directory-added/) — 本站新增收录 FlyRoute航线网络机场官网入口及介绍文章。 官网域名：fryun.net 点击官网入口使用本站维护的短链。 本条为本站收录动态，日期采用本次预览录入日期。 |
 | 2026-12-11 | [DengTa灯塔加速器机场](https://vpspo.net/introductions/dengta/) | [双十二四档限量优惠，最低7.5折至12日](https://vpspo.net/news/20261211-dengta-double12-offers/) — 【双十二活动福利 🎁】 入门套餐 · 8.0 折 200份： ZK8MCA9HUQAW 轻量套餐 · 8.0 折 100份： M7EGFNXA3DBD VIP套餐 · 7.5 折：… |
@@ -260,7 +261,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | [OKyun(OK云)机场](https://vpspo.net/introductions/ok/) | ¥10/月50G起 · 全节点1倍专线 · 全解锁AI | 优先客户端使用，是专线线路。订阅是直连。10元/月<br>标签：周期性套餐 · 不限时套餐 · 不限设备数 · 专线 | — | [官网入口](https://to.iix.im/ok01) · [实机测评](https://vpspo.net/airports/59d0216d1ac761fa58eedc0749c96ddd/latest/) · [Bot测评](https://vpspo.net/introductions/ok/) |
 | [Taffy塔菲云机场](https://vpspo.net/introductions/taffy/) | ¥26/月350G起 · 永久1TB¥266 · 含住宅IP | 注册可试用，新疆可用专线，带家宽，26元/月<br>标签：周期性套餐 · 不限时套餐 · 家宽 · 不限设备数 | — | [官网入口](https://to.iix.im/vanq02) · [实机测评](https://vpspo.net/airports/8e1ae303101c462f8e8baed2e378644f/latest/) · [Bot测评](https://vpspo.net/introductions/taffy/) |
 | [Jeeyio鸡油机场](https://vpspo.net/introductions/jeeyio/) | ¥12/月60G起 · 不限速并发 · AnyTLS | 属于小而美，速度快，12元/月，50+节点，入口多样<br>标签：周期性套餐 · 专线 | — | [官网入口](https://to.iix.im/jy01) · ~~实机测评~~ · [Bot测评](https://vpspo.net/introductions/jeeyio/) |
-| [YiYun逸云机场](https://vpspo.net/introductions/yiyun/) | ¥9.9/月60G起 · ¥25/300G · 永久¥100 | 新机场，月付9.9元/60G，还需要发展，拭目以待<br>标签：周期性套餐 · 不限时套餐 | — | [官网入口](https://to.iix.im/yi01) · [实机测评](https://vpspo.net/airports/19a3bf8bab9c365fe66b8eaf72a93f45/latest/) · [Bot测评](https://vpspo.net/introductions/yiyun/) |
+| [YiYun逸云机场](https://vpspo.net/introductions/yiyun/) | ¥9.9/月60G起 · ¥25/300G · 永久¥100 | 新机场，月付9.9元/60G，还需要发展，拭目以待<br>标签：周期性套餐 · 不限时套餐 | 9.0折 `YY90` 🟢 剩76天 | [官网入口](https://to.iix.im/yi01) · [实机测评](https://vpspo.net/airports/19a3bf8bab9c365fe66b8eaf72a93f45/latest/) · [Bot测评](https://vpspo.net/introductions/yiyun/) |
 
 [↑ 返回目录](#快速导航)
 
@@ -270,6 +271,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 更新日期 | 机场 | 优惠码 | 优惠内容 | 有效期 |
 |---|---|---|---|---|
+| 2026-12-14 | [YiYun逸云机场](https://to.iix.im/yi01) | `YY90` | [9.0折 通用套餐](https://vpspo.net/news/20261214-yiyun-winter-coupon/) | 2027-02-28（🟢 剩76天） |
 | 2026-12-11 | [NianYun念云机场](https://to.iix.im/xny01) | `1212` | [8.6折 小而美、恰到好、大满足、大满足Pro：月付和季付](https://vpspo.net/news/20261211-nianyun-double12-discount/) | 2026-12-25（🟢 剩11天） |
 | 2026-12-10 | [GugaCloud咕嘎云(奈云)机场](https://to.iix.im/gu01) | `2026DOUBLE12BASIC` | [8.5折 Basic 折扣套餐](https://vpspo.net/news/20261210-guga-double-twelve-offers/) | 2026-12-17（🟢 剩3天） |
 | 2026-12-10 | [GugaCloud咕嘎云(奈云)机场](https://to.iix.im/gu01) | `2026DOUBLE12` | [7.0折 常规套餐](https://vpspo.net/news/20261210-guga-double-twelve-offers/) | 2026-12-17（🟢 剩3天） |
@@ -421,7 +423,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 仅在真实公开内容发生变化时记录更新，完整历史同步日志见 [CHANGELOG.md](CHANGELOG.md)。
 
-- `2026-12-14`：同步 VPSPO 正式公开数据（46 条推荐 / 33 家实机测评 / 57 条新闻 / 87 篇介绍）。
+- `2026-12-14`：同步 VPSPO 正式公开数据（46 条推荐 / 33 家实机测评 / 58 条新闻 / 87 篇介绍）。
 
 [↑ 返回目录](#快速导航)
 

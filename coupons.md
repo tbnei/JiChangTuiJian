@@ -6,6 +6,7 @@
 
 | 更新日期 | 机场 | 优惠码 | 优惠内容 | 有效期 |
 |---|---|---|---|---|
+| 2026-12-14 | [YiYun逸云机场](https://to.iix.im/yi01) | `YY90` | [9.0折 通用套餐](https://vpspo.net/news/20261214-yiyun-winter-coupon/) | 2027-02-28（🟢 剩76天） |
 | 2026-12-11 | [NianYun念云机场](https://to.iix.im/xny01) | `1212` | [8.6折 小而美、恰到好、大满足、大满足Pro：月付和季付](https://vpspo.net/news/20261211-nianyun-double12-discount/) | 2026-12-25（🟢 剩11天） |
 | 2026-12-10 | [GugaCloud咕嘎云(奈云)机场](https://to.iix.im/gu01) | `2026DOUBLE12BASIC` | [8.5折 Basic 折扣套餐](https://vpspo.net/news/20261210-guga-double-twelve-offers/) | 2026-12-17（🟢 剩3天） |
 | 2026-12-10 | [GugaCloud咕嘎云(奈云)机场](https://to.iix.im/gu01) | `2026DOUBLE12` | [7.0折 常规套餐](https://vpspo.net/news/20261210-guga-double-twelve-offers/) | 2026-12-17（🟢 剩3天） |

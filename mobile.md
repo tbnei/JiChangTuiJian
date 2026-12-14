@@ -6,7 +6,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-46 条推荐 · 45 家机场 · 33 家实机测评 · 57 条新闻  
+46 条推荐 · 45 家机场 · 33 家实机测评 · 58 条新闻  
 🕒 公开内容更新：`2026-12-14`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -66,6 +66,12 @@
 
 ## 📰 最新机场新闻
 
+**[YiYun逸云机场](https://vpspo.net/introductions/yiyun/)** · 2026-12-14  
+[冬季9折优惠码YY90，至27年2月底](https://vpspo.net/news/20261214-yiyun-winter-coupon/)  
+❄️ 逸云 · 冬季九折 冬日福利，订阅立省 10%！结算时输入优惠码 YY90，即享 9 折。 活动截至 2027 年 2 月 28 日 23:59（北京时间）。
+
+---
+
 **[Taffy塔菲云机场](https://vpspo.net/introductions/taffy/)** · 2026-12-14  
 [美区Dmit维护，新上0.5x美区线路](https://vpspo.net/news/20261214-taffy-us-dmit-maintenance/)  
 ❤️美区🇺🇸Dmit直连系列已进入维护 请使用其他US美区线路 已上架0.5x 🇺🇸US线路 请手动同步订阅 将对🇧🇷中转进行更换。
@@ -120,13 +126,13 @@ NIVA｜关于近期网络质量及未来发展的说明 近期，NIVA 部分普�
 
 ---
 
+<details><summary>更多历史新闻（48 条）</summary>
+
 **[OKyun(OK云)机场](https://vpspo.net/introductions/ok/)** · 2026-12-11  
 [苹果共享ID难保可用，建议自注册外区ID](https://vpspo.net/news/20261211-ok-apple-id-notice/)  
 近日因Apple增强了对AppleID共享的检测力度，本站提供的共享ID无法保证持续可用，您可通过自行注册外区ID以解决该问题，注册时手机可通过其他设备局域网共享代理以实现全局代理…
 
 ---
-
-<details><summary>更多历史新闻（47 条）</summary>
 
 **[NianYun念云机场](https://vpspo.net/introductions/nianyun/)** · 2026-12-11  
 [双12月付季付8.6折至25日晚](https://vpspo.net/news/20261211-nianyun-double12-discount/)  
@@ -1072,6 +1078,19 @@ Speedtest 370.69 / 105.88 Mbps；延迟 95ms；YouTube 3840x2160@30 / 3840x2160@
 <a id="最新优惠码动态"></a>
 
 ## 🎟️ 最新优惠码动态
+
+**[YiYun逸云机场](https://to.iix.im/yi01)** · 2026-12-14  
+[冬季9折优惠码YY90，至27年2月底](https://vpspo.net/news/20261214-yiyun-winter-coupon/)
+
+9.0折 · 通用套餐
+
+```text
+YY90
+```
+
+🟢 剩76天
+
+---
 
 **[NianYun念云机场](https://to.iix.im/xny01)** · 2026-12-11  
 [双12月付季付8.6折至25日晚](https://vpspo.net/news/20261211-nianyun-double12-discount/)
@@ -2051,7 +2070,7 @@ HuaHai花海云是一家2026年上线的网络加速服务商，主打精品直�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-14**：同步 VPSPO 正式公开数据（46 条推荐 / 33 家实机测评 / 57 条新闻）
+- **2026-12-14**：同步 VPSPO 正式公开数据（46 条推荐 / 33 家实机测评 / 58 条新闻）
 
 </details>
 
