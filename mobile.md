@@ -6,7 +6,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-46 条推荐 · 45 家机场 · 34 家实机测评 · 65 条新闻  
+46 条推荐 · 45 家机场 · 34 家实机测评 · 66 条新闻  
 🕒 公开内容更新：`2026-12-16`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -66,6 +66,12 @@
 
 ## 📰 最新机场新闻
 
+**[NianYun念云机场](https://vpspo.net/introductions/nianyun/)** · 2026-12-16  
+[发布服务使用规范与公约，明确十项规则](https://vpspo.net/news/20261216-nianyun-service-terms/)  
+念云网络服务使用规范与公约 念云网络服务使用协议 您好！为保障线路稳定与良好的网络体验，请您遵守以下规范： 1. 禁止恶意网络行为 用户不得利用本服务访问、传播或从事任何与恶意网址…
+
+---
+
 **[FlowerCloud花云机场](https://vpspo.net/introductions/FlowerCloud/)** · 2026-12-16  
 [27年1月25日晚东京IIJ节点维护](https://vpspo.net/news/20261216-flowercloud-tokyo-iij-maintenance/)  
 尊敬的 FlowerCloud 用户: 我们将于北京时间 2027/1/25 23:00～2027/1/26 04:00 对 Internet Initiative Japan I…
@@ -120,13 +126,13 @@
 
 ---
 
+<details><summary>更多历史新闻（56 条）</summary>
+
 **[HuaHai花海云机场](https://vpspo.net/introductions/huahai/)** · 2026-12-14  
 [新增机场官网入口与介绍文章](https://vpspo.net/news/20261214-huahai-official-directory-added/)  
 本站新增收录 HuaHai花海云机场官网入口及介绍文章。 官网域名：huahaiyun.online、huahaiyun.xyz、huahaiyun.linhai666.org 点…
 
 ---
-
-<details><summary>更多历史新闻（55 条）</summary>
 
 **[Qcloud(Ping)机场](https://vpspo.net/introductions/qcloud/)** · 2026-12-13  
 [QCloud接手运营，换新官网不限时翻倍](https://vpspo.net/news/20261213-qcloud-handover-unlimited-update/)  
@@ -2119,7 +2125,7 @@ HuaHai花海云是一家2026年上线的网络加速服务商，主打精品直�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-16**：同步 VPSPO 正式公开数据（46 条推荐 / 34 家实机测评 / 65 条新闻）
+- **2026-12-16**：同步 VPSPO 正式公开数据（46 条推荐 / 34 家实机测评 / 66 条新闻）
 
 </details>
 
