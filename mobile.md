@@ -6,7 +6,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-46 条推荐 · 45 家机场 · 33 家实机测评 · 61 条新闻  
+46 条推荐 · 45 家机场 · 33 家实机测评 · 62 条新闻  
 🕒 公开内容更新：`2026-12-15`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -78,6 +78,12 @@
 
 ---
 
+**[AmyTelecom机场](https://vpspo.net/introductions/amy/)** · 2026-12-15  
+[部分香港节点故障，正在处理中](https://vpspo.net/news/#news-20261215-amy-hk-nodes-issue)  
+目前部分香港节点故障，我们正在处理中
+
+---
+
 **[YiYun逸云机场](https://vpspo.net/introductions/yiyun/)** · 2026-12-14  
 [冬季9折优惠码YY90，至27年2月底](https://vpspo.net/news/20261214-yiyun-winter-coupon/)  
 ❄️ 逸云 · 冬季九折 冬日福利，订阅立省 10%！结算时输入优惠码 YY90，即享 9 折。 活动截至 2027 年 2 月 28 日 23:59（北京时间）。
@@ -120,13 +126,13 @@ Ping Network 运营交接及不限时套餐更新公告 尊敬的用户，您好
 
 ---
 
+<details><summary>更多历史新闻（52 条）</summary>
+
 **[XingDaoMeng星岛梦机场](https://vpspo.net/introductions/xingdaomeng/)** · 2026-12-12  
 [机房起火抢修后，节点和登录基本恢复](https://vpspo.net/news/20261212-xingdaomeng-datacenter-recovery/)  
 因为机房管理人员的疏忽导致机房燃烧，目前正在重启和恢复机器，实在抱歉各位带来的困扰，我们会尽快抢修恢复 节点和登录基本上恢复了，有问题的都反馈给客服
 
 ---
-
-<details><summary>更多历史新闻（51 条）</summary>
 
 **[NIVA Network机场](https://vpspo.net/introductions/niva/)** · 2026-12-12  
 [网络质量下降及未来发展说明](https://vpspo.net/news/20261212-niva-network-quality-future/)  
@@ -2088,7 +2094,7 @@ HuaHai花海云是一家2026年上线的网络加速服务商，主打精品直�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-15**：同步 VPSPO 正式公开数据（46 条推荐 / 33 家实机测评 / 61 条新闻）
+- **2026-12-15**：同步 VPSPO 正式公开数据（46 条推荐 / 33 家实机测评 / 62 条新闻）
 
 </details>
 
