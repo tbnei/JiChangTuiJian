@@ -6,7 +6,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-46 条推荐 · 45 家机场 · 33 家实机测评 · 60 条新闻  
+46 条推荐 · 45 家机场 · 33 家实机测评 · 61 条新闻  
 🕒 公开内容更新：`2026-12-15`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -66,6 +66,12 @@
 
 ## 📰 最新机场新闻
 
+**[LiuLianCloud榴莲云机场](https://vpspo.net/introductions/liulian/)** · 2026-12-15  
+[系统升级暂停服务，48小时内恢复双倍补偿](https://vpspo.net/news/20261215-liulian-system-maintenance/)  
+📢 系统升级维护公告 因系统后台升级，自本公告发布起暂停服务，预计最迟于 48 小时内恢复。 服务恢复后，将为受影响用户统一补偿 双倍 使用时长。 给大家带来不便，敬请谅解，感谢大…
+
+---
+
 **[feiniao飞鸟加速机场](https://vpspo.net/introductions/feiniao/)** · 2026-12-15  
 [警惕苹果商店盗版，官方版为云翼加速器](https://vpspo.net/news/20261215-feiniao-fake-app-warning/)  
 近期 App Store 出现多款名为「飞鸟VPN」「飞鸟加速器」的应用。上述应用均为盗版，非我们开发或运营，与我们无任何关联，请勿下载、登录或付款。 飞鸟加速在 App Stor…
@@ -120,13 +126,13 @@ Ping Network 运营交接及不限时套餐更新公告 尊敬的用户，您好
 
 ---
 
+<details><summary>更多历史新闻（51 条）</summary>
+
 **[NIVA Network机场](https://vpspo.net/introductions/niva/)** · 2026-12-12  
 [网络质量下降及未来发展说明](https://vpspo.net/news/20261212-niva-network-quality-future/)  
 NIVA｜关于近期网络质量及未来发展的说明 近期，NIVA 部分普通节点的网络质量出现明显下降，尤其是移动、联通用户在晚高峰时段的使用体验。 移动跨境连接出现阶段性阻断及严重降速…
 
 ---
-
-<details><summary>更多历史新闻（50 条）</summary>
 
 **[Mitce机场](https://vpspo.net/introductions/mitce/)** · 2026-12-12  
 [2.0版本进入最后收尾，即将正式发布](https://vpspo.net/news/20261212-mitce-v2-coming-soon/)  
@@ -2082,7 +2088,7 @@ HuaHai花海云是一家2026年上线的网络加速服务商，主打精品直�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-15**：同步 VPSPO 正式公开数据（46 条推荐 / 33 家实机测评 / 60 条新闻）
+- **2026-12-15**：同步 VPSPO 正式公开数据（46 条推荐 / 33 家实机测评 / 61 条新闻）
 
 </details>
 
