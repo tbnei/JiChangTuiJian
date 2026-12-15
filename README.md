@@ -16,7 +16,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 - 🌐 **正式测评网站**：[https://vpspo.net/](https://vpspo.net/)
 - 🧭 **永久官方导航**：[https://vpspo.com/](https://vpspo.com/)
-- 📈 **公开数据统计**：共 **46** 条推荐记录（**45** 家独立机场）｜**34** 家实机测评｜**63** 条正式新闻｜**87** 篇机场介绍
+- 📈 **公开数据统计**：共 **46** 条推荐记录（**45** 家独立机场）｜**34** 家实机测评｜**64** 条正式新闻｜**87** 篇机场介绍
 - 🕒 **最后一次真实公开内容更新**：`2026-12-15`
 
 <a id="快速导航"></a>
@@ -41,6 +41,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-15 | [FlowerCloud花云机场](https://vpspo.net/introductions/FlowerCloud/) | [部分香港节点故障已修复](https://vpspo.net/news/20261215-flowercloud-hk-nodes-restored/)<br>故障已修复 引用原公告： 尊敬的 FlowerCloud 用户: 目前部分香港节点故障，我们正在处理中。 如您有任何问题可随时通过工单 / 官网与我们联系。给您带来不便敬请谅解！ |
 | 2026-12-15 | [FlowerCloud花云机场](https://vpspo.net/introductions/FlowerCloud/) | [部分香港节点故障，正在处理中](https://vpspo.net/news/20261215-flowercloud-hk-nodes-issue/)<br>尊敬的 FlowerCloud 用户: 目前部分香港节点故障，我们正在处理中。 如您有任何问题可随时通过工单 / 官网与我们联系。给您带来不便敬请谅解！ |
 | 2026-12-15 | [AmyTelecom机场](https://vpspo.net/introductions/amy/) | [部分香港节点故障，正在处理中](https://vpspo.net/news/#news-20261215-amy-hk-nodes-issue)<br>目前部分香港节点故障，我们正在处理中 |
 | 2026-12-15 | [LiuLianCloud榴莲云机场](https://vpspo.net/introductions/liulian/) | [系统升级暂停服务，48小时内恢复双倍补偿](https://vpspo.net/news/20261215-liulian-system-maintenance/)<br>📢 系统升级维护公告 因系统后台升级，自本公告发布起暂停服务，预计最迟于 48 小时内恢复。 服务恢复后，将为受影响用户统一补偿 双倍 使用时长。 给大家带来不便，敬请谅解，感谢大… |
@@ -50,12 +51,12 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | 2026-12-14 | [Taffy塔菲云机场](https://vpspo.net/introductions/taffy/) | [美区Dmit维护，新上0.5x美区线路](https://vpspo.net/news/20261214-taffy-us-dmit-maintenance/)<br>❤️美区🇺🇸Dmit直连系列已进入维护 请使用其他US美区线路 已上架0.5x 🇺🇸US线路 请手动同步订阅 将对🇧🇷中转进行更换。 |
 | 2026-12-14 | [HuaHai花海云机场](https://vpspo.net/introductions/huahai/) | [新增机场官网入口与介绍文章](https://vpspo.net/news/20261214-huahai-official-directory-added/)<br>本站新增收录 HuaHai花海云机场官网入口及介绍文章。 官网域名：huahaiyun.online、huahaiyun.xyz、huahaiyun.linhai666.org 点… |
 | 2026-12-13 | [Qcloud(Ping)机场](https://vpspo.net/introductions/qcloud/) | [QCloud接手运营，换新官网不限时翻倍](https://vpspo.net/news/20261213-qcloud-handover-unlimited-update/)<br>Ping Network 运营交接及不限时套餐更新公告 尊敬的用户，您好： Ping Network 现已由 Q Cloud 团队接手运营。Q Cloud 运营团队全员均常驻马来亚… |
-| 2026-12-13 | [NianYun念云机场](https://vpspo.net/introductions/nianyun/) | [港台日新美五区扩容，香港4暂缓上线](https://vpspo.net/news/20261213-nianyun-node-expansion/)<br>正在扩容： 🇭🇰香港 状态：✅ 🇹🇼台湾 状态：✅ 🇯🇵日本 状态：✅ 🇸🇬新加坡 状态：✅ 🇺🇸美国 状态：✅ 预计扩充节点与尝试优化部分连接 GPT 6.3 ASTRAS 更新… |
 
-<details><summary>展开更多历史新闻（共 53 条，或查看完整 <a href="news.md">news.md</a>）</summary>
+<details><summary>展开更多历史新闻（共 54 条，或查看完整 <a href="news.md">news.md</a>）</summary>
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-13 | [NianYun念云机场](https://vpspo.net/introductions/nianyun/) | [港台日新美五区扩容，香港4暂缓上线](https://vpspo.net/news/20261213-nianyun-node-expansion/) — 正在扩容： 🇭🇰香港 状态：✅ 🇹🇼台湾 状态：✅ 🇯🇵日本 状态：✅ 🇸🇬新加坡 状态：✅ 🇺🇸美国 状态：✅ 预计扩充节点与尝试优化部分连接 GPT 6.3 ASTRAS 更新… |
 | 2026-12-13 | [GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/) | [联通国际骨干故障已通过路由调整恢复](https://vpspo.net/news/20261213-guga-cug-recovery/) — 【咕嘎云 GUGA Cloud】网络故障恢复公告 尊敬的用户： 针对 12 月 12 日发生的网络异常事件，中国联通（CUG）已正式确认，本次故障由其国际骨干网络中断引起，导致相关… |
 | 2026-12-12 | [XingDaoMeng星岛梦机场](https://vpspo.net/introductions/xingdaomeng/) | [机房起火抢修后，节点和登录基本恢复](https://vpspo.net/news/20261212-xingdaomeng-datacenter-recovery/) — 因为机房管理人员的疏忽导致机房燃烧，目前正在重启和恢复机器，实在抱歉各位带来的困扰，我们会尽快抢修恢复 节点和登录基本上恢复了，有问题的都反馈给客服 |
 | 2026-12-12 | [GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/) | [联通主线路故障，受影响流量已切至备用线路](https://vpspo.net/news/20261212-guga-cug-failover/) — 尊敬的用户： 接上游运营商中国联通（CUG）通知，由于部分网络设备出现异常，与网管系统失去连接，导致主线路服务受到影响。目前联通工程师正在联合总部进行紧急处理及路由调整。 为尽可能… |
@@ -429,7 +430,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 仅在真实公开内容发生变化时记录更新，完整历史同步日志见 [CHANGELOG.md](CHANGELOG.md)。
 
-- `2026-12-15`：同步 VPSPO 正式公开数据（46 条推荐 / 34 家实机测评 / 63 条新闻 / 87 篇介绍）。
+- `2026-12-15`：同步 VPSPO 正式公开数据（46 条推荐 / 34 家实机测评 / 64 条新闻 / 87 篇介绍）。
 
 [↑ 返回目录](#快速导航)
 

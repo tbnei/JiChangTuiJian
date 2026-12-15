@@ -1,9 +1,10 @@
 # 机场新闻完整历史索引
 
-共 **63** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
+共 **64** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-15 | [FlowerCloud花云机场](https://vpspo.net/introductions/FlowerCloud/) | [部分香港节点故障已修复](https://vpspo.net/news/20261215-flowercloud-hk-nodes-restored/)<br>故障已修复 引用原公告： 尊敬的 FlowerCloud 用户: 目前部分香港节点故障，我们正在处理中。 如您有任何问题可随时通过工单 / 官网与我们联系。给您带来不便敬请谅解！ |
 | 2026-12-15 | [FlowerCloud花云机场](https://vpspo.net/introductions/FlowerCloud/) | [部分香港节点故障，正在处理中](https://vpspo.net/news/20261215-flowercloud-hk-nodes-issue/)<br>尊敬的 FlowerCloud 用户: 目前部分香港节点故障，我们正在处理中。 如您有任何问题可随时通过工单 / 官网与我们联系。给您带来不便敬请谅解！ |
 | 2026-12-15 | [AmyTelecom机场](https://vpspo.net/introductions/amy/) | [部分香港节点故障，正在处理中](https://vpspo.net/news/#news-20261215-amy-hk-nodes-issue)<br>目前部分香港节点故障，我们正在处理中 |
 | 2026-12-15 | [LiuLianCloud榴莲云机场](https://vpspo.net/introductions/liulian/) | [系统升级暂停服务，48小时内恢复双倍补偿](https://vpspo.net/news/20261215-liulian-system-maintenance/)<br>📢 系统升级维护公告 因系统后台升级，自本公告发布起暂停服务，预计最迟于 48 小时内恢复。 服务恢复后，将为受影响用户统一补偿 双倍 使用时长。 给大家带来不便，敬请谅解，感谢大… |

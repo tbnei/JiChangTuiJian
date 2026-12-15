@@ -6,7 +6,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-46 条推荐 · 45 家机场 · 34 家实机测评 · 63 条新闻  
+46 条推荐 · 45 家机场 · 34 家实机测评 · 64 条新闻  
 🕒 公开内容更新：`2026-12-15`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -67,6 +67,12 @@
 ## 📰 最新机场新闻
 
 **[FlowerCloud花云机场](https://vpspo.net/introductions/FlowerCloud/)** · 2026-12-15  
+[部分香港节点故障已修复](https://vpspo.net/news/20261215-flowercloud-hk-nodes-restored/)  
+故障已修复 引用原公告： 尊敬的 FlowerCloud 用户: 目前部分香港节点故障，我们正在处理中。 如您有任何问题可随时通过工单 / 官网与我们联系。给您带来不便敬请谅解！
+
+---
+
+**[FlowerCloud花云机场](https://vpspo.net/introductions/FlowerCloud/)** · 2026-12-15  
 [部分香港节点故障，正在处理中](https://vpspo.net/news/20261215-flowercloud-hk-nodes-issue/)  
 尊敬的 FlowerCloud 用户: 目前部分香港节点故障，我们正在处理中。 如您有任何问题可随时通过工单 / 官网与我们联系。给您带来不便敬请谅解！
 
@@ -120,13 +126,13 @@ Ping Network 运营交接及不限时套餐更新公告 尊敬的用户，您好
 
 ---
 
+<details><summary>更多历史新闻（54 条）</summary>
+
 **[NianYun念云机场](https://vpspo.net/introductions/nianyun/)** · 2026-12-13  
 [港台日新美五区扩容，香港4暂缓上线](https://vpspo.net/news/20261213-nianyun-node-expansion/)  
 正在扩容： 🇭🇰香港 状态：✅ 🇹🇼台湾 状态：✅ 🇯🇵日本 状态：✅ 🇸🇬新加坡 状态：✅ 🇺🇸美国 状态：✅ 预计扩充节点与尝试优化部分连接 GPT 6.3 ASTRAS 更新…
 
 ---
-
-<details><summary>更多历史新闻（53 条）</summary>
 
 **[GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/)** · 2026-12-13  
 [联通国际骨干故障已通过路由调整恢复](https://vpspo.net/news/20261213-guga-cug-recovery/)  
@@ -2107,7 +2113,7 @@ HuaHai花海云是一家2026年上线的网络加速服务商，主打精品直�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-15**：同步 VPSPO 正式公开数据（46 条推荐 / 34 家实机测评 / 63 条新闻）
+- **2026-12-15**：同步 VPSPO 正式公开数据（46 条推荐 / 34 家实机测评 / 64 条新闻）
 
 </details>
 
