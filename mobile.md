@@ -66,15 +66,21 @@
 
 ## 📰 最新机场新闻
 
-**[LiuLianCloud榴莲云机场](https://vpspo.net/introductions/liulian/)** · 2026-12-15  
-[系统升级暂停服务，48小时内恢复双倍补偿](https://vpspo.net/news/20261215-liulian-system-maintenance/)  
-📢 系统升级维护公告 因系统后台升级，自本公告发布起暂停服务，预计最迟于 48 小时内恢复。 服务恢复后，将为受影响用户统一补偿 双倍 使用时长。 给大家带来不便，敬请谅解，感谢大…
-
----
-
 **[FlowerCloud花云机场](https://vpspo.net/introductions/FlowerCloud/)** · 2026-12-15  
 [部分香港节点故障，正在处理中](https://vpspo.net/news/20261215-flowercloud-hk-nodes-issue/)  
 尊敬的 FlowerCloud 用户: 目前部分香港节点故障，我们正在处理中。 如您有任何问题可随时通过工单 / 官网与我们联系。给您带来不便敬请谅解！
+
+---
+
+**[AmyTelecom机场](https://vpspo.net/introductions/amy/)** · 2026-12-15  
+[部分香港节点故障，正在处理中](https://vpspo.net/news/#news-20261215-amy-hk-nodes-issue)  
+目前部分香港节点故障，我们正在处理中
+
+---
+
+**[LiuLianCloud榴莲云机场](https://vpspo.net/introductions/liulian/)** · 2026-12-15  
+[系统升级暂停服务，48小时内恢复双倍补偿](https://vpspo.net/news/20261215-liulian-system-maintenance/)  
+📢 系统升级维护公告 因系统后台升级，自本公告发布起暂停服务，预计最迟于 48 小时内恢复。 服务恢复后，将为受影响用户统一补偿 双倍 使用时长。 给大家带来不便，敬请谅解，感谢大…
 
 ---
 
@@ -84,9 +90,9 @@
 
 ---
 
-**[AmyTelecom机场](https://vpspo.net/introductions/amy/)** · 2026-12-15  
-[部分香港节点故障，正在处理中](https://vpspo.net/news/#news-20261215-amy-hk-nodes-issue)  
-目前部分香港节点故障，我们正在处理中
+**[DoroCloud机场](https://vpspo.net/introductions/doro/)** · 2026-12-14  
+[普通与中转套餐新增韩国KT家宽节点](https://vpspo.net/news/20261214-doro-korea-kt-isp-nodes/)  
+普通套餐新增 🇰🇷Korea KT家宽 🇰🇷Korea KT家宽aws中转 🇰🇷Korea KT家宽 专线 🇰🇷Korea KT家宽 神秘优化 中转套餐新增 🇰🇷Korea KT家…
 
 ---
 
@@ -105,12 +111,6 @@
 **[HuaHai花海云机场](https://vpspo.net/introductions/huahai/)** · 2026-12-14  
 [新增机场官网入口与介绍文章](https://vpspo.net/news/20261214-huahai-official-directory-added/)  
 本站新增收录 HuaHai花海云机场官网入口及介绍文章。 官网域名：huahaiyun.online、huahaiyun.xyz、huahaiyun.linhai666.org 点…
-
----
-
-**[DoroCloud机场](https://vpspo.net/introductions/doro/)** · 2026-12-14  
-[普通与中转套餐新增韩国KT家宽节点](https://vpspo.net/news/20261214-doro-korea-kt-isp-nodes/)  
-普通套餐新增 🇰🇷Korea KT家宽 🇰🇷Korea KT家宽aws中转 🇰🇷Korea KT家宽 专线 🇰🇷Korea KT家宽 神秘优化 中转套餐新增 🇰🇷Korea KT家…
 
 ---
 
@@ -140,9 +140,9 @@ Ping Network 运营交接及不限时套餐更新公告 尊敬的用户，您好
 
 ---
 
-**[NIVA Network机场](https://vpspo.net/introductions/niva/)** · 2026-12-12  
-[网络质量下降及未来发展说明](https://vpspo.net/news/20261212-niva-network-quality-future/)  
-NIVA｜关于近期网络质量及未来发展的说明 近期，NIVA 部分普通节点的网络质量出现明显下降，尤其是移动、联通用户在晚高峰时段的使用体验。 移动跨境连接出现阶段性阻断及严重降速…
+**[GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/)** · 2026-12-12  
+[联通主线路故障，受影响流量已切至备用线路](https://vpspo.net/news/20261212-guga-cug-failover/)  
+尊敬的用户： 接上游运营商中国联通（CUG）通知，由于部分网络设备出现异常，与网管系统失去连接，导致主线路服务受到影响。目前联通工程师正在联合总部进行紧急处理及路由调整。 为尽可能…
 
 ---
 
@@ -152,27 +152,9 @@ NIVA｜关于近期网络质量及未来发展的说明 近期，NIVA 部分普�
 
 ---
 
-**[GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/)** · 2026-12-12  
-[联通主线路故障，受影响流量已切至备用线路](https://vpspo.net/news/20261212-guga-cug-failover/)  
-尊敬的用户： 接上游运营商中国联通（CUG）通知，由于部分网络设备出现异常，与网管系统失去连接，导致主线路服务受到影响。目前联通工程师正在联合总部进行紧急处理及路由调整。 为尽可能…
-
----
-
-**[OKyun(OK云)机场](https://vpspo.net/introductions/ok/)** · 2026-12-11  
-[苹果共享ID难保可用，建议自注册外区ID](https://vpspo.net/news/20261211-ok-apple-id-notice/)  
-近日因Apple增强了对AppleID共享的检测力度，本站提供的共享ID无法保证持续可用，您可通过自行注册外区ID以解决该问题，注册时手机可通过其他设备局域网共享代理以实现全局代理…
-
----
-
-**[NianYun念云机场](https://vpspo.net/introductions/nianyun/)** · 2026-12-11  
-[双12月付季付8.6折至25日晚](https://vpspo.net/news/20261211-nianyun-double12-discount/)  
-双12提前开了，不等明天了🤓 优惠码：1212 小而美、恰到好、大满足、大满足Pro，月付和季付都打8.6折。 活动到12月25号晚上，买的时候记得填码，别付完了才想起来（发工单也…
-
----
-
-**[FlyRoute航线网络机场](https://vpspo.net/introductions/FlyRoute/)** · 2026-12-11  
-[新增机场官网入口与介绍文章](https://vpspo.net/news/20261211-flyroute-official-directory-added/)  
-本站新增收录 FlyRoute航线网络机场官网入口及介绍文章。 官网域名：fryun.net 点击官网入口使用本站维护的短链。 本条为本站收录动态，日期采用本次预览录入日期。
+**[NIVA Network机场](https://vpspo.net/introductions/niva/)** · 2026-12-12  
+[网络质量下降及未来发展说明](https://vpspo.net/news/20261212-niva-network-quality-future/)  
+NIVA｜关于近期网络质量及未来发展的说明 近期，NIVA 部分普通节点的网络质量出现明显下降，尤其是移动、联通用户在晚高峰时段的使用体验。 移动跨境连接出现阶段性阻断及严重降速…
 
 ---
 
@@ -182,15 +164,33 @@ NIVA｜关于近期网络质量及未来发展的说明 近期，NIVA 部分普�
 
 ---
 
-**[Taffy塔菲云机场](https://vpspo.net/introductions/taffy/)** · 2026-12-10  
-[官网域名调整，新增主站taffy.my](https://vpspo.net/news/20261210-taffy-official-domain-taffy-my/)  
-taffy官网域名调整 国内直连官网：taffy.wanwan.eu.cc 海外官网：vq.wanwan.biz.id 主站：taffy.my
+**[OKyun(OK云)机场](https://vpspo.net/introductions/ok/)** · 2026-12-11  
+[苹果共享ID难保可用，建议自注册外区ID](https://vpspo.net/news/20261211-ok-apple-id-notice/)  
+近日因Apple增强了对AppleID共享的检测力度，本站提供的共享ID无法保证持续可用，您可通过自行注册外区ID以解决该问题，注册时手机可通过其他设备局域网共享代理以实现全局代理…
+
+---
+
+**[FlyRoute航线网络机场](https://vpspo.net/introductions/FlyRoute/)** · 2026-12-11  
+[新增机场官网入口与介绍文章](https://vpspo.net/news/20261211-flyroute-official-directory-added/)  
+本站新增收录 FlyRoute航线网络机场官网入口及介绍文章。 官网域名：fryun.net 点击官网入口使用本站维护的短链。 本条为本站收录动态，日期采用本次预览录入日期。
+
+---
+
+**[NianYun念云机场](https://vpspo.net/introductions/nianyun/)** · 2026-12-11  
+[双12月付季付8.6折至25日晚](https://vpspo.net/news/20261211-nianyun-double12-discount/)  
+双12提前开了，不等明天了🤓 优惠码：1212 小而美、恰到好、大满足、大满足Pro，月付和季付都打8.6折。 活动到12月25号晚上，买的时候记得填码，别付完了才想起来（发工单也…
 
 ---
 
 **[LiuLianCloud榴莲云机场](https://vpspo.net/introductions/liulian/)** · 2026-12-10  
 [连接超时排查指南](https://vpspo.net/news/20261210-liulian-connection-timeout-guide/)  
 您好老板，如果您这边遇到连接超时的情况，请按以下步骤逐一排查： 1. 确认网络环境：请确认当前是否处于公司内网或校园网环境中（此类网络通常会限制端口或屏蔽连接，建议切换手机热点测试…
+
+---
+
+**[Taffy塔菲云机场](https://vpspo.net/introductions/taffy/)** · 2026-12-10  
+[官网域名调整，新增主站taffy.my](https://vpspo.net/news/20261210-taffy-official-domain-taffy-my/)  
+taffy官网域名调整 国内直连官网：taffy.wanwan.eu.cc 海外官网：vq.wanwan.biz.id 主站：taffy.my
 
 ---
 
@@ -206,21 +206,15 @@ taffy官网域名调整 国内直连官网：taffy.wanwan.eu.cc 海外官网：v
 
 ---
 
-**[SpiderVenomous毒蜘蛛机场](https://vpspo.net/introductions/duzhizhu/)** · 2026-12-09  
-[9折优惠码66F88，12.31到期](https://vpspo.net/news/#news-20261209-duzhizhu-coupon)  
-9折优惠，优惠码：66F88，截止日期：2026 年 12 月 31 日。
-
----
-
 **[DengTa灯塔加速器机场](https://vpspo.net/introductions/dengta/)** · 2026-12-09  
 [解除学术网站.gov域名访问限制](https://vpspo.net/news/20261209-dengta-gov-access-unlocked/)  
 关于学术资源访问优化的通知 近期，灯塔加速器已完成相关网络访问策略调整，正式解除对学术相关网站 .gov 域名的访问限制。 目前，用户可通过灯塔正常访问相关学术研究资源及公开信息网…
 
 ---
 
-**[Taffy塔菲云机场](https://vpspo.net/introductions/taffy/)** · 2026-12-08  
-[亚太线路优化完成，1x下调至0.5x](https://vpspo.net/news/20261208-taffy-asia-pacific-optimization/)  
-❤️ 更新已完成 我们已减少线路复用、精简节点，并大幅减少节点展示数量，同时升级亚太 Gomami 中转带宽。 Gomami 亚太中转倍率已下调，最高倍率控制在 3.8x。亚太地区…
+**[SpiderVenomous毒蜘蛛机场](https://vpspo.net/introductions/duzhizhu/)** · 2026-12-09  
+[9折优惠码66F88，12.31到期](https://vpspo.net/news/#news-20261209-duzhizhu-coupon)  
+9折优惠，优惠码：66F88，截止日期：2026 年 12 月 31 日。
 
 ---
 
@@ -242,21 +236,15 @@ taffy官网域名调整 国内直连官网：taffy.wanwan.eu.cc 海外官网：v
 
 ---
 
+**[Taffy塔菲云机场](https://vpspo.net/introductions/taffy/)** · 2026-12-08  
+[亚太线路优化完成，1x下调至0.5x](https://vpspo.net/news/20261208-taffy-asia-pacific-optimization/)  
+❤️ 更新已完成 我们已减少线路复用、精简节点，并大幅减少节点展示数量，同时升级亚太 Gomami 中转带宽。 Gomami 亚太中转倍率已下调，最高倍率控制在 3.8x。亚太地区…
+
+---
+
 **[YangFanCloud扬帆云机场](https://vpspo.net/introductions/yangfancloud/)** · 2026-12-07  
 [双十二庆典三档优惠](https://vpspo.net/news/20261207-yangfancloud-double-twelve-offers/)  
 🎉 双十二庆典优惠，活动截止 2026 年 12 月 31 日。 - 半年付 9 折，优惠码：halfyear9 - 年付 6.9 折，优惠码：yf5169 - 两年付 6.5 折…
-
----
-
-**[Taffy塔菲云机场](https://vpspo.net/introductions/taffy/)** · 2026-12-07  
-[计划升级中转带宽并下调倍率](https://vpspo.net/news/20261207-taffy-transit-bandwidth-multiplier-plan/)  
-📌 我们近期将再次升级 Gomami 中转带宽。 我们计划精简节点、减少线路复用和节点展示数量，并以 Gomami、Dmit 中转覆盖美洲、欧洲和亚洲线路，推进全线优化。 根据与同…
-
----
-
-**[KenDeJi肯の机机场](https://vpspo.net/introductions/kendeji/)** · 2026-12-07  
-[热更新完成，长连接响应优化](https://vpspo.net/news/#news-20261207-kendeji-hotfix-long-connection)  
-热更新补丁完成：本次更新改善了大量用户同时在线时，部分长连接偶尔响应变慢的问题。对于需要长时间保持连接的业务，出现短时延迟波动的风险更低。
 
 ---
 
@@ -266,9 +254,15 @@ taffy官网域名调整 国内直连官网：taffy.wanwan.eu.cc 海外官网：v
 
 ---
 
-**[Taffy塔菲云机场](https://vpspo.net/introductions/taffy/)** · 2026-12-06  
-[亚太线路调整，香港Gomami恢复](https://vpspo.net/news/20261206-taffy-asia-pacific-routes/)  
-❤️🇭🇰 HK-Gomami 已恢复 我们对亚太区域线路做出调整，下架 Layer 系列，Gomami 已全线接驳亚太区域优化。 香港 🇭🇰 Gomami 已恢复上线，香港 🇭🇰…
+**[KenDeJi肯の机机场](https://vpspo.net/introductions/kendeji/)** · 2026-12-07  
+[热更新完成，长连接响应优化](https://vpspo.net/news/#news-20261207-kendeji-hotfix-long-connection)  
+热更新补丁完成：本次更新改善了大量用户同时在线时，部分长连接偶尔响应变慢的问题。对于需要长时间保持连接的业务，出现短时延迟波动的风险更低。
+
+---
+
+**[Taffy塔菲云机场](https://vpspo.net/introductions/taffy/)** · 2026-12-07  
+[计划升级中转带宽并下调倍率](https://vpspo.net/news/20261207-taffy-transit-bandwidth-multiplier-plan/)  
+📌 我们近期将再次升级 Gomami 中转带宽。 我们计划精简节点、减少线路复用和节点展示数量，并以 Gomami、Dmit 中转覆盖美洲、欧洲和亚洲线路，推进全线优化。 根据与同…
 
 ---
 
@@ -278,15 +272,21 @@ NIVA｜关于官网基础设施升级及迁移的预告 尊敬的 NIVA 用户：
 
 ---
 
+**[Taffy塔菲云机场](https://vpspo.net/introductions/taffy/)** · 2026-12-06  
+[亚太线路调整，香港Gomami恢复](https://vpspo.net/news/20261206-taffy-asia-pacific-routes/)  
+❤️🇭🇰 HK-Gomami 已恢复 我们对亚太区域线路做出调整，下架 Layer 系列，Gomami 已全线接驳亚太区域优化。 香港 🇭🇰 Gomami 已恢复上线，香港 🇭🇰…
+
+---
+
 **[TAG专线机场](https://vpspo.net/introductions/TAG/)** · 2026-12-05  
 [域名污染补偿与菲律宾线路更换](https://vpspo.net/news/20261205-tag-domain-philippines-update/)  
 域名污染情况公告 域名污染处理和功能宕机的补偿 由于近期域名污染，请尽快更新订阅和模块，以恢复正常使用。 SSH 白名单功能已恢复。自 20 日起，同步功能曾因外部配置问题宕机。…
 
 ---
 
-**[Taffy塔菲云机场](https://vpspo.net/introductions/taffy/)** · 2026-12-05  
-[新增国内直连官网，订阅需重新获取](https://vpspo.net/news/20261205-taffy-direct-official-site/)  
-🧭由于旧域名国内dns已经被污染，导致无法进行直连 我们已添加新的官网域名:taffy☁️ ✈️该网址可在国内进行直连 纯海外不可直连官网域名:taffy🌧 ✅该网址适用具备翻墙条…
+**[GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/)** · 2026-12-05  
+[新增10个3.5倍IEPL节点](https://vpspo.net/news/20261205-guga-iepl-nodes/)  
+3.5 倍 IEPL 专线节点上线通知 我们已上线 3.5 倍 IEPL 节点，覆盖香港、日本、新加坡、台湾和美国 5 个地区，每个地区 2 个节点，共 10 个节点。 上线节点与…
 
 ---
 
@@ -302,21 +302,21 @@ M78星云双十二特别活动！ 一、优惠码 1. 季付 8.5 折优惠码：s
 
 ---
 
-**[GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/)** · 2026-12-05  
-[新增10个3.5倍IEPL节点](https://vpspo.net/news/20261205-guga-iepl-nodes/)  
-3.5 倍 IEPL 专线节点上线通知 我们已上线 3.5 倍 IEPL 节点，覆盖香港、日本、新加坡、台湾和美国 5 个地区，每个地区 2 个节点，共 10 个节点。 上线节点与…
-
----
-
-**[EdNovas云机场](https://vpspo.net/introductions/ednovas/)** · 2026-12-04  
-[新增5个加拿大Telus家宽节点](https://vpspo.net/news/20261204-ednovas-telus-nodes/)  
-新上加拿大Telus家宽节点X5（5个不同IP的） 需要更新订阅获取，仅限权宜/拮据及以上套餐有。目前是测试阶段，看下效果怎么样，后期可能持续上新法国和美国的同样的高质量家宽IP节…
+**[Taffy塔菲云机场](https://vpspo.net/introductions/taffy/)** · 2026-12-05  
+[新增国内直连官网，订阅需重新获取](https://vpspo.net/news/20261205-taffy-direct-official-site/)  
+🧭由于旧域名国内dns已经被污染，导致无法进行直连 我们已添加新的官网域名:taffy☁️ ✈️该网址可在国内进行直连 纯海外不可直连官网域名:taffy🌧 ✅该网址适用具备翻墙条…
 
 ---
 
 **[DengTa灯塔加速器机场](https://vpspo.net/introductions/dengta/)** · 2026-12-04  
 [洛杉矶和东京家宽节点扩容](https://vpspo.net/news/20261204-dengta-residential-expansion/)  
 【线路扩容通知】 近期我们上线了美国家宽节点，和部分日本家宽节点 广受大家好评 每一个家宽节点，我们为了保证大家的体验和IP纯净度，我们实行容量限制策略，每一个节点最多连接20用户…
+
+---
+
+**[EdNovas云机场](https://vpspo.net/introductions/ednovas/)** · 2026-12-04  
+[新增5个加拿大Telus家宽节点](https://vpspo.net/news/20261204-ednovas-telus-nodes/)  
+新上加拿大Telus家宽节点X5（5个不同IP的） 需要更新订阅获取，仅限权宜/拮据及以上套餐有。目前是测试阶段，看下效果怎么样，后期可能持续上新法国和美国的同样的高质量家宽IP节…
 
 ---
 
@@ -332,15 +332,21 @@ M78星云双十二特别活动！ 一、优惠码 1. 季付 8.5 折优惠码：s
 
 ---
 
-**[Taffy塔菲云机场](https://vpspo.net/introductions/taffy/)** · 2026-12-02  
-[台湾实验节点恢复上架，多地扩容优化线路](https://vpspo.net/news/20261202-taffy-network-optimization/)  
-已恢复上架实验性TW🇹🇼 已对🇺🇸Dmit美区增设多台机器应对负载，带宽最低冗余20gbps。 已对🇩🇪Gomami德区增设一台，带宽冗余10gbps。 已对🇭🇰HK港区做出必要改…
+**[ChuiXueCloud吹雪云机场](https://vpspo.net/introductions/chuixuecloud/)** · 2026-12-02  
+[多地节点扩容升级，连接异常请重新导入订阅](https://vpspo.net/news/20261202-chuixuecloud-network-upgrade/)  
+对于今天下午节点频繁掉线给大家带来的不便，我们深表歉意。为完成升级，期间反复重启服务器在所难免，感谢大家的理解。 本次优化包括： 1、优化晚高峰负载与流量均衡，降低节点丢包和延迟…
 
 ---
 
 **[NiuNiu牛牛机场](https://vpspo.net/introductions/niuniu/)** · 2026-12-02  
 [CF优选可按运营商选入口，适配Surge](https://vpspo.net/news/20261202-niuniu-cf-entry-surge-support/)  
 🚀 大牛牛机场｜CF 优选入口与 Surge 支持 CF 优选节点可按运营商选择入口。订阅地址末尾加一个参数后更新： • 电信 isp=ct → 172.\*\*.\*\*.\*\* • 移动…
+
+---
+
+**[DengTa灯塔加速器机场](https://vpspo.net/introductions/dengta/)** · 2026-12-02  
+[日本家宽节点上线测试，预计测试七天](https://vpspo.net/news/20261202-dengta-japan-residential-test/)  
+【节点更新】 日本家宽节点正式上线，目前为测试性，意在测试该机房和IP稳定度，业务可靠性 期间可能会针对线路进行频繁调整，预计测试时间为7天 7天后若没有收到用户严重问题反馈，我们…
 
 ---
 
@@ -356,21 +362,15 @@ M78星云双十二特别活动！ 一、优惠码 1. 季付 8.5 折优惠码：s
 
 ---
 
-**[DengTa灯塔加速器机场](https://vpspo.net/introductions/dengta/)** · 2026-12-02  
-[日本家宽节点上线测试，预计测试七天](https://vpspo.net/news/20261202-dengta-japan-residential-test/)  
-【节点更新】 日本家宽节点正式上线，目前为测试性，意在测试该机房和IP稳定度，业务可靠性 期间可能会针对线路进行频繁调整，预计测试时间为7天 7天后若没有收到用户严重问题反馈，我们…
+**[Taffy塔菲云机场](https://vpspo.net/introductions/taffy/)** · 2026-12-02  
+[台湾实验节点恢复上架，多地扩容优化线路](https://vpspo.net/news/20261202-taffy-network-optimization/)  
+已恢复上架实验性TW🇹🇼 已对🇺🇸Dmit美区增设多台机器应对负载，带宽最低冗余20gbps。 已对🇩🇪Gomami德区增设一台，带宽冗余10gbps。 已对🇭🇰HK港区做出必要改…
 
 ---
 
-**[ChuiXueCloud吹雪云机场](https://vpspo.net/introductions/chuixuecloud/)** · 2026-12-02  
-[多地节点扩容升级，连接异常请重新导入订阅](https://vpspo.net/news/20261202-chuixuecloud-network-upgrade/)  
-对于今天下午节点频繁掉线给大家带来的不便，我们深表歉意。为完成升级，期间反复重启服务器在所难免，感谢大家的理解。 本次优化包括： 1、优化晚高峰负载与流量均衡，降低节点丢包和延迟…
-
----
-
-**[KenDeJi肯の机机场](https://vpspo.net/introductions/kendeji/)** · 2026-12-01  
-[美国节点升级预计补偿七天须全设备更新订阅](https://vpspo.net/news/20261201-kendeji-service-update/)  
-对于近期服务不稳定给您带来的不便，我们深表歉意。针对目前的节点波动及后续安排，现向大家同步最新进展： 一、美国节点采购与升级 美国节点目前正在进行新资源采购与升级工作，期间请大家耐…
+**[9527机场](https://vpspo.net/introductions/9527/)** · 2026-12-01  
+[邀12位付费用户送50G季付套餐，可叠加](https://vpspo.net/news/20261201-9527-invitation-rewards/)  
+🎁 9527VPN 邀请好友奖励活动 邀请好友，付费订阅，免费领取流量套餐！邀请越多，奖励越多！ 🎉 邀请奖励规则 邀请 12 人：奖励 50G 季付套餐 × 1 邀请 24 人：…
 
 ---
 
@@ -386,9 +386,9 @@ M78星云双十二特别活动！ 一、优惠码 1. 季付 8.5 折优惠码：s
 
 ---
 
-**[9527机场](https://vpspo.net/introductions/9527/)** · 2026-12-01  
-[邀12位付费用户送50G季付套餐，可叠加](https://vpspo.net/news/20261201-9527-invitation-rewards/)  
-🎁 9527VPN 邀请好友奖励活动 邀请好友，付费订阅，免费领取流量套餐！邀请越多，奖励越多！ 🎉 邀请奖励规则 邀请 12 人：奖励 50G 季付套餐 × 1 邀请 24 人：…
+**[KenDeJi肯の机机场](https://vpspo.net/introductions/kendeji/)** · 2026-12-01  
+[美国节点升级预计补偿七天须全设备更新订阅](https://vpspo.net/news/20261201-kendeji-service-update/)  
+对于近期服务不稳定给您带来的不便，我们深表歉意。针对目前的节点波动及后续安排，现向大家同步最新进展： 一、美国节点采购与升级 美国节点目前正在进行新资源采购与升级工作，期间请大家耐…
 
 ---
 
@@ -416,9 +416,9 @@ GFW持续干扰，会标记用户的出口国内 IP 进行反向墙，造成服�
 
 ---
 
-**[Taffy塔菲云机场](https://vpspo.net/introductions/taffy/)** · 2026-11-25  
-[黑五指定套餐七折，两款限量套餐各十席](https://vpspo.net/news/20261125-taffy-black-friday-offers/)  
-❤️taffy云·黑五来袭【11.25-28】 各位股东们，总裁们晚上好！ 本来想了很多要与大家说的话，但是落笔又不知该如何表达了 一路走来，也感谢站内会员用户的支持与affman…
+**[NowHere机场](https://vpspo.net/introductions/nowhere/)** · 2026-11-25  
+[旧址访问异常启用新域名，账号订阅不受影响](https://vpspo.net/news/20261125-nowhere-official-domain-change/)  
+关于启用新用户官网域名的通知 各位 Nowhere Network 用户： 近期旧官网地址在部分地区和网络环境下无法正常访问。为保障大家正常登录与使用，我们已启用全新官网地址： 最…
 
 ---
 
@@ -428,9 +428,9 @@ GFW持续干扰，会标记用户的出口国内 IP 进行反向墙，造成服�
 
 ---
 
-**[NowHere机场](https://vpspo.net/introductions/nowhere/)** · 2026-11-25  
-[旧址访问异常启用新域名，账号订阅不受影响](https://vpspo.net/news/20261125-nowhere-official-domain-change/)  
-关于启用新用户官网域名的通知 各位 Nowhere Network 用户： 近期旧官网地址在部分地区和网络环境下无法正常访问。为保障大家正常登录与使用，我们已启用全新官网地址： 最…
+**[Taffy塔菲云机场](https://vpspo.net/introductions/taffy/)** · 2026-11-25  
+[黑五指定套餐七折，两款限量套餐各十席](https://vpspo.net/news/20261125-taffy-black-friday-offers/)  
+❤️taffy云·黑五来袭【11.25-28】 各位股东们，总裁们晚上好！ 本来想了很多要与大家说的话，但是落笔又不知该如何表达了 一路走来，也感谢站内会员用户的支持与affman…
 
 ---
 
