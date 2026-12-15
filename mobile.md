@@ -6,8 +6,8 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-46 条推荐 · 45 家机场 · 34 家实机测评 · 64 条新闻  
-🕒 公开内容更新：`2026-12-15`  
+46 条推荐 · 45 家机场 · 34 家实机测评 · 65 条新闻  
+🕒 公开内容更新：`2026-12-16`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
 <a id="快速导航"></a>
@@ -66,6 +66,12 @@
 
 ## 📰 最新机场新闻
 
+**[FlowerCloud花云机场](https://vpspo.net/introductions/FlowerCloud/)** · 2026-12-16  
+[27年1月25日晚东京IIJ节点维护](https://vpspo.net/news/20261216-flowercloud-tokyo-iij-maintenance/)  
+尊敬的 FlowerCloud 用户: 我们将于北京时间 2027/1/25 23:00～2027/1/26 04:00 对 Internet Initiative Japan I…
+
+---
+
 **[FlowerCloud花云机场](https://vpspo.net/introductions/FlowerCloud/)** · 2026-12-15  
 [部分香港节点故障已修复](https://vpspo.net/news/20261215-flowercloud-hk-nodes-restored/)  
 &gt; 尊敬的 FlowerCloud 用户: &gt; 目前部分香港节点故障，我们正在处理中。 &gt; 如您有任何问题可随时通过工单 / 官网与我们联系。给您带来不便敬请谅解！ 故障已修复
@@ -120,13 +126,13 @@
 
 ---
 
+<details><summary>更多历史新闻（55 条）</summary>
+
 **[Qcloud(Ping)机场](https://vpspo.net/introductions/qcloud/)** · 2026-12-13  
 [QCloud接手运营，换新官网不限时翻倍](https://vpspo.net/news/20261213-qcloud-handover-unlimited-update/)  
 Ping Network 运营交接及不限时套餐更新公告 尊敬的用户，您好： Ping Network 现已由 Q Cloud 团队接手运营。Q Cloud 运营团队全员均常驻马来亚…
 
 ---
-
-<details><summary>更多历史新闻（54 条）</summary>
 
 **[NianYun念云机场](https://vpspo.net/introductions/nianyun/)** · 2026-12-13  
 [港台日新美五区扩容，香港4暂缓上线](https://vpspo.net/news/20261213-nianyun-node-expansion/)  
@@ -1131,7 +1137,7 @@ Speedtest 370.69 / 105.88 Mbps；延迟 95ms；YouTube 3840x2160@30 / 3840x2160@
 YY90
 ```
 
-🟢 剩75天
+🟢 剩74天
 
 ---
 
@@ -1144,7 +1150,7 @@ YY90
 1212
 ```
 
-🟢 剩10天
+🟢 剩9天
 适用条件：下单时填写优惠码；付款后不补优惠。公告截止表述为12月25号晚上，未提供具体时刻。
 
 ---
@@ -1158,7 +1164,7 @@ YY90
 2026DOUBLE12BASIC
 ```
 
-🟢 剩2天
+🟢 剩1天
 
 ---
 
@@ -1171,7 +1177,7 @@ YY90
 2026DOUBLE12
 ```
 
-🟢 剩2天
+🟢 剩1天
 
 ---
 
@@ -1184,7 +1190,7 @@ YY90
 66F88
 ```
 
-🟢 剩16天
+🟢 剩15天
 
 ---
 
@@ -1197,7 +1203,7 @@ YY90
 stepfly
 ```
 
-🟢 剩16天
+🟢 剩15天
 
 ---
 
@@ -1210,7 +1216,7 @@ stepfly
 halfyear9
 ```
 
-🟢 剩16天
+🟢 剩15天
 
 ---
 
@@ -1223,7 +1229,7 @@ halfyear9
 jf5169
 ```
 
-🟢 剩16天
+🟢 剩15天
 
 ---
 
@@ -1236,7 +1242,7 @@ jf5169
 jff5165
 ```
 
-🟢 剩16天
+🟢 剩15天
 
 ---
 
@@ -1249,7 +1255,7 @@ jff5165
 halfyear9
 ```
 
-🟢 剩16天
+🟢 剩15天
 
 ---
 
@@ -1262,7 +1268,7 @@ halfyear9
 yf5169
 ```
 
-🟢 剩16天
+🟢 剩15天
 
 ---
 
@@ -1275,7 +1281,7 @@ yf5169
 yf5165
 ```
 
-🟢 剩16天
+🟢 剩15天
 
 ---
 
@@ -1288,7 +1294,7 @@ yf5165
 season85
 ```
 
-🟢 剩1天
+🟢 剩0天
 适用条件：可在商店购买，iOS 用户需通过官网购买
 
 ---
@@ -1302,7 +1308,7 @@ season85
 halfyear82
 ```
 
-🟢 剩1天
+🟢 剩0天
 适用条件：可在商店购买，iOS 用户需通过官网购买
 
 ---
@@ -1316,7 +1322,7 @@ halfyear82
 year80
 ```
 
-🟢 剩1天
+🟢 剩0天
 适用条件：可在商店购买，iOS 用户需通过官网购买
 
 ---
@@ -1330,7 +1336,7 @@ year80
 M7VL8SAK5R
 ```
 
-🟢 剩16天
+🟢 剩15天
 适用条件：不包括 Air / 企业套餐；依据已收录的花云官方公告
 
 ---
@@ -2109,11 +2115,11 @@ HuaHai花海云是一家2026年上线的网络加速服务商，主打精品直�
 
 ## 🗓️ 历史更新记录
 
-当前正式公开版本内容日期：`2026-12-15`。完整历史见 [CHANGELOG.md](CHANGELOG.md)。
+当前正式公开版本内容日期：`2026-12-16`。完整历史见 [CHANGELOG.md](CHANGELOG.md)。
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-15**：同步 VPSPO 正式公开数据（46 条推荐 / 34 家实机测评 / 64 条新闻）
+- **2026-12-16**：同步 VPSPO 正式公开数据（46 条推荐 / 34 家实机测评 / 65 条新闻）
 
 </details>
 

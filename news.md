@@ -1,9 +1,10 @@
 # 机场新闻完整历史索引
 
-共 **64** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
+共 **65** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-16 | [FlowerCloud花云机场](https://vpspo.net/introductions/FlowerCloud/) | [27年1月25日晚东京IIJ节点维护](https://vpspo.net/news/20261216-flowercloud-tokyo-iij-maintenance/)<br>尊敬的 FlowerCloud 用户: 我们将于北京时间 2027/1/25 23:00～2027/1/26 04:00 对 Internet Initiative Japan I… |
 | 2026-12-15 | [FlowerCloud花云机场](https://vpspo.net/introductions/FlowerCloud/) | [部分香港节点故障已修复](https://vpspo.net/news/20261215-flowercloud-hk-nodes-restored/)<br>&gt; 尊敬的 FlowerCloud 用户: &gt; 目前部分香港节点故障，我们正在处理中。 &gt; 如您有任何问题可随时通过工单 / 官网与我们联系。给您带来不便敬请谅解！ 故障已修复 |
 | 2026-12-15 | [FlowerCloud花云机场](https://vpspo.net/introductions/FlowerCloud/) | [部分香港节点故障，正在处理中](https://vpspo.net/news/20261215-flowercloud-hk-nodes-issue/)<br>尊敬的 FlowerCloud 用户: 目前部分香港节点故障，我们正在处理中。 如您有任何问题可随时通过工单 / 官网与我们联系。给您带来不便敬请谅解！ |
 | 2026-12-15 | [AmyTelecom机场](https://vpspo.net/introductions/amy/) | [部分香港节点故障，正在处理中](https://vpspo.net/news/#news-20261215-amy-hk-nodes-issue)<br>目前部分香港节点故障，我们正在处理中 |
