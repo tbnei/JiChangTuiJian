@@ -1,10 +1,11 @@
 # 机场新闻完整历史索引
 
-共 **62** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
+共 **63** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
 | 2026-12-15 | [LiuLianCloud榴莲云机场](https://vpspo.net/introductions/liulian/) | [系统升级暂停服务，48小时内恢复双倍补偿](https://vpspo.net/news/20261215-liulian-system-maintenance/)<br>📢 系统升级维护公告 因系统后台升级，自本公告发布起暂停服务，预计最迟于 48 小时内恢复。 服务恢复后，将为受影响用户统一补偿 双倍 使用时长。 给大家带来不便，敬请谅解，感谢大… |
+| 2026-12-15 | [FlowerCloud花云机场](https://vpspo.net/introductions/FlowerCloud/) | [部分香港节点故障，正在处理中](https://vpspo.net/news/20261215-flowercloud-hk-nodes-issue/)<br>尊敬的 FlowerCloud 用户: 目前部分香港节点故障，我们正在处理中。 如您有任何问题可随时通过工单 / 官网与我们联系。给您带来不便敬请谅解！ |
 | 2026-12-15 | [feiniao飞鸟加速机场](https://vpspo.net/introductions/feiniao/) | [警惕苹果商店盗版，官方版为云翼加速器](https://vpspo.net/news/20261215-feiniao-fake-app-warning/)<br>近期 App Store 出现多款名为「飞鸟VPN」「飞鸟加速器」的应用。上述应用均为盗版，非我们开发或运营，与我们无任何关联，请勿下载、登录或付款。 飞鸟加速在 App Stor… |
 | 2026-12-15 | [AmyTelecom机场](https://vpspo.net/introductions/amy/) | [部分香港节点故障，正在处理中](https://vpspo.net/news/#news-20261215-amy-hk-nodes-issue)<br>目前部分香港节点故障，我们正在处理中 |
 | 2026-12-14 | [YiYun逸云机场](https://vpspo.net/introductions/yiyun/) | [冬季9折优惠码YY90，至27年2月底](https://vpspo.net/news/20261214-yiyun-winter-coupon/)<br>❄️ 逸云 · 冬季九折 冬日福利，订阅立省 10%！结算时输入优惠码 YY90，即享 9 折。 活动截至 2027 年 2 月 28 日 23:59（北京时间）。 |
