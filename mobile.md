@@ -6,7 +6,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-46 条推荐 · 45 家机场 · 33 家实机测评 · 63 条新闻  
+46 条推荐 · 45 家机场 · 34 家实机测评 · 63 条新闻  
 🕒 公开内容更新：`2026-12-15`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -454,6 +454,13 @@ GFW持续干扰，会标记用户的出口国内 IP 进行反向墙，造成服�
 
 ## 📊 最新机场实机测评
 
+**[HuaHai花海云](https://to.iix.im/hh01)**  
+2026-12-15 · 首次  
+Speedtest 91.5 / 122 Mbps；延迟 320ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 18.0s；IPPure 41%  
+[实机测评](https://vpspo.net/airports/dc6459c41e8005e8d051edcb34193a35/latest/) · [历史测评](https://vpspo.net/airports/dc6459c41e8005e8d051edcb34193a35/history/)
+
+---
+
 **[XSUS十八线小](https://to.iix.im/xsus02)**  
 2026-12-14 · 复测  
 Speedtest 327 / 14.6 Mbps；延迟 229ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 31.1s；IPPure 65%  
@@ -531,14 +538,14 @@ Speedtest 326 / 41.6 Mbps；延迟 98ms；YouTube 3840x2160@30 / 3840x2160@30；
 
 ---
 
+<details><summary>更多历史实机测评（22 家）</summary>
+
 **[YiYun逸云](https://to.iix.im/yi01)**  
 2026-12-06 · 首次  
 Speedtest 28.9 / 98.4 Mbps；延迟 431ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 20%  
 [实机测评](https://vpspo.net/airports/19a3bf8bab9c365fe66b8eaf72a93f45/latest/) · [历史测评](https://vpspo.net/airports/19a3bf8bab9c365fe66b8eaf72a93f45/history/)
 
 ---
-
-<details><summary>更多历史实机测评（21 家）</summary>
 
 **[NianYun念云](https://to.iix.im/xny01)**  
 2026-12-06 · 首次  
@@ -2084,7 +2091,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 **[HuaHai花海云机场](https://vpspo.net/introductions/huahai/)**  
 HuaHai花海云是一家2026年上线的网络加速服务商，主打精品直连、海外中转及云厂商优化线路，采用VLESS、Hysteria2等协议。节点覆盖香港、台湾、日本、韩国、新加坡、美国及欧洲部分地区，提供月付和不限时流量…  
-
+[实机测评](https://vpspo.net/airports/dc6459c41e8005e8d051edcb34193a35/latest/)
 
 
 ---
@@ -2100,7 +2107,7 @@ HuaHai花海云是一家2026年上线的网络加速服务商，主打精品直�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-15**：同步 VPSPO 正式公开数据（46 条推荐 / 33 家实机测评 / 63 条新闻）
+- **2026-12-15**：同步 VPSPO 正式公开数据（46 条推荐 / 34 家实机测评 / 63 条新闻）
 
 </details>
 

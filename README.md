@@ -16,7 +16,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 - 🌐 **正式测评网站**：[https://vpspo.net/](https://vpspo.net/)
 - 🧭 **永久官方导航**：[https://vpspo.com/](https://vpspo.com/)
-- 📈 **公开数据统计**：共 **46** 条推荐记录（**45** 家独立机场）｜**33** 家实机测评｜**63** 条正式新闻｜**87** 篇机场介绍
+- 📈 **公开数据统计**：共 **46** 条推荐记录（**45** 家独立机场）｜**34** 家实机测评｜**63** 条正式新闻｜**87** 篇机场介绍
 - 🕒 **最后一次真实公开内容更新**：`2026-12-15`
 
 <a id="快速导航"></a>
@@ -120,6 +120,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 机场 | 测评日期 | 核心测评摘要 | 完整报告 |
 |---|---|---|---|
+| [HuaHai花海云](https://to.iix.im/hh01) | 2026-12-15（首次） | Speedtest 91.5 / 122 Mbps；延迟 320ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 18.0s；IPPure 41% | [查看报告](https://vpspo.net/airports/dc6459c41e8005e8d051edcb34193a35/latest/) |
 | [XSUS十八线小](https://to.iix.im/xsus02) | 2026-12-14（复测） | Speedtest 327 / 14.6 Mbps；延迟 229ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 31.1s；IPPure 65% | [查看报告](https://vpspo.net/airports/074a1e8a5dbfa0b0c1e758a82d7f3247/latest/) |
 | [bygcloud白月光专线](https://to.iix.im/byg02) | 2026-12-13（复测） | Speedtest 298 / 52 Mbps；延迟 86ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 18.7s；IPPure 89% | [查看报告](https://vpspo.net/airports/51ea2a9edd5623e565e12f962b36326f/latest/) |
 | [YtooVPN歪兔专线](https://to.iix.im/yt01) | 2026-12-13（复测） | Speedtest 381 / 22.2 Mbps；延迟 125ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 19.1s；IPPure 90% | [查看报告](https://vpspo.net/airports/b89d69be5f7236b78267bd545e398c6f/latest/) |
@@ -131,12 +132,12 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | [JFCloud疾风云](https://to.iix.im/jf01) | 2026-12-07（首次） | Speedtest 76.6 / 90.3 Mbps；延迟 63ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 89% | [查看报告](https://vpspo.net/airports/1d06a3c01f9fbc176b0873c795cfc368/latest/) |
 | [StepFly阶跃云](https://to.iix.im/sf01) | 2026-12-07（首次） | Speedtest 1.45 / 31.9 Mbps；延迟 270ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 93% | [查看报告](https://vpspo.net/airports/95d02b462c4f6c4df68a437a600eb399/latest/) |
 | [KooDog酷狗](https://to.iix.im/kg01) | 2026-12-06（首次） | Speedtest 326 / 41.6 Mbps；延迟 98ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 88% | [查看报告](https://vpspo.net/airports/5b8afac3b59d9b0671733a102ac84687/latest/) |
-| [YiYun逸云](https://to.iix.im/yi01) | 2026-12-06（首次） | Speedtest 28.9 / 98.4 Mbps；延迟 431ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 20% | [查看报告](https://vpspo.net/airports/19a3bf8bab9c365fe66b8eaf72a93f45/latest/) |
 
-<details><summary>展开更多历史实机测评（共 21 家，或查看完整 <a href="reviews.md">reviews.md</a>）</summary>
+<details><summary>展开更多历史实机测评（共 22 家，或查看完整 <a href="reviews.md">reviews.md</a>）</summary>
 
 | 机场 | 测评日期 | 核心测评摘要 | 完整报告 |
 |---|---|---|---|
+| [YiYun逸云](https://to.iix.im/yi01) | 2026-12-06（首次） | Speedtest 28.9 / 98.4 Mbps；延迟 431ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 20% | [查看报告](https://vpspo.net/airports/19a3bf8bab9c365fe66b8eaf72a93f45/latest/) |
 | [NianYun念云](https://to.iix.im/xny01) | 2026-12-06（首次） | Speedtest 126 / 127 Mbps；延迟 58ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 64% | [查看报告](https://vpspo.net/airports/ba7f74d5f273313de0eab73df6a09add/latest/) |
 | [FlowerCloud花云](https://to.iix.im/fc01) | 2026-12-04（首次） | Speedtest 382 / 170 Mbps；延迟 146ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 84% | [查看报告](https://vpspo.net/airports/5f2507c92a92ad74a3066884a9c29623/latest/) |
 | [M78星云](https://to.iix.im/xy03) | 2026-12-03（首次） | Speedtest 82.8 / 205 Mbps；延迟 —；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 89% | [查看报告](https://vpspo.net/airports/6bf8efe7118dc7464f710176a4824e56/latest/) |
@@ -428,7 +429,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 仅在真实公开内容发生变化时记录更新，完整历史同步日志见 [CHANGELOG.md](CHANGELOG.md)。
 
-- `2026-12-15`：同步 VPSPO 正式公开数据（46 条推荐 / 33 家实机测评 / 63 条新闻 / 87 篇介绍）。
+- `2026-12-15`：同步 VPSPO 正式公开数据（46 条推荐 / 34 家实机测评 / 63 条新闻 / 87 篇介绍）。
 
 [↑ 返回目录](#快速导航)
 

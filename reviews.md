@@ -1,9 +1,10 @@
 # 实机测评与历史报告索引
 
-共 **33** 家已完成实机测评的机场（最新测评日期 `2026-12-14`）。返回 [README.md](README.md)。
+共 **34** 家已完成实机测评的机场（最新测评日期 `2026-12-15`）。返回 [README.md](README.md)。
 
 | 机场 | 类型 | 测评日期 | 报告数 | 核心测评摘要 | 完整报告 |
 |---|---|---|---|---|---|
+| [HuaHai花海云](https://to.iix.im/hh01) | 首次 | 2026-12-15 | 1 | Speedtest 91.5 / 122 Mbps；延迟 320ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 18.0s；IPPure 41% | [最新报告](https://vpspo.net/airports/dc6459c41e8005e8d051edcb34193a35/latest/) · [历史](https://vpspo.net/airports/dc6459c41e8005e8d051edcb34193a35/history/) |
 | [XSUS十八线小](https://to.iix.im/xsus02) | 复测 | 2026-12-14 | 2 | Speedtest 327 / 14.6 Mbps；延迟 229ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 31.1s；IPPure 65% | [最新报告](https://vpspo.net/airports/074a1e8a5dbfa0b0c1e758a82d7f3247/latest/) · [历史](https://vpspo.net/airports/074a1e8a5dbfa0b0c1e758a82d7f3247/history/) |
 | [bygcloud白月光专线](https://to.iix.im/byg02) | 复测 | 2026-12-13 | 4 | Speedtest 298 / 52 Mbps；延迟 86ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 18.7s；IPPure 89% | [最新报告](https://vpspo.net/airports/51ea2a9edd5623e565e12f962b36326f/latest/) · [历史](https://vpspo.net/airports/51ea2a9edd5623e565e12f962b36326f/history/) |
 | [YtooVPN歪兔专线](https://to.iix.im/yt01) | 复测 | 2026-12-13 | 3 | Speedtest 381 / 22.2 Mbps；延迟 125ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 19.1s；IPPure 90% | [最新报告](https://vpspo.net/airports/b89d69be5f7236b78267bd545e398c6f/latest/) · [历史](https://vpspo.net/airports/b89d69be5f7236b78267bd545e398c6f/history/) |
