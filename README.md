@@ -16,8 +16,8 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 - 🌐 **正式测评网站**：[https://vpspo.net/](https://vpspo.net/)
 - 🧭 **永久官方导航**：[https://vpspo.com/](https://vpspo.com/)
-- 📈 **公开数据统计**：共 **46** 条推荐记录（**45** 家独立机场）｜**33** 家实机测评｜**59** 条正式新闻｜**87** 篇机场介绍
-- 🕒 **最后一次真实公开内容更新**：`2026-12-14`
+- 📈 **公开数据统计**：共 **46** 条推荐记录（**45** 家独立机场）｜**33** 家实机测评｜**60** 条正式新闻｜**87** 篇机场介绍
+- 🕒 **最后一次真实公开内容更新**：`2026-12-15`
 
 <a id="快速导航"></a>
 
@@ -41,6 +41,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-15 | [feiniao飞鸟加速机场](https://vpspo.net/introductions/feiniao/) | [警惕苹果商店盗版，官方版为云翼加速器](https://vpspo.net/news/20261215-feiniao-fake-app-warning/)<br>近期 App Store 出现多款名为「飞鸟VPN」「飞鸟加速器」的应用。上述应用均为盗版，非我们开发或运营，与我们无任何关联，请勿下载、登录或付款。 飞鸟加速在 App Stor… |
 | 2026-12-14 | [YiYun逸云机场](https://vpspo.net/introductions/yiyun/) | [冬季9折优惠码YY90，至27年2月底](https://vpspo.net/news/20261214-yiyun-winter-coupon/)<br>❄️ 逸云 · 冬季九折 冬日福利，订阅立省 10%！结算时输入优惠码 YY90，即享 9 折。 活动截至 2027 年 2 月 28 日 23:59（北京时间）。 |
 | 2026-12-14 | [Taffy塔菲云机场](https://vpspo.net/introductions/taffy/) | [美区Dmit维护，新上0.5x美区线路](https://vpspo.net/news/20261214-taffy-us-dmit-maintenance/)<br>❤️美区🇺🇸Dmit直连系列已进入维护 请使用其他US美区线路 已上架0.5x 🇺🇸US线路 请手动同步订阅 将对🇧🇷中转进行更换。 |
 | 2026-12-14 | [HuaHai花海云机场](https://vpspo.net/introductions/huahai/) | [新增机场官网入口与介绍文章](https://vpspo.net/news/20261214-huahai-official-directory-added/)<br>本站新增收录 HuaHai花海云机场官网入口及介绍文章。 官网域名：huahaiyun.online、huahaiyun.xyz、huahaiyun.linhai666.org 点… |
@@ -50,12 +51,12 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | 2026-12-13 | [GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/) | [联通国际骨干故障已通过路由调整恢复](https://vpspo.net/news/20261213-guga-cug-recovery/)<br>【咕嘎云 GUGA Cloud】网络故障恢复公告 尊敬的用户： 针对 12 月 12 日发生的网络异常事件，中国联通（CUG）已正式确认，本次故障由其国际骨干网络中断引起，导致相关… |
 | 2026-12-12 | [XingDaoMeng星岛梦机场](https://vpspo.net/introductions/xingdaomeng/) | [机房起火抢修后，节点和登录基本恢复](https://vpspo.net/news/20261212-xingdaomeng-datacenter-recovery/)<br>因为机房管理人员的疏忽导致机房燃烧，目前正在重启和恢复机器，实在抱歉各位带来的困扰，我们会尽快抢修恢复 节点和登录基本上恢复了，有问题的都反馈给客服 |
 | 2026-12-12 | [NIVA Network机场](https://vpspo.net/introductions/niva/) | [网络质量下降及未来发展说明](https://vpspo.net/news/20261212-niva-network-quality-future/)<br>NIVA｜关于近期网络质量及未来发展的说明 近期，NIVA 部分普通节点的网络质量出现明显下降，尤其是移动、联通用户在晚高峰时段的使用体验。 移动跨境连接出现阶段性阻断及严重降速… |
-| 2026-12-12 | [Mitce机场](https://vpspo.net/introductions/mitce/) | [2.0版本进入最后收尾，即将正式发布](https://vpspo.net/news/20261212-mitce-v2-coming-soon/)<br>朋友们，大家好： 非常抱歉，这段时间给大家带来了不好的使用体验。因为遇到了一些客观的不可抗力因素，我们被迫经历了一段艰难的调整期。 好在最艰难的时刻马上就要过去了。目前我们的 2.… |
 
-<details><summary>展开更多历史新闻（共 49 条，或查看完整 <a href="news.md">news.md</a>）</summary>
+<details><summary>展开更多历史新闻（共 50 条，或查看完整 <a href="news.md">news.md</a>）</summary>
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-12 | [Mitce机场](https://vpspo.net/introductions/mitce/) | [2.0版本进入最后收尾，即将正式发布](https://vpspo.net/news/20261212-mitce-v2-coming-soon/) — 朋友们，大家好： 非常抱歉，这段时间给大家带来了不好的使用体验。因为遇到了一些客观的不可抗力因素，我们被迫经历了一段艰难的调整期。 好在最艰难的时刻马上就要过去了。目前我们的 2.… |
 | 2026-12-12 | [GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/) | [联通主线路故障，受影响流量已切至备用线路](https://vpspo.net/news/20261212-guga-cug-failover/) — 尊敬的用户： 接上游运营商中国联通（CUG）通知，由于部分网络设备出现异常，与网管系统失去连接，导致主线路服务受到影响。目前联通工程师正在联合总部进行紧急处理及路由调整。 为尽可能… |
 | 2026-12-11 | [OKyun(OK云)机场](https://vpspo.net/introductions/ok/) | [苹果共享ID难保可用，建议自注册外区ID](https://vpspo.net/news/20261211-ok-apple-id-notice/) — 近日因Apple增强了对AppleID共享的检测力度，本站提供的共享ID无法保证持续可用，您可通过自行注册外区ID以解决该问题，注册时手机可通过其他设备局域网共享代理以实现全局代理… |
 | 2026-12-11 | [NianYun念云机场](https://vpspo.net/introductions/nianyun/) | [双12月付季付8.6折至25日晚](https://vpspo.net/news/20261211-nianyun-double12-discount/) — 双12提前开了，不等明天了🤓 优惠码：1212 小而美、恰到好、大满足、大满足Pro，月付和季付都打8.6折。 活动到12月25号晚上，买的时候记得填码，别付完了才想起来（发工单也… |
@@ -424,7 +425,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 仅在真实公开内容发生变化时记录更新，完整历史同步日志见 [CHANGELOG.md](CHANGELOG.md)。
 
-- `2026-12-14`：同步 VPSPO 正式公开数据（46 条推荐 / 33 家实机测评 / 59 条新闻 / 87 篇介绍）。
+- `2026-12-15`：同步 VPSPO 正式公开数据（46 条推荐 / 33 家实机测评 / 60 条新闻 / 87 篇介绍）。
 
 [↑ 返回目录](#快速导航)
 

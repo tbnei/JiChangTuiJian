@@ -6,8 +6,8 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-46 条推荐 · 45 家机场 · 33 家实机测评 · 59 条新闻  
-🕒 公开内容更新：`2026-12-14`  
+46 条推荐 · 45 家机场 · 33 家实机测评 · 60 条新闻  
+🕒 公开内容更新：`2026-12-15`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
 <a id="快速导航"></a>
@@ -66,6 +66,12 @@
 
 ## 📰 最新机场新闻
 
+**[feiniao飞鸟加速机场](https://vpspo.net/introductions/feiniao/)** · 2026-12-15  
+[警惕苹果商店盗版，官方版为云翼加速器](https://vpspo.net/news/20261215-feiniao-fake-app-warning/)  
+近期 App Store 出现多款名为「飞鸟VPN」「飞鸟加速器」的应用。上述应用均为盗版，非我们开发或运营，与我们无任何关联，请勿下载、登录或付款。 飞鸟加速在 App Stor…
+
+---
+
 **[YiYun逸云机场](https://vpspo.net/introductions/yiyun/)** · 2026-12-14  
 [冬季9折优惠码YY90，至27年2月底](https://vpspo.net/news/20261214-yiyun-winter-coupon/)  
 ❄️ 逸云 · 冬季九折 冬日福利，订阅立省 10%！结算时输入优惠码 YY90，即享 9 折。 活动截至 2027 年 2 月 28 日 23:59（北京时间）。
@@ -120,13 +126,13 @@ NIVA｜关于近期网络质量及未来发展的说明 近期，NIVA 部分普�
 
 ---
 
+<details><summary>更多历史新闻（50 条）</summary>
+
 **[Mitce机场](https://vpspo.net/introductions/mitce/)** · 2026-12-12  
 [2.0版本进入最后收尾，即将正式发布](https://vpspo.net/news/20261212-mitce-v2-coming-soon/)  
 朋友们，大家好： 非常抱歉，这段时间给大家带来了不好的使用体验。因为遇到了一些客观的不可抗力因素，我们被迫经历了一段艰难的调整期。 好在最艰难的时刻马上就要过去了。目前我们的 2.…
 
 ---
-
-<details><summary>更多历史新闻（49 条）</summary>
 
 **[GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/)** · 2026-12-12  
 [联通主线路故障，受影响流量已切至备用线路](https://vpspo.net/news/20261212-guga-cug-failover/)  
@@ -2072,11 +2078,11 @@ HuaHai花海云是一家2026年上线的网络加速服务商，主打精品直�
 
 ## 🗓️ 历史更新记录
 
-当前正式公开版本内容日期：`2026-12-14`。完整历史见 [CHANGELOG.md](CHANGELOG.md)。
+当前正式公开版本内容日期：`2026-12-15`。完整历史见 [CHANGELOG.md](CHANGELOG.md)。
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-14**：同步 VPSPO 正式公开数据（46 条推荐 / 33 家实机测评 / 59 条新闻）
+- **2026-12-15**：同步 VPSPO 正式公开数据（46 条推荐 / 33 家实机测评 / 60 条新闻）
 
 </details>
 
