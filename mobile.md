@@ -6,7 +6,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-46 条推荐 · 45 家机场 · 34 家实机测评 · 68 条新闻  
+46 条推荐 · 45 家机场 · 34 家实机测评 · 69 条新闻  
 🕒 公开内容更新：`2026-12-16`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -66,6 +66,12 @@
 
 ## 📰 最新机场新闻
 
+**[NIVA Network机场](https://vpspo.net/introductions/niva/)** · 2026-12-16  
+[官网基础设施升级及迁移维护完成](https://vpspo.net/news/20261216-niva-official-maintenance-done/)  
+&gt; 2026.12.06 原公告：NIVA｜关于官网基础设施升级及迁移的预告 &gt; 为适应用户规模增长，并为未来两至三年的业务发展预留容量，NIVA 计划于 2026 年 12 月…
+
+---
+
 **[NianYun念云机场](https://vpspo.net/introductions/nianyun/)** · 2026-12-16  
 [已开启邀请制，正考虑是否引入连坐机制](https://vpspo.net/news/20261216-nianyun-invite-only/)  
 已开启邀请制，考虑是否开启连坐，即邀请的人里有违规或者其他违反《念云网络服务使用规范与公约》的行为，对两人账号实行统一封禁或者对邀请人进行处罚，不限于扣除佣金、重置邀请码等等，但是…
@@ -120,13 +126,13 @@
 
 ---
 
+<details><summary>更多历史新闻（59 条）</summary>
+
 **[DoroCloud机场](https://vpspo.net/introductions/doro/)** · 2026-12-14  
 [普通与中转套餐新增韩国KT家宽节点](https://vpspo.net/news/20261214-doro-korea-kt-isp-nodes/)  
 普通套餐新增 🇰🇷Korea KT家宽 🇰🇷Korea KT家宽aws中转 🇰🇷Korea KT家宽 专线 🇰🇷Korea KT家宽 神秘优化 中转套餐新增 🇰🇷Korea KT家…
 
 ---
-
-<details><summary>更多历史新闻（58 条）</summary>
 
 **[YiYun逸云机场](https://vpspo.net/introductions/yiyun/)** · 2026-12-14  
 [冬季9折优惠码YY90，至27年2月底](https://vpspo.net/news/20261214-yiyun-winter-coupon/)  
@@ -2137,7 +2143,7 @@ HuaHai花海云是一家2026年上线的网络加速服务商，主打精品直�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-16**：同步 VPSPO 正式公开数据（46 条推荐 / 34 家实机测评 / 68 条新闻）
+- **2026-12-16**：同步 VPSPO 正式公开数据（46 条推荐 / 34 家实机测评 / 69 条新闻）
 
 </details>
 
