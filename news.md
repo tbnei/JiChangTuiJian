@@ -1,9 +1,10 @@
 # 机场新闻完整历史索引
 
-共 **70** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
+共 **71** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-16 | [Taffy塔菲云机场](https://vpspo.net/introductions/taffy/) | [长期公共优惠：3元券与季付以上9折](https://vpspo.net/news/20261216-taffy-public-coupons/)<br>本站公共优惠券及注意事项提示 全站单次3元抵扣券/全套餐使用：taffy666，长期 全站除微光外季度及以上套餐折扣码9折：taffy不烧心，长期 |
 | 2026-12-16 | [NIVA Network机场](https://vpspo.net/introductions/niva/) | [新增百余服务器与3G日本带宽，须更新订阅](https://vpspo.net/news/20261216-niva-expansion-update-sub/)<br>📢 Niva 扩容完成｜请手动更新订阅 今天新增 100 多台服务器，日本中转新增 3 Gbps 独享带宽，已接入智能负载均衡。 本次调整涉及大部分节点。旧配置可能连接超时，请在每… |
 | 2026-12-16 | [NIVA Network机场](https://vpspo.net/introductions/niva/) | [官网基础设施升级及迁移维护完成](https://vpspo.net/news/20261216-niva-official-maintenance-done/)<br>&gt; 2026.12.06 原公告：NIVA｜关于官网基础设施升级及迁移的预告 &gt; 为适应用户规模增长，并为未来两至三年的业务发展预留容量，NIVA 计划于 2026 年 12 月… |
 | 2026-12-16 | [NianYun念云机场](https://vpspo.net/introductions/nianyun/) | [已开启邀请制，正考虑是否引入连坐机制](https://vpspo.net/news/20261216-nianyun-invite-only/)<br>已开启邀请制，考虑是否开启连坐，即邀请的人里有违规或者其他违反《念云网络服务使用规范与公约》的行为，对两人账号实行统一封禁或者对邀请人进行处罚，不限于扣除佣金、重置邀请码等等，但是… |

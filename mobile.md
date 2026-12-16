@@ -6,7 +6,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-46 条推荐 · 45 家机场 · 34 家实机测评 · 70 条新闻  
+46 条推荐 · 45 家机场 · 34 家实机测评 · 71 条新闻  
 🕒 公开内容更新：`2026-12-16`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -66,6 +66,12 @@
 
 ## 📰 最新机场新闻
 
+**[Taffy塔菲云机场](https://vpspo.net/introductions/taffy/)** · 2026-12-16  
+[长期公共优惠：3元券与季付以上9折](https://vpspo.net/news/20261216-taffy-public-coupons/)  
+本站公共优惠券及注意事项提示 全站单次3元抵扣券/全套餐使用：taffy666，长期 全站除微光外季度及以上套餐折扣码9折：taffy不烧心，长期
+
+---
+
 **[NIVA Network机场](https://vpspo.net/introductions/niva/)** · 2026-12-16  
 [新增百余服务器与3G日本带宽，须更新订阅](https://vpspo.net/news/20261216-niva-expansion-update-sub/)  
 📢 Niva 扩容完成｜请手动更新订阅 今天新增 100 多台服务器，日本中转新增 3 Gbps 独享带宽，已接入智能负载均衡。 本次调整涉及大部分节点。旧配置可能连接超时，请在每…
@@ -120,13 +126,13 @@
 
 ---
 
+<details><summary>更多历史新闻（61 条）</summary>
+
 **[LiuLianCloud榴莲云机场](https://vpspo.net/introductions/liulian/)** · 2026-12-15  
 [系统升级暂停服务，48小时内恢复双倍补偿](https://vpspo.net/news/20261215-liulian-system-maintenance/)  
 📢 系统升级维护公告 因系统后台升级，自本公告发布起暂停服务，预计最迟于 48 小时内恢复。 服务恢复后，将为受影响用户统一补偿 双倍 使用时长。 给大家带来不便，敬请谅解，感谢大…
 
 ---
-
-<details><summary>更多历史新闻（60 条）</summary>
 
 **[feiniao飞鸟加速机场](https://vpspo.net/introductions/feiniao/)** · 2026-12-15  
 [警惕苹果商店盗版，官方版为云翼加速器](https://vpspo.net/news/20261215-feiniao-fake-app-warning/)  
@@ -1158,6 +1164,32 @@ Speedtest 370.69 / 105.88 Mbps；延迟 95ms；YouTube 3840x2160@30 / 3840x2160@
 
 ## 🎟️ 最新优惠码动态
 
+**[Taffy塔菲云机场](https://to.iix.im/vanq02)** · 2026-12-16  
+[长期公共优惠：3元券与季付以上9折](https://vpspo.net/news/20261216-taffy-public-coupons/)
+
+立减3元 · 全套餐（单次使用）
+
+```text
+taffy666
+```
+
+🟢 长期有效
+
+---
+
+**[Taffy塔菲云机场](https://to.iix.im/vanq02)** · 2026-12-16  
+[长期公共优惠：3元券与季付以上9折](https://vpspo.net/news/20261216-taffy-public-coupons/)
+
+9.0折 · 全站除微光外季度及以上套餐
+
+```text
+taffy不烧心
+```
+
+🟢 长期有效
+
+---
+
 **[YiYun逸云机场](https://to.iix.im/yi01)** · 2026-12-14  
 [冬季9折优惠码YY90，至27年2月底](https://vpspo.net/news/20261214-yiyun-winter-coupon/)
 
@@ -2149,7 +2181,7 @@ HuaHai花海云是一家2026年上线的网络加速服务商，主打精品直�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-16**：同步 VPSPO 正式公开数据（46 条推荐 / 34 家实机测评 / 70 条新闻）
+- **2026-12-16**：同步 VPSPO 正式公开数据（46 条推荐 / 34 家实机测评 / 71 条新闻）
 
 </details>
 
