@@ -2,7 +2,7 @@
 
 # 📚 机场推荐完整分类索引
 
-同步自 [https://vpspo.net/recommend/](https://vpspo.net/recommend/)，共 **46** 条推荐记录（**45** 家独立机场）。返回 [README.md](README.md)。
+同步自 [https://vpspo.net/recommend/](https://vpspo.net/recommend/)，共 **47** 条推荐记录（**46** 家独立机场）。返回 [README.md](README.md)。
 
 <a id="普通系列"></a>
 
@@ -84,3 +84,4 @@
 | [Taffy塔菲云机场](https://vpspo.net/introductions/taffy/) | ¥26/月350G起 · 永久1TB¥266 · 含住宅IP | 注册可试用，新疆可用专线，带家宽，26元/月<br>标签：周期性套餐 · 不限时套餐 · 家宽 · 不限设备数 | 9.0折 `taffy不烧心`<br>3.0元 `taffy666` | [官网入口](https://to.iix.im/vanq02) · [实机测评](https://vpspo.net/airports/8e1ae303101c462f8e8baed2e378644f/latest/) · [Bot测评](https://vpspo.net/introductions/taffy/) |
 | [Jeeyio鸡油机场](https://vpspo.net/introductions/jeeyio/) | ¥12/月60G起 · 不限速并发 · AnyTLS | 属于小而美，速度快，12元/月，50+节点，入口多样<br>标签：周期性套餐 · 专线 | — | [官网入口](https://to.iix.im/jy01) · ~~实机测评~~ · [Bot测评](https://vpspo.net/introductions/jeeyio/) |
 | [YiYun逸云机场](https://vpspo.net/introductions/yiyun/) | ¥9.9/月60G起 · ¥25/300G · 永久¥100 | 新机场，月付9.9元/60G，还需要发展，拭目以待<br>标签：周期性套餐 · 不限时套餐 | 9.0折 `YY90` 🟢 剩74天 | [官网入口](https://to.iix.im/yi01) · [实机测评](https://vpspo.net/airports/19a3bf8bab9c365fe66b8eaf72a93f45/latest/) · [Bot测评](https://vpspo.net/introductions/yiyun/) |
+| [HuaHai花海云机场](https://vpspo.net/introductions/huahai/) | 月付108GB ¥8.88起 · 不限时388GB ¥27.88起 | 晚高峰稳定、解锁好，可试用，nb奶爸顶级线路<br>标签：周期性套餐 · 不限时套餐 · 家宽 | 8.5折 `VPSPO` | [官网入口](https://to.iix.im/hh01) · [实机测评](https://vpspo.net/airports/dc6459c41e8005e8d051edcb34193a35/latest/) · [Bot测评](https://vpspo.net/introductions/huahai/) |

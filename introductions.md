@@ -49,6 +49,7 @@
 | [Taffy塔菲云机场](https://vpspo.net/introductions/taffy/) | 成长系列 | Taffy 塔菲云机场是一家于2026年7月24日开业的网络加速服务商，主打海外中转线路，支持VMess、VLESS等协议。提供350GB至1350GB不同流量档位，以及一次性流量包，面向日常上网、流媒体观看、AI工具… |
 | [Jeeyio鸡油机场](https://vpspo.net/introductions/jeeyio/) | 成长系列 | Jeeyio（鸡油）是一款面向跨境网络访问需求的代理服务，支持 VLESS、AnyTLS 等协议。整体定位简洁实用，适合日常网页访问、社交媒体、流媒体以及学习办公等场景，为用户提供更顺畅、灵活的海外网络连接体验。 Je… |
 | [YiYun逸云机场](https://vpspo.net/introductions/yiyun/) | 成长系列 | YiYun逸云机场是一家提供多档流量套餐的网络加速服务商，覆盖日常网页浏览、高清影音、AI工具及跨境办公等使用场景。套餐包含月付、季付、半年付及不限时流量包，流量从60GB至800GB不等，支持2至5台设备同时在线，适… |
+| [HuaHai花海云机场](https://vpspo.net/introductions/huahai/) | 成长系列 | HuaHai花海云是一家2026年上线的网络加速服务商，主打精品直连、海外中转及云厂商优化线路，采用VLESS、Hysteria2等协议。节点覆盖香港、台湾、日本、韩国、新加坡、美国及欧洲部分地区，提供月付和不限时流量… |
 | [naiyun奈云机场](https://vpspo.net/introductions/naiyun/) | 普通系列 | “奈云”是一款专业的网络链路优化服务，支持全球 86 ~~接入点并且配有美国家宽，香港家宽，台湾家宽，日本家宽，韩国家宽，马来西亚家宽~~。旨在为跨境办公、海外学术搜索及影音爱好者提供稳定的网络加速支持。 此邀请码注册… |
 | [iKuuu机场](https://vpspo.net/introductions/iKuuu/) | — | iKuuu（通常被称为“iKuuu 机场”或“iKuuu VPN”）是一家在圈内知名度极高、运营时间较长的老牌网络加速服务商。它以提供大额免费流量和高性价比的付费套餐而闻名，是很多刚接触“机场”用户的首选入口之一。 此… |
 | [Kuromis库洛米机场](https://vpspo.net/introductions/kuromis/) | — | Kuromis库洛米机场提供全球高速网络加速服务，覆盖多国节点，支持多平台客户端，兼顾稳定、低延迟与流媒体访问体验 采用IEPL/BGP专线与智能分流，高峰期连接稳定，支持ChatGPT及流媒体解锁，多平台兼容，速度快… |
@@ -90,4 +91,3 @@
 | [YangFanCloud扬帆云机场](https://vpspo.net/introductions/yangfancloud/) | — | YangFanCloud扬帆云机场是一家提供全球网络加速服务的机场，覆盖多地区节点，支持日常上网、高清视频、游戏加速及跨境办公等场景。套餐涵盖周期流量、不限时流量和独享节点，流量档位丰富，设备数量灵活，适合个人、家庭及… |
 | [YinYun隐云机场](https://vpspo.net/introductions/yinyun/) | — | YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速稳定节点，支持流媒体、ChatGPT及多地区网络加速。 YinYun隐云机场采用专属客户端与通用订阅双模式设计，可按设备数或流量需求灵活选择。线路方面融合 I… |
 | [FlyRoute航线网络机场](https://vpspo.net/introductions/FlyRoute/) | — | 航线网络（FlyRoute Network，简称 FR Cloud）是一家于2026年9月上线的网络加速服务商，主打精品直连与海外中转线路，采用VLESS等协议。提供AWS低倍率直连、常规直连及三网优化节点，套餐涵盖6… |
-| [HuaHai花海云机场](https://vpspo.net/introductions/huahai/) | — | HuaHai花海云是一家2026年上线的网络加速服务商，主打精品直连、海外中转及云厂商优化线路，采用VLESS、Hysteria2等协议。节点覆盖香港、台湾、日本、韩国、新加坡、美国及欧洲部分地区，提供月付和不限时流量… |
