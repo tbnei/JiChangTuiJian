@@ -6,7 +6,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-46 条推荐 · 45 家机场 · 34 家实机测评 · 69 条新闻  
+46 条推荐 · 45 家机场 · 34 家实机测评 · 70 条新闻  
 🕒 公开内容更新：`2026-12-16`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -67,6 +67,12 @@
 ## 📰 最新机场新闻
 
 **[NIVA Network机场](https://vpspo.net/introductions/niva/)** · 2026-12-16  
+[新增百余服务器与3G日本带宽，须更新订阅](https://vpspo.net/news/20261216-niva-expansion-update-sub/)  
+📢 Niva 扩容完成｜请手动更新订阅 今天新增 100 多台服务器，日本中转新增 3 Gbps 独享带宽，已接入智能负载均衡。 本次调整涉及大部分节点。旧配置可能连接超时，请在每…
+
+---
+
+**[NIVA Network机场](https://vpspo.net/introductions/niva/)** · 2026-12-16  
 [官网基础设施升级及迁移维护完成](https://vpspo.net/news/20261216-niva-official-maintenance-done/)  
 &gt; 2026.12.06 原公告：NIVA｜关于官网基础设施升级及迁移的预告 &gt; 为适应用户规模增长，并为未来两至三年的业务发展预留容量，NIVA 计划于 2026 年 12 月…
 
@@ -120,13 +126,13 @@
 
 ---
 
+<details><summary>更多历史新闻（60 条）</summary>
+
 **[feiniao飞鸟加速机场](https://vpspo.net/introductions/feiniao/)** · 2026-12-15  
 [警惕苹果商店盗版，官方版为云翼加速器](https://vpspo.net/news/20261215-feiniao-fake-app-warning/)  
 近期 App Store 出现多款名为「飞鸟VPN」「飞鸟加速器」的应用。上述应用均为盗版，非我们开发或运营，与我们无任何关联，请勿下载、登录或付款。 飞鸟加速在 App Stor…
 
 ---
-
-<details><summary>更多历史新闻（59 条）</summary>
 
 **[DoroCloud机场](https://vpspo.net/introductions/doro/)** · 2026-12-14  
 [普通与中转套餐新增韩国KT家宽节点](https://vpspo.net/news/20261214-doro-korea-kt-isp-nodes/)  
@@ -2143,7 +2149,7 @@ HuaHai花海云是一家2026年上线的网络加速服务商，主打精品直�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-16**：同步 VPSPO 正式公开数据（46 条推荐 / 34 家实机测评 / 69 条新闻）
+- **2026-12-16**：同步 VPSPO 正式公开数据（46 条推荐 / 34 家实机测评 / 70 条新闻）
 
 </details>
 
