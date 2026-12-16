@@ -6,7 +6,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-46 条推荐 · 45 家机场 · 34 家实机测评 · 67 条新闻  
+46 条推荐 · 45 家机场 · 34 家实机测评 · 68 条新闻  
 🕒 公开内容更新：`2026-12-16`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -84,6 +84,12 @@
 
 ---
 
+**[GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/)** · 2026-12-15  
+[优化流量统计报表、图表体验与下单反馈](https://vpspo.net/news/20261215-guga-dashboard-update/)  
+📢 12.15 咕嘎云更新公告 本次更新主要优化了流量统计、图表体验和下单反馈。 📊 流量统计更清晰 • 新增按统计周期查看流量报表，更方便了解不同时间段的使用情况。 • 历史记录…
+
+---
+
 **[FlowerCloud花云机场](https://vpspo.net/introductions/FlowerCloud/)** · 2026-12-15  
 [部分香港节点故障已修复](https://vpspo.net/news/20261215-flowercloud-hk-nodes-restored/)  
 &gt; 尊敬的 FlowerCloud 用户: &gt; 目前部分香港节点故障，我们正在处理中。 &gt; 如您有任何问题可随时通过工单 / 官网与我们联系。给您带来不便敬请谅解！ 故障已修复
@@ -120,13 +126,13 @@
 
 ---
 
+<details><summary>更多历史新闻（58 条）</summary>
+
 **[YiYun逸云机场](https://vpspo.net/introductions/yiyun/)** · 2026-12-14  
 [冬季9折优惠码YY90，至27年2月底](https://vpspo.net/news/20261214-yiyun-winter-coupon/)  
 ❄️ 逸云 · 冬季九折 冬日福利，订阅立省 10%！结算时输入优惠码 YY90，即享 9 折。 活动截至 2027 年 2 月 28 日 23:59（北京时间）。
 
 ---
-
-<details><summary>更多历史新闻（57 条）</summary>
 
 **[Taffy塔菲云机场](https://vpspo.net/introductions/taffy/)** · 2026-12-14  
 [美区Dmit维护，新上0.5x美区线路](https://vpspo.net/news/20261214-taffy-us-dmit-maintenance/)  
@@ -2131,7 +2137,7 @@ HuaHai花海云是一家2026年上线的网络加速服务商，主打精品直�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-16**：同步 VPSPO 正式公开数据（46 条推荐 / 34 家实机测评 / 67 条新闻）
+- **2026-12-16**：同步 VPSPO 正式公开数据（46 条推荐 / 34 家实机测评 / 68 条新闻）
 
 </details>
 
