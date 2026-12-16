@@ -16,7 +16,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 - 🌐 **正式测评网站**：[https://vpspo.net/](https://vpspo.net/)
 - 🧭 **永久官方导航**：[https://vpspo.com/](https://vpspo.com/)
-- 📈 **公开数据统计**：共 **46** 条推荐记录（**45** 家独立机场）｜**34** 家实机测评｜**66** 条正式新闻｜**87** 篇机场介绍
+- 📈 **公开数据统计**：共 **46** 条推荐记录（**45** 家独立机场）｜**34** 家实机测评｜**67** 条正式新闻｜**87** 篇机场介绍
 - 🕒 **最后一次真实公开内容更新**：`2026-12-16`
 
 <a id="快速导航"></a>
@@ -41,6 +41,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-16 | [NianYun念云机场](https://vpspo.net/introductions/nianyun/) | [已开启邀请制，正考虑是否引入连坐机制](https://vpspo.net/news/20261216-nianyun-invite-only/)<br>已开启邀请制，考虑是否开启连坐，即邀请的人里有违规或者其他违反《念云网络服务使用规范与公约》的行为，对两人账号实行统一封禁或者对邀请人进行处罚，不限于扣除佣金、重置邀请码等等，但是… |
 | 2026-12-16 | [NianYun念云机场](https://vpspo.net/introductions/nianyun/) | [发布服务使用规范与公约，明确十项规则](https://vpspo.net/news/20261216-nianyun-service-terms/)<br>念云网络服务使用规范与公约 念云网络服务使用协议 您好！为保障线路稳定与良好的网络体验，请您遵守以下规范： 1. 禁止恶意网络行为 用户不得利用本服务访问、传播或从事任何与恶意网址… |
 | 2026-12-16 | [FlowerCloud花云机场](https://vpspo.net/introductions/FlowerCloud/) | [27年1月25日晚东京IIJ节点维护](https://vpspo.net/news/20261216-flowercloud-tokyo-iij-maintenance/)<br>尊敬的 FlowerCloud 用户: 我们将于北京时间 2027/1/25 23:00～2027/1/26 04:00 对 Internet Initiative Japan I… |
 | 2026-12-15 | [FlowerCloud花云机场](https://vpspo.net/introductions/FlowerCloud/) | [部分香港节点故障已修复](https://vpspo.net/news/20261215-flowercloud-hk-nodes-restored/)<br>&gt; 尊敬的 FlowerCloud 用户: &gt; 目前部分香港节点故障，我们正在处理中。 &gt; 如您有任何问题可随时通过工单 / 官网与我们联系。给您带来不便敬请谅解！ 故障已修复 |
@@ -50,12 +51,12 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | 2026-12-15 | [feiniao飞鸟加速机场](https://vpspo.net/introductions/feiniao/) | [警惕苹果商店盗版，官方版为云翼加速器](https://vpspo.net/news/20261215-feiniao-fake-app-warning/)<br>近期 App Store 出现多款名为「飞鸟VPN」「飞鸟加速器」的应用。上述应用均为盗版，非我们开发或运营，与我们无任何关联，请勿下载、登录或付款。 飞鸟加速在 App Stor… |
 | 2026-12-14 | [DoroCloud机场](https://vpspo.net/introductions/doro/) | [普通与中转套餐新增韩国KT家宽节点](https://vpspo.net/news/20261214-doro-korea-kt-isp-nodes/)<br>普通套餐新增 🇰🇷Korea KT家宽 🇰🇷Korea KT家宽aws中转 🇰🇷Korea KT家宽 专线 🇰🇷Korea KT家宽 神秘优化 中转套餐新增 🇰🇷Korea KT家… |
 | 2026-12-14 | [YiYun逸云机场](https://vpspo.net/introductions/yiyun/) | [冬季9折优惠码YY90，至27年2月底](https://vpspo.net/news/20261214-yiyun-winter-coupon/)<br>❄️ 逸云 · 冬季九折 冬日福利，订阅立省 10%！结算时输入优惠码 YY90，即享 9 折。 活动截至 2027 年 2 月 28 日 23:59（北京时间）。 |
-| 2026-12-14 | [Taffy塔菲云机场](https://vpspo.net/introductions/taffy/) | [美区Dmit维护，新上0.5x美区线路](https://vpspo.net/news/20261214-taffy-us-dmit-maintenance/)<br>❤️美区🇺🇸Dmit直连系列已进入维护 请使用其他US美区线路 已上架0.5x 🇺🇸US线路 请手动同步订阅 将对🇧🇷中转进行更换。 |
 
-<details><summary>展开更多历史新闻（共 56 条，或查看完整 <a href="news.md">news.md</a>）</summary>
+<details><summary>展开更多历史新闻（共 57 条，或查看完整 <a href="news.md">news.md</a>）</summary>
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-14 | [Taffy塔菲云机场](https://vpspo.net/introductions/taffy/) | [美区Dmit维护，新上0.5x美区线路](https://vpspo.net/news/20261214-taffy-us-dmit-maintenance/) — ❤️美区🇺🇸Dmit直连系列已进入维护 请使用其他US美区线路 已上架0.5x 🇺🇸US线路 请手动同步订阅 将对🇧🇷中转进行更换。 |
 | 2026-12-14 | [HuaHai花海云机场](https://vpspo.net/introductions/huahai/) | [新增机场官网入口与介绍文章](https://vpspo.net/news/20261214-huahai-official-directory-added/) — 本站新增收录 HuaHai花海云机场官网入口及介绍文章。 官网域名：huahaiyun.online、huahaiyun.xyz、huahaiyun.linhai666.org 点… |
 | 2026-12-13 | [Qcloud(Ping)机场](https://vpspo.net/introductions/qcloud/) | [QCloud接手运营，换新官网不限时翻倍](https://vpspo.net/news/20261213-qcloud-handover-unlimited-update/) — Ping Network 运营交接及不限时套餐更新公告 尊敬的用户，您好： Ping Network 现已由 Q Cloud 团队接手运营。Q Cloud 运营团队全员均常驻马来亚… |
 | 2026-12-13 | [NianYun念云机场](https://vpspo.net/introductions/nianyun/) | [港台日新美五区扩容，香港4暂缓上线](https://vpspo.net/news/20261213-nianyun-node-expansion/) — 正在扩容： 🇭🇰香港 状态：✅ 🇹🇼台湾 状态：✅ 🇯🇵日本 状态：✅ 🇸🇬新加坡 状态：✅ 🇺🇸美国 状态：✅ 预计扩充节点与尝试优化部分连接 GPT 6.3 ASTRAS 更新… |
@@ -432,7 +433,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 仅在真实公开内容发生变化时记录更新，完整历史同步日志见 [CHANGELOG.md](CHANGELOG.md)。
 
-- `2026-12-16`：同步 VPSPO 正式公开数据（46 条推荐 / 34 家实机测评 / 66 条新闻 / 87 篇介绍）。
+- `2026-12-16`：同步 VPSPO 正式公开数据（46 条推荐 / 34 家实机测评 / 67 条新闻 / 87 篇介绍）。
 
 [↑ 返回目录](#快速导航)
 

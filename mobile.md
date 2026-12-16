@@ -6,7 +6,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-46 条推荐 · 45 家机场 · 34 家实机测评 · 66 条新闻  
+46 条推荐 · 45 家机场 · 34 家实机测评 · 67 条新闻  
 🕒 公开内容更新：`2026-12-16`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -67,6 +67,12 @@
 ## 📰 最新机场新闻
 
 **[NianYun念云机场](https://vpspo.net/introductions/nianyun/)** · 2026-12-16  
+[已开启邀请制，正考虑是否引入连坐机制](https://vpspo.net/news/20261216-nianyun-invite-only/)  
+已开启邀请制，考虑是否开启连坐，即邀请的人里有违规或者其他违反《念云网络服务使用规范与公约》的行为，对两人账号实行统一封禁或者对邀请人进行处罚，不限于扣除佣金、重置邀请码等等，但是…
+
+---
+
+**[NianYun念云机场](https://vpspo.net/introductions/nianyun/)** · 2026-12-16  
 [发布服务使用规范与公约，明确十项规则](https://vpspo.net/news/20261216-nianyun-service-terms/)  
 念云网络服务使用规范与公约 念云网络服务使用协议 您好！为保障线路稳定与良好的网络体验，请您遵守以下规范： 1. 禁止恶意网络行为 用户不得利用本服务访问、传播或从事任何与恶意网址…
 
@@ -120,13 +126,13 @@
 
 ---
 
+<details><summary>更多历史新闻（57 条）</summary>
+
 **[Taffy塔菲云机场](https://vpspo.net/introductions/taffy/)** · 2026-12-14  
 [美区Dmit维护，新上0.5x美区线路](https://vpspo.net/news/20261214-taffy-us-dmit-maintenance/)  
 ❤️美区🇺🇸Dmit直连系列已进入维护 请使用其他US美区线路 已上架0.5x 🇺🇸US线路 请手动同步订阅 将对🇧🇷中转进行更换。
 
 ---
-
-<details><summary>更多历史新闻（56 条）</summary>
 
 **[HuaHai花海云机场](https://vpspo.net/introductions/huahai/)** · 2026-12-14  
 [新增机场官网入口与介绍文章](https://vpspo.net/news/20261214-huahai-official-directory-added/)  
@@ -2125,7 +2131,7 @@ HuaHai花海云是一家2026年上线的网络加速服务商，主打精品直�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-16**：同步 VPSPO 正式公开数据（46 条推荐 / 34 家实机测评 / 66 条新闻）
+- **2026-12-16**：同步 VPSPO 正式公开数据（46 条推荐 / 34 家实机测评 / 67 条新闻）
 
 </details>
 
