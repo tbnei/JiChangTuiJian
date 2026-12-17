@@ -508,6 +508,13 @@ GFW持续干扰，会标记用户的出口国内 IP 进行反向墙，造成服�
 
 ## 📊 最新机场实机测评
 
+**[ChuiXueCloud吹雪云](https://to.iix.im/cx01)**  
+2026-12-17 · 复测  
+Speedtest 未取得 / 未取得 Mbps；延迟 296ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 43.2s；IPPure 51%  
+[实机测评](https://vpspo.net/airports/31e2e637f01f1b465d023e476cb94c45/latest/) · [历史测评](https://vpspo.net/airports/31e2e637f01f1b465d023e476cb94c45/history/)
+
+---
+
 **[HuaHai花海云](https://to.iix.im/hh01)**  
 2026-12-15 · 首次  
 Speedtest 91.5 / 122 Mbps；延迟 320ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 18.0s；IPPure 41%  
@@ -585,14 +592,14 @@ Speedtest 1.45 / 31.9 Mbps；延迟 270ms；YouTube 3840x2160@30 / 3840x2160@30�
 
 ---
 
+<details><summary>更多历史实机测评（22 家）</summary>
+
 **[KooDog酷狗](https://to.iix.im/kg01)**  
 2026-12-06 · 首次  
 Speedtest 326 / 41.6 Mbps；延迟 98ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 88%  
 [实机测评](https://vpspo.net/airports/5b8afac3b59d9b0671733a102ac84687/latest/) · [历史测评](https://vpspo.net/airports/5b8afac3b59d9b0671733a102ac84687/history/)
 
 ---
-
-<details><summary>更多历史实机测评（22 家）</summary>
 
 **[YiYun逸云](https://to.iix.im/yi01)**  
 2026-12-06 · 首次  
@@ -738,13 +745,6 @@ Speedtest 160 / 163 Mbps；延迟 43ms；YouTube 3840x2160@30 / 3840x2160@30；C
 2026-11-22 · 复测  
 Speedtest 214 / 160 Mbps；延迟 100ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 19.9s；IPPure 7%  
 [实机测评](https://vpspo.net/airports/d86e85fc27bf9fc221e331a79ed518e7/latest/) · [历史测评](https://vpspo.net/airports/d86e85fc27bf9fc221e331a79ed518e7/history/)
-
----
-
-**[ChuiXueCloud吹雪云](https://to.iix.im/cx01)**  
-2026-11-13 · 复测  
-Speedtest 370.69 / 105.88 Mbps；延迟 95ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 28.6s；IPPure 43%  
-[实机测评](https://vpspo.net/airports/31e2e637f01f1b465d023e476cb94c45/latest/) · [历史测评](https://vpspo.net/airports/31e2e637f01f1b465d023e476cb94c45/history/)
 
 ---
 

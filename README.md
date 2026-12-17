@@ -129,6 +129,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 机场 | 测评日期 | 核心测评摘要 | 完整报告 |
 |---|---|---|---|
+| [ChuiXueCloud吹雪云](https://to.iix.im/cx01) | 2026-12-17（复测） | Speedtest 未取得 / 未取得 Mbps；延迟 296ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 43.2s；IPPure 51% | [查看报告](https://vpspo.net/airports/31e2e637f01f1b465d023e476cb94c45/latest/) |
 | [HuaHai花海云](https://to.iix.im/hh01) | 2026-12-15（首次） | Speedtest 91.5 / 122 Mbps；延迟 320ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 18.0s；IPPure 41% | [查看报告](https://vpspo.net/airports/dc6459c41e8005e8d051edcb34193a35/latest/) |
 | [XSUS十八线小](https://to.iix.im/xsus02) | 2026-12-14（复测） | Speedtest 327 / 14.6 Mbps；延迟 229ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 31.1s；IPPure 65% | [查看报告](https://vpspo.net/airports/074a1e8a5dbfa0b0c1e758a82d7f3247/latest/) |
 | [bygcloud白月光专线](https://to.iix.im/byg02) | 2026-12-13（复测） | Speedtest 298 / 52 Mbps；延迟 86ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 18.7s；IPPure 89% | [查看报告](https://vpspo.net/airports/51ea2a9edd5623e565e12f962b36326f/latest/) |
@@ -140,12 +141,12 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | [SpiderVenomous毒蜘蛛](https://to.iix.im/yh01) | 2026-12-07（首次） | Speedtest 26.4 / 36.3 Mbps；延迟 131ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 36% | [查看报告](https://vpspo.net/airports/ea2f6d3d6df71371facbddedff7abae7/latest/) |
 | [JFCloud疾风云](https://to.iix.im/jf01) | 2026-12-07（首次） | Speedtest 76.6 / 90.3 Mbps；延迟 63ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 89% | [查看报告](https://vpspo.net/airports/1d06a3c01f9fbc176b0873c795cfc368/latest/) |
 | [StepFly阶跃云](https://to.iix.im/sf01) | 2026-12-07（首次） | Speedtest 1.45 / 31.9 Mbps；延迟 270ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 93% | [查看报告](https://vpspo.net/airports/95d02b462c4f6c4df68a437a600eb399/latest/) |
-| [KooDog酷狗](https://to.iix.im/kg01) | 2026-12-06（首次） | Speedtest 326 / 41.6 Mbps；延迟 98ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 88% | [查看报告](https://vpspo.net/airports/5b8afac3b59d9b0671733a102ac84687/latest/) |
 
 <details><summary>展开更多历史实机测评（共 22 家，或查看完整 <a href="reviews.md">reviews.md</a>）</summary>
 
 | 机场 | 测评日期 | 核心测评摘要 | 完整报告 |
 |---|---|---|---|
+| [KooDog酷狗](https://to.iix.im/kg01) | 2026-12-06（首次） | Speedtest 326 / 41.6 Mbps；延迟 98ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 88% | [查看报告](https://vpspo.net/airports/5b8afac3b59d9b0671733a102ac84687/latest/) |
 | [YiYun逸云](https://to.iix.im/yi01) | 2026-12-06（首次） | Speedtest 28.9 / 98.4 Mbps；延迟 431ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 20% | [查看报告](https://vpspo.net/airports/19a3bf8bab9c365fe66b8eaf72a93f45/latest/) |
 | [NianYun念云](https://to.iix.im/xny01) | 2026-12-06（首次） | Speedtest 126 / 127 Mbps；延迟 58ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 64% | [查看报告](https://vpspo.net/airports/ba7f74d5f273313de0eab73df6a09add/latest/) |
 | [FlowerCloud花云](https://to.iix.im/fc01) | 2026-12-04（首次） | Speedtest 382 / 170 Mbps；延迟 146ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 84% | [查看报告](https://vpspo.net/airports/5f2507c92a92ad74a3066884a9c29623/latest/) |
@@ -167,7 +168,6 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | [OKyun(OK云)](https://to.iix.im/ok01) | 2026-11-23（首次） | Speedtest 198 / 196 Mbps；延迟 501ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 25.7s；IPPure 46% | [查看报告](https://vpspo.net/airports/59d0216d1ac761fa58eedc0749c96ddd/latest/) |
 | [DengTa灯塔加速器](https://to.iix.im/dt01) | 2026-11-23（复测） | Speedtest 160 / 163 Mbps；延迟 43ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 36.3s；IPPure 37% | [查看报告](https://vpspo.net/airports/63e63f21b920f5cdc2d1e27701b88bc4/latest/) |
 | [DoroCloud](https://to.iix.im/doro01) | 2026-11-22（复测） | Speedtest 214 / 160 Mbps；延迟 100ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 19.9s；IPPure 7% | [查看报告](https://vpspo.net/airports/d86e85fc27bf9fc221e331a79ed518e7/latest/) |
-| [ChuiXueCloud吹雪云](https://to.iix.im/cx01) | 2026-11-13（复测） | Speedtest 370.69 / 105.88 Mbps；延迟 95ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 28.6s；IPPure 43% | [查看报告](https://vpspo.net/airports/31e2e637f01f1b465d023e476cb94c45/latest/) |
 
 </details>
 
