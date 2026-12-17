@@ -26,7 +26,7 @@
 | [TAG机场](https://vpspo.net/introductions/TAG/) | 专线系列 | TAG 是一家提供高速稳定网络加速服务的平台，主打国际线路优化、低延迟连接以及多地区节点覆盖。适合用于日常网页浏览、学术研究、跨境办公、流媒体观看以及开发者访问国际资源等需求。 多地区节点覆盖提供日本、香港、新加坡、美… |
 | [KenDeJi肯の机机场](https://vpspo.net/introductions/kendeji/) | 专线系列 | 肯の机是一家主打“精品直连、三网优化”的代理机场，定位偏中高端，主要面向对速度、晚高峰稳定性、流媒体和 AI 服务访问质量要求较高的用户。公开资料显示，它目前主要采用 CN2 GIA（电信）+ 9929/10099（联… |
 | [Mesl专线机场](https://vpspo.net/introductions/mesl/) | 专线系列 | MESL Cloud 是一家创立于2022年的网络加速服务商，主打 BGP、IPLC、IEPL 专线中继，提供全球170多个节点及部分家宽、商宽 IP。节点覆盖香港、日本、新加坡、美国及欧洲等多个地区，支持流媒体和 A… |
-| [LanYun博纳蓝云机场](https://vpspo.net/introductions/lanyun/) | 专线系列 | LanYun博纳蓝云是一家网络加速服务商，主打企业级专线与多地区节点，面向跨境办公、外贸访问、影音娱乐及日常网络加速等场景。支持Windows、macOS、Android和iOS等设备，并提供专属客户端，整体定位偏向稳… |
+| [LanYun博纳斯蓝云机场](https://vpspo.net/introductions/lanyun/) | 专线系列 | LanYun博纳斯蓝云是一家网络加速服务商，主打企业级专线与多地区节点，面向跨境办公、外贸访问、影音娱乐及日常网络加速等场景。支持Windows、macOS、Android和iOS等设备，并提供专属客户端，整体定位偏向… |
 | [69Yun 69云机场](https://vpspo.net/introductions/69yun/) | 专线系列 | 69云机场是一款主打高速稳定网络连接的代理服务平台，提供多地区节点、中转及专线线路，支持日常浏览、影音娱乐等场景，并设有签到赠送流量机制。 69云机场的优势在于线路选择丰富，提供中转及专线节点，兼顾连接速度与稳定性；覆… |
 | [LinkCube绿叶机场](https://vpspo.net/introductions/linkcube/) | 专线系列 | LinkCube，也称绿叶机场，一家老牌大机场，专线节点，BGP 入口。曾用名便利店机场，还有一个 711 相关的网址。 LinkCube（绿叶机场）是一家提供全球网络加速服务的平台，采用 Trojan 协议，覆盖20… |
 | [FlowerCloud花云机场](https://vpspo.net/introductions/FlowerCloud/) | 专线系列 | 花云机场（FlowerCloud） 是机场界的“老牌顶级梯队”成员，与 WgetCloud、一等鹿（Nexitally）并称为高端市场的领头羊。如果说 WgetCloud 强在自研技术和分组管理，那么花云则强在极致的线… |

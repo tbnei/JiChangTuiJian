@@ -6,7 +6,7 @@
 
 | 更新日期 | 机场 | 优惠码 | 优惠内容 | 有效期 |
 |---|---|---|---|---|
-| 2026-12-17 | [LanYun博纳蓝云机场](https://to.iix.im/lan01) | `lanyun2026` | [8.0折 通用套餐](https://vpspo.net/news/#news-20261217-lanyun-long-term-coupon) | 长期有效 |
+| 2026-12-17 | [LanYun博纳斯蓝云机场](https://to.iix.im/lan01) | `lanyun2026` | [8.0折 通用套餐](https://vpspo.net/news/#news-20261217-lanyun-long-term-coupon) | 长期有效 |
 | 2026-12-16 | [Taffy塔菲云机场](https://to.iix.im/vanq02) | `taffy666` | [立减3元 全套餐（单次使用）](https://vpspo.net/news/20261216-taffy-public-coupons/) | 长期有效 |
 | 2026-12-16 | [Taffy塔菲云机场](https://to.iix.im/vanq02) | `taffy不烧心` | [9.0折 全站除微光外季度及以上套餐](https://vpspo.net/news/20261216-taffy-public-coupons/) | 长期有效 |
 | 2026-12-14 | [YiYun逸云机场](https://to.iix.im/yi01) | `YY90` | [9.0折 通用套餐](https://vpspo.net/news/20261214-yiyun-winter-coupon/) | 2027-02-28（🟢 剩73天） |

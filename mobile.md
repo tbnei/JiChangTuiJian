@@ -66,7 +66,7 @@
 
 ## 📰 最新机场新闻
 
-**[LanYun博纳蓝云机场](https://vpspo.net/introductions/lanyun/)** · 2026-12-17  
+**[LanYun博纳斯蓝云机场](https://vpspo.net/introductions/lanyun/)** · 2026-12-17  
 [长期8折优惠码lanyun2026](https://vpspo.net/news/#news-20261217-lanyun-long-term-coupon)  
 长期8折优惠码：lanyun2026
 
@@ -956,7 +956,7 @@ Speedtest 370.69 / 105.88 Mbps；延迟 95ms；YouTube 3840x2160@30 / 3840x2160@
 
 ---
 
-**LanYun博纳蓝云机场**  
+**LanYun博纳斯蓝云机场**  
 [官网入口](https://to.iix.im/lan01) · ~~实机测评~~ · [Bot测评](https://vpspo.net/introductions/lanyun/)  
 **💰 套餐：** 年付¥168起 · ¥35/512G · 永久240G¥88  
 **📝 简介：** 优先客户端，订阅只支持小火箭，带部分家宽，以前做企业端，走金融专线，校园网友好专线机场，价格较贵  
@@ -1178,7 +1178,7 @@ Speedtest 370.69 / 105.88 Mbps；延迟 95ms；YouTube 3840x2160@30 / 3840x2160@
 
 ## 🎟️ 最新优惠码动态
 
-**[LanYun博纳蓝云机场](https://to.iix.im/lan01)** · 2026-12-17  
+**[LanYun博纳斯蓝云机场](https://to.iix.im/lan01)** · 2026-12-17  
 [长期8折优惠码lanyun2026](https://vpspo.net/news/#news-20261217-lanyun-long-term-coupon)
 
 8.0折 · 通用套餐
@@ -1742,8 +1742,8 @@ MESL Cloud 是一家创立于2022年的网络加速服务商，主打 BGP、IPLC
 
 ---
 
-**[LanYun博纳蓝云机场](https://vpspo.net/introductions/lanyun/)**  
-LanYun博纳蓝云是一家网络加速服务商，主打企业级专线与多地区节点，面向跨境办公、外贸访问、影音娱乐及日常网络加速等场景。支持Windows、macOS、Android和iOS等设备，并提供专属客户端，整体定位偏向稳…  
+**[LanYun博纳斯蓝云机场](https://vpspo.net/introductions/lanyun/)**  
+LanYun博纳斯蓝云是一家网络加速服务商，主打企业级专线与多地区节点，面向跨境办公、外贸访问、影音娱乐及日常网络加速等场景。支持Windows、macOS、Android和iOS等设备，并提供专属客户端，整体定位偏向…  
 
 专线系列
 
