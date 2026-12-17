@@ -6,7 +6,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-47 条推荐 · 46 家机场 · 34 家实机测评 · 73 条新闻  
+47 条推荐 · 46 家机场 · 34 家实机测评 · 74 条新闻  
 🕒 公开内容更新：`2026-12-17`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -66,6 +66,12 @@
 
 ## 📰 最新机场新闻
 
+**[ChuiXueCloud吹雪云机场](https://vpspo.net/introductions/chuixuecloud/)** · 2026-12-17  
+[亚马逊风控致全节点离线，待上游修复](https://vpspo.net/news/20261217-chuixuecloud-aws-outage/)  
+今天18:00节点出现了全部故障，系亚马逊高风控导致了节点全部离线，上游服务商下发配置的IPA故障无法下发新的配置，节点无法正常修复；现需要等上游接口修复恢复正常，具体时间暂定，但…
+
+---
+
 **[NiceCloud耐思云机场](https://vpspo.net/introductions/nicecloud/)** · 2026-12-17  
 [长期9.5折优惠码NICECLOUD](https://vpspo.net/news/#news-20261217-nicecloud-long-term-coupon)  
 NiceCloud 长期优惠码：NICECLOUD，享 9.5 折优惠。
@@ -120,13 +126,13 @@ NiceCloud 长期优惠码：NICECLOUD，享 9.5 折优惠。
 
 ---
 
+<details><summary>更多历史新闻（64 条）</summary>
+
 **[FlowerCloud花云机场](https://vpspo.net/introductions/FlowerCloud/)** · 2026-12-15  
 [部分香港节点故障已修复](https://vpspo.net/news/20261215-flowercloud-hk-nodes-restored/)  
 &gt; 尊敬的 FlowerCloud 用户: &gt; 目前部分香港节点故障，我们正在处理中。 &gt; 如您有任何问题可随时通过工单 / 官网与我们联系。给您带来不便敬请谅解！ 故障已修复
 
 ---
-
-<details><summary>更多历史新闻（63 条）</summary>
 
 **[FlowerCloud花云机场](https://vpspo.net/introductions/FlowerCloud/)** · 2026-12-15  
 [部分香港节点故障，正在处理中](https://vpspo.net/news/20261215-flowercloud-hk-nodes-issue/)  
@@ -2227,7 +2233,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-17**：同步 VPSPO 正式公开数据（47 条推荐 / 34 家实机测评 / 73 条新闻）
+- **2026-12-17**：同步 VPSPO 正式公开数据（47 条推荐 / 34 家实机测评 / 74 条新闻）
 
 </details>
 

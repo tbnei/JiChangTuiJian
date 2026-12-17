@@ -1,9 +1,10 @@
 # 机场新闻完整历史索引
 
-共 **73** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
+共 **74** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-17 | [ChuiXueCloud吹雪云机场](https://vpspo.net/introductions/chuixuecloud/) | [亚马逊风控致全节点离线，待上游修复](https://vpspo.net/news/20261217-chuixuecloud-aws-outage/)<br>今天18:00节点出现了全部故障，系亚马逊高风控导致了节点全部离线，上游服务商下发配置的IPA故障无法下发新的配置，节点无法正常修复；现需要等上游接口修复恢复正常，具体时间暂定，但… |
 | 2026-12-17 | [NiceCloud耐思云机场](https://vpspo.net/introductions/nicecloud/) | [长期9.5折优惠码NICECLOUD](https://vpspo.net/news/#news-20261217-nicecloud-long-term-coupon)<br>NiceCloud 长期优惠码：NICECLOUD，享 9.5 折优惠。 |
 | 2026-12-17 | [LanYun博纳斯蓝云机场](https://vpspo.net/introductions/lanyun/) | [长期8折优惠码lanyun2026](https://vpspo.net/news/#news-20261217-lanyun-long-term-coupon)<br>长期8折优惠码：lanyun2026 |
 | 2026-12-16 | [Taffy塔菲云机场](https://vpspo.net/introductions/taffy/) | [长期公共优惠：3元券与季付以上9折](https://vpspo.net/news/20261216-taffy-public-coupons/)<br>本站公共优惠券及注意事项提示 全站单次3元抵扣券/全套餐使用：taffy666，长期 全站除微光外季度及以上套餐折扣码9折：taffy不烧心，长期 |
