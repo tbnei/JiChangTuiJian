@@ -16,7 +16,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 - 🌐 **正式测评网站**：[https://vpspo.net/](https://vpspo.net/)
 - 🧭 **永久官方导航**：[https://vpspo.com/](https://vpspo.com/)
-- 📈 **公开数据统计**：共 **47** 条推荐记录（**46** 家独立机场）｜**34** 家实机测评｜**74** 条正式新闻｜**87** 篇机场介绍
+- 📈 **公开数据统计**：共 **47** 条推荐记录（**46** 家独立机场）｜**34** 家实机测评｜**75** 条正式新闻｜**87** 篇机场介绍
 - 🕒 **最后一次真实公开内容更新**：`2026-12-17`
 
 <a id="快速导航"></a>
@@ -41,6 +41,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-17 | [GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/) | [美国01-07上线AI专属IPv6出口](https://vpspo.net/news/20261217-guga-us-ai-ipv6/)<br>美国节点升级公告 美国 Normal 01–07（1x）已正式上线 AI 专属 IPv6 出口！ ✅ 一人一 IP，告别多人共享出口 ✅ 固定专属地址，重连不变 ✅ 每个节点独立分… |
 | 2026-12-17 | [ChuiXueCloud吹雪云机场](https://vpspo.net/introductions/chuixuecloud/) | [亚马逊风控致全节点离线，待上游修复](https://vpspo.net/news/20261217-chuixuecloud-aws-outage/)<br>今天18:00节点出现了全部故障，系亚马逊高风控导致了节点全部离线，上游服务商下发配置的IPA故障无法下发新的配置，节点无法正常修复；现需要等上游接口修复恢复正常，具体时间暂定，但… |
 | 2026-12-17 | [NiceCloud耐思云机场](https://vpspo.net/introductions/nicecloud/) | [长期9.5折优惠码NICECLOUD](https://vpspo.net/news/#news-20261217-nicecloud-long-term-coupon)<br>NiceCloud 长期优惠码：NICECLOUD，享 9.5 折优惠。 |
 | 2026-12-17 | [LanYun博纳斯蓝云机场](https://vpspo.net/introductions/lanyun/) | [长期8折优惠码lanyun2026](https://vpspo.net/news/#news-20261217-lanyun-long-term-coupon)<br>长期8折优惠码：lanyun2026 |
@@ -50,12 +51,12 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | 2026-12-16 | [NianYun念云机场](https://vpspo.net/introductions/nianyun/) | [已开启邀请制，正考虑是否引入连坐机制](https://vpspo.net/news/20261216-nianyun-invite-only/)<br>已开启邀请制，考虑是否开启连坐，即邀请的人里有违规或者其他违反《念云网络服务使用规范与公约》的行为，对两人账号实行统一封禁或者对邀请人进行处罚，不限于扣除佣金、重置邀请码等等，但是… |
 | 2026-12-16 | [NianYun念云机场](https://vpspo.net/introductions/nianyun/) | [发布服务使用规范与公约，明确十项规则](https://vpspo.net/news/20261216-nianyun-service-terms/)<br>念云网络服务使用规范与公约 念云网络服务使用协议 您好！为保障线路稳定与良好的网络体验，请您遵守以下规范： 1. 禁止恶意网络行为 用户不得利用本服务访问、传播或从事任何与恶意网址… |
 | 2026-12-16 | [FlowerCloud花云机场](https://vpspo.net/introductions/FlowerCloud/) | [27年1月25日晚东京IIJ节点维护](https://vpspo.net/news/20261216-flowercloud-tokyo-iij-maintenance/)<br>尊敬的 FlowerCloud 用户: 我们将于北京时间 2027/1/25 23:00～2027/1/26 04:00 对 Internet Initiative Japan I… |
-| 2026-12-15 | [GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/) | [优化流量统计报表、图表体验与下单反馈](https://vpspo.net/news/20261215-guga-dashboard-update/)<br>📢 12.15 咕嘎云更新公告 本次更新主要优化了流量统计、图表体验和下单反馈。 📊 流量统计更清晰 • 新增按统计周期查看流量报表，更方便了解不同时间段的使用情况。 • 历史记录… |
 
-<details><summary>展开更多历史新闻（共 64 条，或查看完整 <a href="news.md">news.md</a>）</summary>
+<details><summary>展开更多历史新闻（共 65 条，或查看完整 <a href="news.md">news.md</a>）</summary>
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-15 | [GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/) | [优化流量统计报表、图表体验与下单反馈](https://vpspo.net/news/20261215-guga-dashboard-update/) — 📢 12.15 咕嘎云更新公告 本次更新主要优化了流量统计、图表体验和下单反馈。 📊 流量统计更清晰 • 新增按统计周期查看流量报表，更方便了解不同时间段的使用情况。 • 历史记录… |
 | 2026-12-15 | [FlowerCloud花云机场](https://vpspo.net/introductions/FlowerCloud/) | [部分香港节点故障已修复](https://vpspo.net/news/20261215-flowercloud-hk-nodes-restored/) — &gt; 尊敬的 FlowerCloud 用户: &gt; 目前部分香港节点故障，我们正在处理中。 &gt; 如您有任何问题可随时通过工单 / 官网与我们联系。给您带来不便敬请谅解！ 故障已修复 |
 | 2026-12-15 | [FlowerCloud花云机场](https://vpspo.net/introductions/FlowerCloud/) | [部分香港节点故障，正在处理中](https://vpspo.net/news/20261215-flowercloud-hk-nodes-issue/) — 尊敬的 FlowerCloud 用户: 目前部分香港节点故障，我们正在处理中。 如您有任何问题可随时通过工单 / 官网与我们联系。给您带来不便敬请谅解！ |
 | 2026-12-15 | [AmyTelecom机场](https://vpspo.net/introductions/amy/) | [部分香港节点故障，正在处理中](https://vpspo.net/news/#news-20261215-amy-hk-nodes-issue) — 目前部分香港节点故障，我们正在处理中 |
@@ -445,7 +446,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 仅在真实公开内容发生变化时记录更新，完整历史同步日志见 [CHANGELOG.md](CHANGELOG.md)。
 
-- `2026-12-17`：同步 VPSPO 正式公开数据（47 条推荐 / 34 家实机测评 / 74 条新闻 / 87 篇介绍）。
+- `2026-12-17`：同步 VPSPO 正式公开数据（47 条推荐 / 34 家实机测评 / 75 条新闻 / 87 篇介绍）。
 
 [↑ 返回目录](#快速导航)
 

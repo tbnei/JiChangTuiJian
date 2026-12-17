@@ -6,7 +6,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-47 条推荐 · 46 家机场 · 34 家实机测评 · 74 条新闻  
+47 条推荐 · 46 家机场 · 34 家实机测评 · 75 条新闻  
 🕒 公开内容更新：`2026-12-17`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -66,6 +66,12 @@
 
 ## 📰 最新机场新闻
 
+**[GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/)** · 2026-12-17  
+[美国01-07上线AI专属IPv6出口](https://vpspo.net/news/20261217-guga-us-ai-ipv6/)  
+美国节点升级公告 美国 Normal 01–07（1x）已正式上线 AI 专属 IPv6 出口！ ✅ 一人一 IP，告别多人共享出口 ✅ 固定专属地址，重连不变 ✅ 每个节点独立分…
+
+---
+
 **[ChuiXueCloud吹雪云机场](https://vpspo.net/introductions/chuixuecloud/)** · 2026-12-17  
 [亚马逊风控致全节点离线，待上游修复](https://vpspo.net/news/20261217-chuixuecloud-aws-outage/)  
 今天18:00节点出现了全部故障，系亚马逊高风控导致了节点全部离线，上游服务商下发配置的IPA故障无法下发新的配置，节点无法正常修复；现需要等上游接口修复恢复正常，具体时间暂定，但…
@@ -120,13 +126,13 @@ NiceCloud 长期优惠码：NICECLOUD，享 9.5 折优惠。
 
 ---
 
+<details><summary>更多历史新闻（65 条）</summary>
+
 **[GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/)** · 2026-12-15  
 [优化流量统计报表、图表体验与下单反馈](https://vpspo.net/news/20261215-guga-dashboard-update/)  
 📢 12.15 咕嘎云更新公告 本次更新主要优化了流量统计、图表体验和下单反馈。 📊 流量统计更清晰 • 新增按统计周期查看流量报表，更方便了解不同时间段的使用情况。 • 历史记录…
 
 ---
-
-<details><summary>更多历史新闻（64 条）</summary>
 
 **[FlowerCloud花云机场](https://vpspo.net/introductions/FlowerCloud/)** · 2026-12-15  
 [部分香港节点故障已修复](https://vpspo.net/news/20261215-flowercloud-hk-nodes-restored/)  
@@ -2233,7 +2239,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-17**：同步 VPSPO 正式公开数据（47 条推荐 / 34 家实机测评 / 74 条新闻）
+- **2026-12-17**：同步 VPSPO 正式公开数据（47 条推荐 / 34 家实机测评 / 75 条新闻）
 
 </details>
 
