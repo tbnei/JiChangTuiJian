@@ -1,9 +1,10 @@
 # 机场新闻完整历史索引
 
-共 **72** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
+共 **73** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-17 | [NiceCloud耐思云机场](https://vpspo.net/introductions/nicecloud/) | [长期9.5折优惠码NICECLOUD](https://vpspo.net/news/#news-20261217-nicecloud-long-term-coupon)<br>NiceCloud 长期优惠码：NICECLOUD，享 9.5 折优惠。 |
 | 2026-12-17 | [LanYun博纳斯蓝云机场](https://vpspo.net/introductions/lanyun/) | [长期8折优惠码lanyun2026](https://vpspo.net/news/#news-20261217-lanyun-long-term-coupon)<br>长期8折优惠码：lanyun2026 |
 | 2026-12-16 | [Taffy塔菲云机场](https://vpspo.net/introductions/taffy/) | [长期公共优惠：3元券与季付以上9折](https://vpspo.net/news/20261216-taffy-public-coupons/)<br>本站公共优惠券及注意事项提示 全站单次3元抵扣券/全套餐使用：taffy666，长期 全站除微光外季度及以上套餐折扣码9折：taffy不烧心，长期 |
 | 2026-12-16 | [NIVA Network机场](https://vpspo.net/introductions/niva/) | [新增百余服务器与3G日本带宽，须更新订阅](https://vpspo.net/news/20261216-niva-expansion-update-sub/)<br>📢 Niva 扩容完成｜请手动更新订阅 今天新增 100 多台服务器，日本中转新增 3 Gbps 独享带宽，已接入智能负载均衡。 本次调整涉及大部分节点。旧配置可能连接超时，请在每… |

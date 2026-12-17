@@ -10,7 +10,7 @@
 
 | 机场名称 | 套餐价格 | 特点及简介 | 优惠码 | 相关链接 |
 |---|---|---|---|---|
-| [NiceCloud耐思云机场](https://vpspo.net/introductions/nicecloud/) | ¥16.98/月90G起 · 不限时¥69起 · 有永久套餐 | 耐思云机场采用IEPL专线及优质中转节点，负载表现稳定的老牌VPN机场<br>标签：周期性套餐 · 不限时套餐 | — | [官网入口](https://to.iix.im/nc03) · [实机测评](https://vpspo.net/airports/873a7a54059f1c882bf5c04a06b4ef0e/latest/) · [Bot测评](https://vpspo.net/introductions/nicecloud/) |
+| [NiceCloud耐思云机场](https://vpspo.net/introductions/nicecloud/) | ¥16.98/月90G起 · 不限时¥69起 · 有永久套餐 | 耐思云机场采用IEPL专线及优质中转节点，负载表现稳定的老牌VPN机场<br>标签：周期性套餐 · 不限时套餐 | 9.5折 `NICECLOUD` | [官网入口](https://to.iix.im/nc03) · [实机测评](https://vpspo.net/airports/873a7a54059f1c882bf5c04a06b4ef0e/latest/) · [Bot测评](https://vpspo.net/introductions/nicecloud/) |
 | [GouGouCloud狗狗加速机场](https://vpspo.net/introductions/gougou/) | ¥16.9/月160G起 · 年付¥179.9 · 两年更省 | 速度中规中矩，图个省心，支持openwrt软路由，老牌子机场算便宜的<br>标签：周期性套餐 | — | [官网入口](https://to.iix.im/gg01) · [实机测评](https://vpspo.net/airports/70a7112bd7b5274af1ecf56a956b2376/latest/) · [Bot测评](https://vpspo.net/introductions/gougou/) |
 | [GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/) | 年付¥168(约¥14/月168G) · 不限速 · 不限时 | 自有机房，部分专线，cn2、cug和cmi的线路，50+节点，年付可做到14元/月<br>标签：周期性套餐 · 不限时套餐 · 专线 | 7.0折 `2026DOUBLE12` 🟢 剩0天<br>8.5折 `2026DOUBLE12BASIC` 🟢 剩0天 | [官网入口](https://to.iix.im/gu01) · [实机测评](https://vpspo.net/airports/26ca312dccd9826992d1587d366a84f4/latest/) · [Bot测评](https://vpspo.net/introductions/guga/) |
 | [XSUS十八线小机场](https://vpspo.net/introductions/xsus/) | ¥12/月168G起 · IEPL¥52/季 · 不限时 | 老牌机场，稳定性很好，什么套餐都有，推荐不想折腾的用户<br>标签：周期性套餐 · 不限时套餐 · 专线 | — | [官网入口](https://to.iix.im/xsus02) · [实机测评](https://vpspo.net/airports/074a1e8a5dbfa0b0c1e758a82d7f3247/latest/) · [Bot测评](https://vpspo.net/introductions/xsus/) |

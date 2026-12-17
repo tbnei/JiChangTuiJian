@@ -6,7 +6,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-47 条推荐 · 46 家机场 · 34 家实机测评 · 72 条新闻  
+47 条推荐 · 46 家机场 · 34 家实机测评 · 73 条新闻  
 🕒 公开内容更新：`2026-12-17`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -66,6 +66,12 @@
 
 ## 📰 最新机场新闻
 
+**[NiceCloud耐思云机场](https://vpspo.net/introductions/nicecloud/)** · 2026-12-17  
+[长期9.5折优惠码NICECLOUD](https://vpspo.net/news/#news-20261217-nicecloud-long-term-coupon)  
+NiceCloud 长期优惠码：NICECLOUD，享 9.5 折优惠。
+
+---
+
 **[LanYun博纳斯蓝云机场](https://vpspo.net/introductions/lanyun/)** · 2026-12-17  
 [长期8折优惠码lanyun2026](https://vpspo.net/news/#news-20261217-lanyun-long-term-coupon)  
 长期8折优惠码：lanyun2026
@@ -120,13 +126,13 @@
 
 ---
 
+<details><summary>更多历史新闻（63 条）</summary>
+
 **[FlowerCloud花云机场](https://vpspo.net/introductions/FlowerCloud/)** · 2026-12-15  
 [部分香港节点故障，正在处理中](https://vpspo.net/news/20261215-flowercloud-hk-nodes-issue/)  
 尊敬的 FlowerCloud 用户: 目前部分香港节点故障，我们正在处理中。 如您有任何问题可随时通过工单 / 官网与我们联系。给您带来不便敬请谅解！
 
 ---
-
-<details><summary>更多历史新闻（62 条）</summary>
 
 **[AmyTelecom机场](https://vpspo.net/introductions/amy/)** · 2026-12-15  
 [部分香港节点故障，正在处理中](https://vpspo.net/news/#news-20261215-amy-hk-nodes-issue)  
@@ -1178,6 +1184,19 @@ Speedtest 214 / 160 Mbps；延迟 100ms；YouTube 3840x2160@30 / 3840x2160@30；
 
 ## 🎟️ 最新优惠码动态
 
+**[NiceCloud耐思云机场](https://to.iix.im/nc03)** · 2026-12-17  
+[长期9.5折优惠码NICECLOUD](https://vpspo.net/news/#news-20261217-nicecloud-long-term-coupon)
+
+9.5折 · 通用套餐
+
+```text
+NICECLOUD
+```
+
+🟢 长期有效
+
+---
+
 **[LanYun博纳斯蓝云机场](https://to.iix.im/lan01)** · 2026-12-17  
 [长期8折优惠码lanyun2026](https://vpspo.net/news/#news-20261217-lanyun-long-term-coupon)
 
@@ -2208,7 +2227,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-17**：同步 VPSPO 正式公开数据（47 条推荐 / 34 家实机测评 / 72 条新闻）
+- **2026-12-17**：同步 VPSPO 正式公开数据（47 条推荐 / 34 家实机测评 / 73 条新闻）
 
 </details>
 
