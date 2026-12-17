@@ -1,9 +1,11 @@
 # 机场新闻完整历史索引
 
-共 **76** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
+共 **78** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-18 | [ChuiXueCloud吹雪云机场](https://vpspo.net/introductions/chuixuecloud/) | [节点已全部恢复，异常请重新导入或更新订阅](https://vpspo.net/news/20261218-chuixuecloud-aws-restored/)<br>&gt; 2026.12.17 原公告：亚马逊风控致全节点离线，待上游修复 &gt; 今天18:00节点出现了全部故障，系亚马逊高风控导致了节点全部离线，上游服务商下发配置的IPA故障无法下发… |
+| 2026-12-18 | [EdNovas云机场](https://vpspo.net/introductions/ednovas/) | [圣诞新年全场8折，管中窥天等套餐开放](https://vpspo.net/news/20261218-ednovas-newyear-coupon/)<br>圣诞/新年全场8折优惠码： happynewyear 截止至北京时间 2027 年 1 月 4 日 12:59（原公告为加拿大时间 1 月 3 日） 每用户仅限使用1次 窥和探囊… |
 | 2026-12-17 | [GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/) | [流量统计功能全新升级，支持时段查询](https://vpspo.net/news/20261217-guga-traffic-stats-upgrade/)<br>📊 咕嘎云｜流量统计功能全新升级 🚀 为了让每一份流量消耗都有迹可循，我们对流量统计系统及用户中心进行了全面升级。📈 您可以登录咕嘎云用户中心，进入「流量记录」页面，切换至「时段查… |
 | 2026-12-17 | [GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/) | [美国01-07上线AI专属IPv6出口](https://vpspo.net/news/20261217-guga-us-ai-ipv6/)<br>美国节点升级公告 美国 Normal 01–07（1x）已正式上线 AI 专属 IPv6 出口！ ✅ 一人一 IP，告别多人共享出口 ✅ 固定专属地址，重连不变 ✅ 每个节点独立分… |
 | 2026-12-17 | [ChuiXueCloud吹雪云机场](https://vpspo.net/introductions/chuixuecloud/) | [亚马逊风控致全节点离线，待上游修复](https://vpspo.net/news/20261217-chuixuecloud-aws-outage/)<br>今天18:00节点出现了全部故障，系亚马逊高风控导致了节点全部离线，上游服务商下发配置的IPA故障无法下发新的配置，节点无法正常修复；现需要等上游接口修复恢复正常，具体时间暂定，但… |

@@ -58,7 +58,7 @@
 
 | 机场名称 | 套餐价格 | 特点及简介 | 优惠码 | 相关链接 |
 |---|---|---|---|---|
-| [EdNovas云机场](https://vpspo.net/introductions/ednovas/) | 年付¥80起 · ¥30/月100G · 80+国含Emby | 老牌，带Emby观影，有回国节点(英文套餐)，留子可用，国内套餐，拉配置文件，无订阅链接<br>标签：周期性套餐 · 不限时套餐 · Emby服务 · 回国节点 | — | [官网入口](https://to.iix.im/ed01) · [实机测评](https://vpspo.net/airports/1514b53556cd2df59837821edd731d2b/latest/) · [Bot测评](https://vpspo.net/introductions/ednovas/) |
+| [EdNovas云机场](https://vpspo.net/introductions/ednovas/) | 年付¥80起 · ¥30/月100G · 80+国含Emby | 老牌，带Emby观影，有回国节点(英文套餐)，留子可用，国内套餐，拉配置文件，无订阅链接<br>标签：周期性套餐 · 不限时套餐 · Emby服务 · 回国节点 | 8.0折 `happynewyear` 🟢 剩17天 | [官网入口](https://to.iix.im/ed01) · [实机测评](https://vpspo.net/airports/1514b53556cd2df59837821edd731d2b/latest/) · [Bot测评](https://vpspo.net/introductions/ednovas/) |
 | [KittyNetwork机场](https://vpspo.net/introductions/kitty/) | 年付¥24(≈¥2/月128G) · 不限设备 · 新疆可用 | 提供中国新疆地区可用的节点，24元/1年，36元/2年。<br>标签：周期性套餐 · 新疆可用 · 不限速 · 不限设备数 | — | [官网入口](https://to.iix.im/kn01) · [实机测评](https://vpspo.net/airports/0130aa8f021620045619e9c8db2a0b9a/latest/) · [Bot测评](https://vpspo.net/introductions/kitty/) |
 | [M78星云机场](https://vpspo.net/introductions/m78/) | ¥12.8/月150G起 · 送万部Emby · 有不过期 | 提供正常节点外，可以同时开通Emby观影账号，爱看电影的首选，省一大笔<br>标签：周期性套餐 · 不限时套餐 · Emby服务 | — | [官网入口](https://to.iix.im/xy03) · [实机测评](https://vpspo.net/airports/6bf8efe7118dc7464f710176a4824e56/latest/) · [Bot测评](https://vpspo.net/introductions/m78/) |
 | [YkkCloud机场](https://vpspo.net/introductions/ykk/) | ¥14/月150G起 · 送Emby · 免登看奈飞 | 提供正常节点外，可以赠送Emby观影权益，爱看电影的备选<br>标签：周期性套餐 · Emby服务 | — | [官网入口](https://to.iix.im/ykk01) · ~~实机测评~~ · [Bot测评](https://vpspo.net/introductions/ykk/) |

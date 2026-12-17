@@ -6,7 +6,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-47 条推荐 · 46 家机场 · 34 家实机测评 · 76 条新闻  
+47 条推荐 · 46 家机场 · 34 家实机测评 · 78 条新闻  
 🕒 公开内容更新：`2026-12-18`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -66,6 +66,18 @@
 
 ## 📰 最新机场新闻
 
+**[ChuiXueCloud吹雪云机场](https://vpspo.net/introductions/chuixuecloud/)** · 2026-12-18  
+[节点已全部恢复，异常请重新导入或更新订阅](https://vpspo.net/news/20261218-chuixuecloud-aws-restored/)  
+&gt; 2026.12.17 原公告：亚马逊风控致全节点离线，待上游修复 &gt; 今天18:00节点出现了全部故障，系亚马逊高风控导致了节点全部离线，上游服务商下发配置的IPA故障无法下发…
+
+---
+
+**[EdNovas云机场](https://vpspo.net/introductions/ednovas/)** · 2026-12-18  
+[圣诞新年全场8折，管中窥天等套餐开放](https://vpspo.net/news/20261218-ednovas-newyear-coupon/)  
+圣诞/新年全场8折优惠码： happynewyear 截止至北京时间 2027 年 1 月 4 日 12:59（原公告为加拿大时间 1 月 3 日） 每用户仅限使用1次 窥和探囊…
+
+---
+
 **[GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/)** · 2026-12-17  
 [流量统计功能全新升级，支持时段查询](https://vpspo.net/news/20261217-guga-traffic-stats-upgrade/)  
 📊 咕嘎云｜流量统计功能全新升级 🚀 为了让每一份流量消耗都有迹可循，我们对流量统计系统及用户中心进行了全面升级。📈 您可以登录咕嘎云用户中心，进入「流量记录」页面，切换至「时段查…
@@ -114,6 +126,8 @@ NiceCloud 长期优惠码：NICECLOUD，享 9.5 折优惠。
 
 ---
 
+<details><summary>更多历史新闻（68 条）</summary>
+
 **[NianYun念云机场](https://vpspo.net/introductions/nianyun/)** · 2026-12-16  
 [已开启邀请制，正考虑是否引入连坐机制](https://vpspo.net/news/20261216-nianyun-invite-only/)  
 已开启邀请制，考虑是否开启连坐，即邀请的人里有违规或者其他违反《念云网络服务使用规范与公约》的行为，对两人账号实行统一封禁或者对邀请人进行处罚，不限于扣除佣金、重置邀请码等等，但是…
@@ -125,8 +139,6 @@ NiceCloud 长期优惠码：NICECLOUD，享 9.5 折优惠。
 念云网络服务使用规范与公约 念云网络服务使用协议 您好！为保障线路稳定与良好的网络体验，请您遵守以下规范： 1. 禁止恶意网络行为 用户不得利用本服务访问、传播或从事任何与恶意网址…
 
 ---
-
-<details><summary>更多历史新闻（66 条）</summary>
 
 **[FlowerCloud花云机场](https://vpspo.net/introductions/FlowerCloud/)** · 2026-12-16  
 [27年1月25日晚东京IIJ节点维护](https://vpspo.net/news/20261216-flowercloud-tokyo-iij-maintenance/)  
@@ -1202,6 +1214,20 @@ Speedtest 214 / 160 Mbps；延迟 100ms；YouTube 3840x2160@30 / 3840x2160@30；
 
 ## 🎟️ 最新优惠码动态
 
+**[EdNovas云机场](https://to.iix.im/ed01)** · 2026-12-18  
+[圣诞新年全场8折，管中窥天等套餐开放](https://vpspo.net/news/20261218-ednovas-newyear-coupon/)
+
+8.0折 · 全场套餐
+
+```text
+happynewyear
+```
+
+🟢 剩17天
+适用条件：每用户仅限使用1次；按加拿大东部时间(UTC-5)2027年1月3日23:59折合北京时间2027年1月4日12:59
+
+---
+
 **[NiceCloud耐思云机场](https://to.iix.im/nc03)** · 2026-12-17  
 [长期9.5折优惠码NICECLOUD](https://vpspo.net/news/#news-20261217-nicecloud-long-term-coupon)
 
@@ -2245,7 +2271,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-18**：同步 VPSPO 正式公开数据（47 条推荐 / 34 家实机测评 / 76 条新闻）
+- **2026-12-18**：同步 VPSPO 正式公开数据（47 条推荐 / 34 家实机测评 / 78 条新闻）
 
 </details>
 
