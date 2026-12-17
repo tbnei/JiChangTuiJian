@@ -6,7 +6,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-47 条推荐 · 46 家机场 · 34 家实机测评 · 71 条新闻  
+47 条推荐 · 46 家机场 · 34 家实机测评 · 72 条新闻  
 🕒 公开内容更新：`2026-12-17`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -66,6 +66,12 @@
 
 ## 📰 最新机场新闻
 
+**[LanYun博纳蓝云机场](https://vpspo.net/introductions/lanyun/)** · 2026-12-17  
+[长期优惠码lanyun2026](https://vpspo.net/news/#news-20261217-lanyun-long-term-coupon)  
+长期优惠码：lanyun2026
+
+---
+
 **[Taffy塔菲云机场](https://vpspo.net/introductions/taffy/)** · 2026-12-16  
 [长期公共优惠：3元券与季付以上9折](https://vpspo.net/news/20261216-taffy-public-coupons/)  
 本站公共优惠券及注意事项提示 全站单次3元抵扣券/全套餐使用：taffy666，长期 全站除微光外季度及以上套餐折扣码9折：taffy不烧心，长期
@@ -120,13 +126,13 @@
 
 ---
 
+<details><summary>更多历史新闻（62 条）</summary>
+
 **[AmyTelecom机场](https://vpspo.net/introductions/amy/)** · 2026-12-15  
 [部分香港节点故障，正在处理中](https://vpspo.net/news/#news-20261215-amy-hk-nodes-issue)  
 目前部分香港节点故障，我们正在处理中
 
 ---
-
-<details><summary>更多历史新闻（61 条）</summary>
 
 **[LiuLianCloud榴莲云机场](https://vpspo.net/introductions/liulian/)** · 2026-12-15  
 [系统升级暂停服务，48小时内恢复双倍补偿](https://vpspo.net/news/20261215-liulian-system-maintenance/)  
@@ -1369,7 +1375,20 @@ M7VL8SAK5R
 
 ---
 
-<details><summary>历史优惠码（已过期 8 条）</summary>
+<details><summary>历史优惠码（已过期 9 条）</summary>
+
+**[LanYun博纳蓝云机场](https://to.iix.im/lan01)** · 2026-12-17  
+[长期优惠码lanyun2026](https://vpspo.net/news/#news-20261217-lanyun-long-term-coupon)
+
+通用套餐
+
+```text
+lanyun2026
+```
+
+已过期
+
+---
 
 **[DengTa灯塔加速器机场](https://to.iix.im/dt01)** · 2026-12-11  
 [双十二四档限量优惠，最低7.5折至12日](https://vpspo.net/news/20261211-dengta-double12-offers/)
@@ -2189,7 +2208,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-17**：同步 VPSPO 正式公开数据（47 条推荐 / 34 家实机测评 / 71 条新闻）
+- **2026-12-17**：同步 VPSPO 正式公开数据（47 条推荐 / 34 家实机测评 / 72 条新闻）
 
 </details>
 

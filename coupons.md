@@ -26,6 +26,7 @@
 
 | 更新日期 | 机场 | 优惠码 | 优惠内容 | 状态 |
 |---|---|---|---|---|
+| 2026-12-17 | [LanYun博纳蓝云机场](https://to.iix.im/lan01) | ~~`lanyun2026`~~ | [通用套餐](https://vpspo.net/news/#news-20261217-lanyun-long-term-coupon) | 已过期（已结束） |
 | 2026-12-11 | [DengTa灯塔加速器机场](https://to.iix.im/dt01) | ~~`ZK8MCA9HUQAW`~~ | [8.0折 入门套餐](https://vpspo.net/news/20261211-dengta-double12-offers/) | 已过期（2026-12-12） |
 | 2026-12-11 | [DengTa灯塔加速器机场](https://to.iix.im/dt01) | ~~`M7EGFNXA3DBD`~~ | [8.0折 轻量套餐](https://vpspo.net/news/20261211-dengta-double12-offers/) | 已过期（2026-12-12） |
 | 2026-12-11 | [DengTa灯塔加速器机场](https://to.iix.im/dt01) | ~~`DU6BFAFEXXH7`~~ | [7.5折 VIP套餐](https://vpspo.net/news/20261211-dengta-double12-offers/) | 已过期（2026-12-12） |
