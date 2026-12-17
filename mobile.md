@@ -67,8 +67,8 @@
 ## 📰 最新机场新闻
 
 **[LanYun博纳蓝云机场](https://vpspo.net/introductions/lanyun/)** · 2026-12-17  
-[长期优惠码lanyun2026](https://vpspo.net/news/#news-20261217-lanyun-long-term-coupon)  
-长期优惠码：lanyun2026
+[长期8折优惠码lanyun2026](https://vpspo.net/news/#news-20261217-lanyun-long-term-coupon)  
+长期8折优惠码：lanyun2026
 
 ---
 
@@ -1178,6 +1178,19 @@ Speedtest 370.69 / 105.88 Mbps；延迟 95ms；YouTube 3840x2160@30 / 3840x2160@
 
 ## 🎟️ 最新优惠码动态
 
+**[LanYun博纳蓝云机场](https://to.iix.im/lan01)** · 2026-12-17  
+[长期8折优惠码lanyun2026](https://vpspo.net/news/#news-20261217-lanyun-long-term-coupon)
+
+8.0折 · 通用套餐
+
+```text
+lanyun2026
+```
+
+🟢 长期有效
+
+---
+
 **[Taffy塔菲云机场](https://to.iix.im/vanq02)** · 2026-12-16  
 [长期公共优惠：3元券与季付以上9折](https://vpspo.net/news/20261216-taffy-public-coupons/)
 
@@ -1375,20 +1388,7 @@ M7VL8SAK5R
 
 ---
 
-<details><summary>历史优惠码（已过期 9 条）</summary>
-
-**[LanYun博纳蓝云机场](https://to.iix.im/lan01)** · 2026-12-17  
-[长期优惠码lanyun2026](https://vpspo.net/news/#news-20261217-lanyun-long-term-coupon)
-
-通用套餐
-
-```text
-lanyun2026
-```
-
-已过期
-
----
+<details><summary>历史优惠码（已过期 8 条）</summary>
 
 **[DengTa灯塔加速器机场](https://to.iix.im/dt01)** · 2026-12-11  
 [双十二四档限量优惠，最低7.5折至12日](https://vpspo.net/news/20261211-dengta-double12-offers/)

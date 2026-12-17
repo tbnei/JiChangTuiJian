@@ -41,7 +41,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
-| 2026-12-17 | [LanYun博纳蓝云机场](https://vpspo.net/introductions/lanyun/) | [长期优惠码lanyun2026](https://vpspo.net/news/#news-20261217-lanyun-long-term-coupon)<br>长期优惠码：lanyun2026 |
+| 2026-12-17 | [LanYun博纳蓝云机场](https://vpspo.net/introductions/lanyun/) | [长期8折优惠码lanyun2026](https://vpspo.net/news/#news-20261217-lanyun-long-term-coupon)<br>长期8折优惠码：lanyun2026 |
 | 2026-12-16 | [Taffy塔菲云机场](https://vpspo.net/introductions/taffy/) | [长期公共优惠：3元券与季付以上9折](https://vpspo.net/news/20261216-taffy-public-coupons/)<br>本站公共优惠券及注意事项提示 全站单次3元抵扣券/全套餐使用：taffy666，长期 全站除微光外季度及以上套餐折扣码9折：taffy不烧心，长期 |
 | 2026-12-16 | [NIVA Network机场](https://vpspo.net/introductions/niva/) | [新增百余服务器与3G日本带宽，须更新订阅](https://vpspo.net/news/20261216-niva-expansion-update-sub/)<br>📢 Niva 扩容完成｜请手动更新订阅 今天新增 100 多台服务器，日本中转新增 3 Gbps 独享带宽，已接入智能负载均衡。 本次调整涉及大部分节点。旧配置可能连接超时，请在每… |
 | 2026-12-16 | [NIVA Network机场](https://vpspo.net/introductions/niva/) | [官网基础设施升级及迁移维护完成](https://vpspo.net/news/20261216-niva-official-maintenance-done/)<br>&gt; 2026.12.06 原公告：NIVA｜关于官网基础设施升级及迁移的预告 &gt; 为适应用户规模增长，并为未来两至三年的业务发展预留容量，NIVA 计划于 2026 年 12 月… |
@@ -231,7 +231,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | [TAG专线机场](https://vpspo.net/introductions/TAG/) | 年付¥162起 · 季¥185/250G · 10设备 | 有专线，有冷门节点，部分地区家宽,不喜欢花云奶昔的plan B<br>标签：周期性套餐 · 家宽 · 专线 | — | [官网入口](https://to.iix.im/tag03) · ~~实机测评~~ · [Bot测评](https://vpspo.net/introductions/TAG/) |
 | [KenDeJi肯の机机场](https://vpspo.net/introductions/kendeji/) | ¥60/2月起 · ¥40/月100G · 三网精品不限设备 | 已稳定半年的新专线机场，价格适中，真专线<br>标签：周期性套餐 · 专线 | — | [官网入口](https://to.iix.im/kdj01) · [实机测评](https://vpspo.net/airports/552e7d406ce6f9b58ea2a70e24c434c4/latest/) · [Bot测评](https://vpspo.net/introductions/kendeji/) |
 | [Mesl专线机场](https://vpspo.net/introductions/mesl/) | 年付¥155(约¥13/月) · 170+节点 · 含家宽 | 老牌专线机场，稳定，年付可到¥12.92/月，50G流量AI用合适<br>标签：周期性套餐 · 家宽 · 专线 | — | [官网入口](https://to.iix.im/mesl03) · [实机测评](https://vpspo.net/airports/ed5fe3b26fbeeccb22d66eb7dd3da17e/latest/) · [Bot测评](https://vpspo.net/introductions/mesl/) |
-| [LanYun博纳蓝云机场](https://vpspo.net/introductions/lanyun/) | 年付¥168起 · ¥35/512G · 永久240G¥88 | 优先客户端，订阅只支持小火箭，带部分家宽，以前做企业端，走金融专线，校园网友好专线机场，价格较贵<br>标签：周期性套餐 · 家宽 · 专线 | — | [官网入口](https://to.iix.im/lan01) · ~~实机测评~~ · [Bot测评](https://vpspo.net/introductions/lanyun/) |
+| [LanYun博纳蓝云机场](https://vpspo.net/introductions/lanyun/) | 年付¥168起 · ¥35/512G · 永久240G¥88 | 优先客户端，订阅只支持小火箭，带部分家宽，以前做企业端，走金融专线，校园网友好专线机场，价格较贵<br>标签：周期性套餐 · 家宽 · 专线 | 8.0折 `lanyun2026` | [官网入口](https://to.iix.im/lan01) · ~~实机测评~~ · [Bot测评](https://vpspo.net/introductions/lanyun/) |
 | [69Yun 69云机场](https://vpspo.net/introductions/69yun/) | ¥13.36/月起 · ¥19.18/400G · Emby | 老牌的专线机场，价格便宜，带多地住宅代理<br>标签：周期性套餐 · 家宽 · 专线 | — | [官网入口](https://to.iix.im/6903) · ~~实机测评~~ · [Bot测评](https://vpspo.net/introductions/69yun/) |
 | [LinkCube绿叶机场](https://vpspo.net/introductions/linkcube/) | ¥15/月100G起 · 半年¥160 · IPLC专线 | 用稍微便宜的价格，体验专线，三个套餐清晰无套路<br>标签：周期性套餐 · 家宽 · 专线 | — | [官网入口](https://to.iix.im/ly02) · ~~实机测评~~ · [Bot测评](https://vpspo.net/introductions/linkcube/) |
 | [FlowerCloud花云机场](https://vpspo.net/introductions/FlowerCloud/) | 年付¥128起 · ¥39/月150G · 0.2倍低倍率 | 老牌专线，和奶昔一样，技术强，不跑路,不差钱直接上<br>标签：周期性套餐 · 专线 | 8.0折 `M7VL8SAK5R` 🟢 剩14天 | [官网入口](https://to.iix.im/fc01) · [实机测评](https://vpspo.net/airports/5f2507c92a92ad74a3066884a9c29623/latest/) · [Bot测评](https://vpspo.net/introductions/FlowerCloud/) |
@@ -287,6 +287,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 更新日期 | 机场 | 优惠码 | 优惠内容 | 有效期 |
 |---|---|---|---|---|
+| 2026-12-17 | [LanYun博纳蓝云机场](https://to.iix.im/lan01) | `lanyun2026` | [8.0折 通用套餐](https://vpspo.net/news/#news-20261217-lanyun-long-term-coupon) | 长期有效 |
 | 2026-12-16 | [Taffy塔菲云机场](https://to.iix.im/vanq02) | `taffy666` | [立减3元 全套餐（单次使用）](https://vpspo.net/news/20261216-taffy-public-coupons/) | 长期有效 |
 | 2026-12-16 | [Taffy塔菲云机场](https://to.iix.im/vanq02) | `taffy不烧心` | [9.0折 全站除微光外季度及以上套餐](https://vpspo.net/news/20261216-taffy-public-coupons/) | 长期有效 |
 | 2026-12-14 | [YiYun逸云机场](https://to.iix.im/yi01) | `YY90` | [9.0折 通用套餐](https://vpspo.net/news/20261214-yiyun-winter-coupon/) | 2027-02-28（🟢 剩73天） |
@@ -303,11 +304,10 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | 2026-12-07 | [YangFanCloud扬帆云机场](https://to.iix.im/yang01) | `yf5165` | [6.5折 两年付](https://vpspo.net/news/20261207-yangfancloud-double-twelve-offers/) | 2026-12-31（🟢 剩14天） |
 | 2026-12-01 | [FlowerCloud花云机场](https://to.iix.im/fc01) | `M7VL8SAK5R` | [8.0折 全场套餐（Air、企业套餐除外）](https://vpspo.net/news/20261201-flowercloud-christmas-offer/) | 2026-12-31（🟢 剩14天） |
 
-<details><summary>展开历史优惠码记录（已过期 9 条，完整记录见 <a href="coupons.md">coupons.md</a>）</summary>
+<details><summary>展开历史优惠码记录（已过期 8 条，完整记录见 <a href="coupons.md">coupons.md</a>）</summary>
 
 | 更新日期 | 机场 | 优惠码 | 优惠内容 | 状态 |
 |---|---|---|---|---|
-| 2026-12-17 | [LanYun博纳蓝云机场](https://to.iix.im/lan01) | ~~`lanyun2026`~~ | [通用套餐](https://vpspo.net/news/#news-20261217-lanyun-long-term-coupon) | 已过期（已结束） |
 | 2026-12-11 | [DengTa灯塔加速器机场](https://to.iix.im/dt01) | ~~`ZK8MCA9HUQAW`~~ | [8.0折 入门套餐](https://vpspo.net/news/20261211-dengta-double12-offers/) | 已过期（2026-12-12） |
 | 2026-12-11 | [DengTa灯塔加速器机场](https://to.iix.im/dt01) | ~~`M7EGFNXA3DBD`~~ | [8.0折 轻量套餐](https://vpspo.net/news/20261211-dengta-double12-offers/) | 已过期（2026-12-12） |
 | 2026-12-11 | [DengTa灯塔加速器机场](https://to.iix.im/dt01) | ~~`DU6BFAFEXXH7`~~ | [7.5折 VIP套餐](https://vpspo.net/news/20261211-dengta-double12-offers/) | 已过期（2026-12-12） |
