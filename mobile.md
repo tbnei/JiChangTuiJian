@@ -6,7 +6,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-47 条推荐 · 46 家机场 · 34 家实机测评 · 79 条新闻  
+47 条推荐 · 46 家机场 · 34 家实机测评 · 81 条新闻  
 🕒 公开内容更新：`2026-12-18`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -66,6 +66,18 @@
 
 ## 📰 最新机场新闻
 
+**[OKyun(OK云)机场](https://vpspo.net/introductions/ok/)** · 2026-12-18  
+[周末下发流量重置卡1张，月底到期](https://vpspo.net/news/#news-20261218-ok-weekend-reset-card)  
+#活动通知 周末快乐，已下发流量\*\*重置卡\*\*1张，有效期至12月31日（套餐到期后失效）
+
+---
+
+**[98K机场](https://vpspo.net/introductions/98k/)** · 2026-12-18  
+[三档周期优惠码，年付最高8.5折](https://vpspo.net/news/20261218-98k-cycle-coupons/)  
+🎟 98K · 优惠券 季付 95 折：98k999 半年付 9 折：98k666 年付 85 折：98k888
+
+---
+
 **[HuaHai花海云机场](https://vpspo.net/introductions/huahai/)** · 2026-12-18  
 [抽奖送18份套餐，12月24日中午开奖](https://vpspo.net/news/20261218-huahai-december-giveaway/)  
 花海云抽奖 开奖时间 12月24日 周四 12:24 · 北京时间 奖品 月付108GB\*1 × 5 季度108GB\*1 × 5 108GB半年付\*1 × 3 108GB年费\*1…
@@ -114,6 +126,8 @@ NiceCloud 长期优惠码：NICECLOUD，享 9.5 折优惠。
 
 ---
 
+<details><summary>更多历史新闻（71 条）</summary>
+
 **[Taffy塔菲云机场](https://vpspo.net/introductions/taffy/)** · 2026-12-16  
 [长期公共优惠：3元券与季付以上9折](https://vpspo.net/news/20261216-taffy-public-coupons/)  
 本站公共优惠券及注意事项提示 全站单次3元抵扣券/全套餐使用：taffy666，长期 全站除微光外季度及以上套餐折扣码9折：taffy不烧心，长期
@@ -125,8 +139,6 @@ NiceCloud 长期优惠码：NICECLOUD，享 9.5 折优惠。
 📢 Niva 扩容完成｜请手动更新订阅 今天新增 100 多台服务器，日本中转新增 3 Gbps 独享带宽，已接入智能负载均衡。 本次调整涉及大部分节点。旧配置可能连接超时，请在每…
 
 ---
-
-<details><summary>更多历史新闻（69 条）</summary>
 
 **[NIVA Network机场](https://vpspo.net/introductions/niva/)** · 2026-12-16  
 [官网基础设施升级及迁移维护完成](https://vpspo.net/news/20261216-niva-official-maintenance-done/)  
@@ -1431,7 +1443,46 @@ M7VL8SAK5R
 
 ---
 
-<details><summary>历史优惠码（已过期 10 条）</summary>
+<details><summary>历史优惠码（已过期 13 条）</summary>
+
+**98K机场** · 2026-12-18  
+[三档周期优惠码，年付最高8.5折](https://vpspo.net/news/20261218-98k-cycle-coupons/)
+
+9.5折 · 季付套餐
+
+```text
+98k999
+```
+
+已过期
+
+---
+
+**98K机场** · 2026-12-18  
+[三档周期优惠码，年付最高8.5折](https://vpspo.net/news/20261218-98k-cycle-coupons/)
+
+9.0折 · 半年付套餐
+
+```text
+98k666
+```
+
+已过期
+
+---
+
+**98K机场** · 2026-12-18  
+[三档周期优惠码，年付最高8.5折](https://vpspo.net/news/20261218-98k-cycle-coupons/)
+
+8.5折 · 年付套餐
+
+```text
+98k888
+```
+
+已过期
+
+---
 
 **[DengTa灯塔加速器机场](https://to.iix.im/dt01)** · 2026-12-11  
 [双十二四档限量优惠，最低7.5折至12日](https://vpspo.net/news/20261211-dengta-double12-offers/)
@@ -2277,7 +2328,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-18**：同步 VPSPO 正式公开数据（47 条推荐 / 34 家实机测评 / 79 条新闻）
+- **2026-12-18**：同步 VPSPO 正式公开数据（47 条推荐 / 34 家实机测评 / 81 条新闻）
 
 </details>
 
