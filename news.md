@@ -1,9 +1,10 @@
 # 机场新闻完整历史索引
 
-共 **78** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
+共 **79** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-18 | [HuaHai花海云机场](https://vpspo.net/introductions/huahai/) | [抽奖送18份套餐，12月24日中午开奖](https://vpspo.net/news/20261218-huahai-december-giveaway/)<br>花海云抽奖 开奖时间 12月24日 周四 12:24 · 北京时间 奖品 月付108GB*1 × 5 季度108GB*1 × 5 108GB半年付*1 × 3 108GB年费*1… |
 | 2026-12-18 | [ChuiXueCloud吹雪云机场](https://vpspo.net/introductions/chuixuecloud/) | [节点已全部恢复，异常请重新导入或更新订阅](https://vpspo.net/news/20261218-chuixuecloud-aws-restored/)<br>&gt; 2026.12.17 原公告：亚马逊风控致全节点离线，待上游修复 &gt; 今天18:00节点出现了全部故障，系亚马逊高风控导致了节点全部离线，上游服务商下发配置的IPA故障无法下发… |
 | 2026-12-18 | [EdNovas云机场](https://vpspo.net/introductions/ednovas/) | [圣诞新年全场8折，管中窥天等套餐开放](https://vpspo.net/news/20261218-ednovas-newyear-coupon/)<br>圣诞/新年全场8折优惠码： happynewyear 截止至北京时间 2027 年 1 月 4 日 12:59（原公告为加拿大时间 1 月 3 日） 每用户仅限使用1次 窥和探囊… |
 | 2026-12-17 | [GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/) | [流量统计功能全新升级，支持时段查询](https://vpspo.net/news/20261217-guga-traffic-stats-upgrade/)<br>📊 咕嘎云｜流量统计功能全新升级 🚀 为了让每一份流量消耗都有迹可循，我们对流量统计系统及用户中心进行了全面升级。📈 您可以登录咕嘎云用户中心，进入「流量记录」页面，切换至「时段查… |

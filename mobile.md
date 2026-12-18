@@ -6,7 +6,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-47 条推荐 · 46 家机场 · 34 家实机测评 · 78 条新闻  
+47 条推荐 · 46 家机场 · 34 家实机测评 · 79 条新闻  
 🕒 公开内容更新：`2026-12-18`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -66,6 +66,12 @@
 
 ## 📰 最新机场新闻
 
+**[HuaHai花海云机场](https://vpspo.net/introductions/huahai/)** · 2026-12-18  
+[抽奖送18份套餐，12月24日中午开奖](https://vpspo.net/news/20261218-huahai-december-giveaway/)  
+花海云抽奖 开奖时间 12月24日 周四 12:24 · 北京时间 奖品 月付108GB\*1 × 5 季度108GB\*1 × 5 108GB半年付\*1 × 3 108GB年费\*1…
+
+---
+
 **[ChuiXueCloud吹雪云机场](https://vpspo.net/introductions/chuixuecloud/)** · 2026-12-18  
 [节点已全部恢复，异常请重新导入或更新订阅](https://vpspo.net/news/20261218-chuixuecloud-aws-restored/)  
 &gt; 2026.12.17 原公告：亚马逊风控致全节点离线，待上游修复 &gt; 今天18:00节点出现了全部故障，系亚马逊高风控导致了节点全部离线，上游服务商下发配置的IPA故障无法下发…
@@ -120,13 +126,13 @@ NiceCloud 长期优惠码：NICECLOUD，享 9.5 折优惠。
 
 ---
 
+<details><summary>更多历史新闻（69 条）</summary>
+
 **[NIVA Network机场](https://vpspo.net/introductions/niva/)** · 2026-12-16  
 [官网基础设施升级及迁移维护完成](https://vpspo.net/news/20261216-niva-official-maintenance-done/)  
 &gt; 2026.12.06 原公告：NIVA｜关于官网基础设施升级及迁移的预告 &gt; 为适应用户规模增长，并为未来两至三年的业务发展预留容量，NIVA 计划于 2026 年 12 月…
 
 ---
-
-<details><summary>更多历史新闻（68 条）</summary>
 
 **[NianYun念云机场](https://vpspo.net/introductions/nianyun/)** · 2026-12-16  
 [已开启邀请制，正考虑是否引入连坐机制](https://vpspo.net/news/20261216-nianyun-invite-only/)  
@@ -2271,7 +2277,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-18**：同步 VPSPO 正式公开数据（47 条推荐 / 34 家实机测评 / 78 条新闻）
+- **2026-12-18**：同步 VPSPO 正式公开数据（47 条推荐 / 34 家实机测评 / 79 条新闻）
 
 </details>
 
