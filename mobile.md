@@ -1232,6 +1232,45 @@ Speedtest 214 / 160 Mbps；延迟 100ms；YouTube 3840x2160@30 / 3840x2160@30；
 
 ## 🎟️ 最新优惠码动态
 
+**98K机场** · 2026-12-18  
+[三档周期优惠码，年付最高8.5折](https://vpspo.net/news/20261218-98k-cycle-coupons/)
+
+9.5折 · 季付套餐
+
+```text
+98k999
+```
+
+🟢 长期有效
+
+---
+
+**98K机场** · 2026-12-18  
+[三档周期优惠码，年付最高8.5折](https://vpspo.net/news/20261218-98k-cycle-coupons/)
+
+9.0折 · 半年付套餐
+
+```text
+98k666
+```
+
+🟢 长期有效
+
+---
+
+**98K机场** · 2026-12-18  
+[三档周期优惠码，年付最高8.5折](https://vpspo.net/news/20261218-98k-cycle-coupons/)
+
+8.5折 · 年付套餐
+
+```text
+98k888
+```
+
+🟢 长期有效
+
+---
+
 **[EdNovas云机场](https://to.iix.im/ed01)** · 2026-12-18  
 [圣诞新年全场8折，管中窥天等套餐开放](https://vpspo.net/news/20261218-ednovas-newyear-coupon/)
 
@@ -1443,46 +1482,7 @@ M7VL8SAK5R
 
 ---
 
-<details><summary>历史优惠码（已过期 13 条）</summary>
-
-**98K机场** · 2026-12-18  
-[三档周期优惠码，年付最高8.5折](https://vpspo.net/news/20261218-98k-cycle-coupons/)
-
-9.5折 · 季付套餐
-
-```text
-98k999
-```
-
-已过期
-
----
-
-**98K机场** · 2026-12-18  
-[三档周期优惠码，年付最高8.5折](https://vpspo.net/news/20261218-98k-cycle-coupons/)
-
-9.0折 · 半年付套餐
-
-```text
-98k666
-```
-
-已过期
-
----
-
-**98K机场** · 2026-12-18  
-[三档周期优惠码，年付最高8.5折](https://vpspo.net/news/20261218-98k-cycle-coupons/)
-
-8.5折 · 年付套餐
-
-```text
-98k888
-```
-
-已过期
-
----
+<details><summary>历史优惠码（已过期 10 条）</summary>
 
 **[DengTa灯塔加速器机场](https://to.iix.im/dt01)** · 2026-12-11  
 [双十二四档限量优惠，最低7.5折至12日](https://vpspo.net/news/20261211-dengta-double12-offers/)

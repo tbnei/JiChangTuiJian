@@ -296,6 +296,9 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 更新日期 | 机场 | 优惠码 | 优惠内容 | 有效期 |
 |---|---|---|---|---|
+| 2026-12-18 | 98K机场 | `98k999` | [9.5折 季付套餐](https://vpspo.net/news/20261218-98k-cycle-coupons/) | 长期有效 |
+| 2026-12-18 | 98K机场 | `98k666` | [9.0折 半年付套餐](https://vpspo.net/news/20261218-98k-cycle-coupons/) | 长期有效 |
+| 2026-12-18 | 98K机场 | `98k888` | [8.5折 年付套餐](https://vpspo.net/news/20261218-98k-cycle-coupons/) | 长期有效 |
 | 2026-12-18 | [EdNovas云机场](https://to.iix.im/ed01) | `happynewyear` | [8.0折 全场套餐](https://vpspo.net/news/20261218-ednovas-newyear-coupon/) | 2027-01-04（🟢 剩17天） |
 | 2026-12-17 | [NiceCloud耐思云机场](https://to.iix.im/nc03) | `NICECLOUD` | [9.5折 通用套餐](https://vpspo.net/news/#news-20261217-nicecloud-long-term-coupon) | 长期有效 |
 | 2026-12-17 | [LanYun博纳斯蓝云机场](https://to.iix.im/lan01) | `lanyun2026` | [8.0折 通用套餐](https://vpspo.net/news/#news-20261217-lanyun-long-term-coupon) | 长期有效 |
@@ -313,13 +316,10 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | 2026-12-07 | [YangFanCloud扬帆云机场](https://to.iix.im/yang01) | `yf5165` | [6.5折 两年付](https://vpspo.net/news/20261207-yangfancloud-double-twelve-offers/) | 2026-12-31（🟢 剩13天） |
 | 2026-12-01 | [FlowerCloud花云机场](https://to.iix.im/fc01) | `M7VL8SAK5R` | [8.0折 全场套餐（Air、企业套餐除外）](https://vpspo.net/news/20261201-flowercloud-christmas-offer/) | 2026-12-31（🟢 剩13天） |
 
-<details><summary>展开历史优惠码记录（已过期 13 条，完整记录见 <a href="coupons.md">coupons.md</a>）</summary>
+<details><summary>展开历史优惠码记录（已过期 10 条，完整记录见 <a href="coupons.md">coupons.md</a>）</summary>
 
 | 更新日期 | 机场 | 优惠码 | 优惠内容 | 状态 |
 |---|---|---|---|---|
-| 2026-12-18 | 98K机场 | ~~`98k999`~~ | [9.5折 季付套餐](https://vpspo.net/news/20261218-98k-cycle-coupons/) | 已过期（已结束） |
-| 2026-12-18 | 98K机场 | ~~`98k666`~~ | [9.0折 半年付套餐](https://vpspo.net/news/20261218-98k-cycle-coupons/) | 已过期（已结束） |
-| 2026-12-18 | 98K机场 | ~~`98k888`~~ | [8.5折 年付套餐](https://vpspo.net/news/20261218-98k-cycle-coupons/) | 已过期（已结束） |
 | 2026-12-11 | [DengTa灯塔加速器机场](https://to.iix.im/dt01) | ~~`ZK8MCA9HUQAW`~~ | [8.0折 入门套餐](https://vpspo.net/news/20261211-dengta-double12-offers/) | 已过期（2026-12-12） |
 | 2026-12-11 | [DengTa灯塔加速器机场](https://to.iix.im/dt01) | ~~`M7EGFNXA3DBD`~~ | [8.0折 轻量套餐](https://vpspo.net/news/20261211-dengta-double12-offers/) | 已过期（2026-12-12） |
 | 2026-12-11 | [DengTa灯塔加速器机场](https://to.iix.im/dt01) | ~~`DU6BFAFEXXH7`~~ | [7.5折 VIP套餐](https://vpspo.net/news/20261211-dengta-double12-offers/) | 已过期（2026-12-12） |
