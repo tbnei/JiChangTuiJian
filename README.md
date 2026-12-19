@@ -16,8 +16,8 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 - 🌐 **正式测评网站**：[https://vpspo.net/](https://vpspo.net/)
 - 🧭 **永久官方导航**：[https://vpspo.com/](https://vpspo.com/)
-- 📈 **公开数据统计**：共 **47** 条推荐记录（**46** 家独立机场）｜**34** 家实机测评｜**81** 条正式新闻｜**87** 篇机场介绍
-- 🕒 **最后一次真实公开内容更新**：`2026-12-18`
+- 📈 **公开数据统计**：共 **47** 条推荐记录（**46** 家独立机场）｜**34** 家实机测评｜**82** 条正式新闻｜**87** 篇机场介绍
+- 🕒 **最后一次真实公开内容更新**：`2026-12-19`
 
 <a id="快速导航"></a>
 
@@ -41,6 +41,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-19 | [AckNetwork机场](https://vpspo.net/introductions/ack/) | [官网网址更新为acknet.cc](https://vpspo.net/news/20261219-ack-official-domain-acknet-cc/)<br>AckNetwork 官网网址更新： acknet.cc acknet.co 已修复。 |
 | 2026-12-18 | [OKyun(OK云)机场](https://vpspo.net/introductions/ok/) | [周末下发流量重置卡1张，月底到期](https://vpspo.net/news/#news-20261218-ok-weekend-reset-card)<br>#活动通知 周末快乐，已下发流量**重置卡**1张，有效期至12月31日（套餐到期后失效） |
 | 2026-12-18 | [98K机场](https://vpspo.net/introductions/98k/) | [三档周期优惠码，年付最高8.5折](https://vpspo.net/news/20261218-98k-cycle-coupons/)<br>🎟 98K · 优惠券 季付 95 折：98k999 半年付 9 折：98k666 年付 85 折：98k888 |
 | 2026-12-18 | [HuaHai花海云机场](https://vpspo.net/introductions/huahai/) | [抽奖送18份套餐，12月24日中午开奖](https://vpspo.net/news/20261218-huahai-december-giveaway/)<br>花海云抽奖 开奖时间 12月24日 周四 12:24 · 北京时间 奖品 月付108GB*1 × 5 季度108GB*1 × 5 108GB半年付*1 × 3 108GB年费*1… |
@@ -50,12 +51,12 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | 2026-12-17 | [GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/) | [美国01-07上线AI专属IPv6出口](https://vpspo.net/news/20261217-guga-us-ai-ipv6/)<br>美国节点升级公告 美国 Normal 01–07（1x）已正式上线 AI 专属 IPv6 出口！ ✅ 一人一 IP，告别多人共享出口 ✅ 固定专属地址，重连不变 ✅ 每个节点独立分… |
 | 2026-12-17 | [ChuiXueCloud吹雪云机场](https://vpspo.net/introductions/chuixuecloud/) | [亚马逊风控致全节点离线，待上游修复](https://vpspo.net/news/20261217-chuixuecloud-aws-outage/)<br>今天18:00节点出现了全部故障，系亚马逊高风控导致了节点全部离线，上游服务商下发配置的IPA故障无法下发新的配置，节点无法正常修复；现需要等上游接口修复恢复正常，具体时间暂定，但… |
 | 2026-12-17 | [NiceCloud耐思云机场](https://vpspo.net/introductions/nicecloud/) | [长期9.5折优惠码NICECLOUD](https://vpspo.net/news/#news-20261217-nicecloud-long-term-coupon)<br>NiceCloud 长期优惠码：NICECLOUD，享 9.5 折优惠。 |
-| 2026-12-17 | [LanYun博纳斯蓝云机场](https://vpspo.net/introductions/lanyun/) | [长期8折优惠码lanyun2026](https://vpspo.net/news/#news-20261217-lanyun-long-term-coupon)<br>长期8折优惠码：lanyun2026 |
 
-<details><summary>展开更多历史新闻（共 71 条，或查看完整 <a href="news.md">news.md</a>）</summary>
+<details><summary>展开更多历史新闻（共 72 条，或查看完整 <a href="news.md">news.md</a>）</summary>
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-17 | [LanYun博纳斯蓝云机场](https://vpspo.net/introductions/lanyun/) | [长期8折优惠码lanyun2026](https://vpspo.net/news/#news-20261217-lanyun-long-term-coupon) — 长期8折优惠码：lanyun2026 |
 | 2026-12-16 | [Taffy塔菲云机场](https://vpspo.net/introductions/taffy/) | [长期公共优惠：3元券与季付以上9折](https://vpspo.net/news/20261216-taffy-public-coupons/) — 本站公共优惠券及注意事项提示 全站单次3元抵扣券/全套餐使用：taffy666，长期 全站除微光外季度及以上套餐折扣码9折：taffy不烧心，长期 |
 | 2026-12-16 | [NIVA Network机场](https://vpspo.net/introductions/niva/) | [新增百余服务器与3G日本带宽，须更新订阅](https://vpspo.net/news/20261216-niva-expansion-update-sub/) — 📢 Niva 扩容完成｜请手动更新订阅 今天新增 100 多台服务器，日本中转新增 3 Gbps 独享带宽，已接入智能负载均衡。 本次调整涉及大部分节点。旧配置可能连接超时，请在每… |
 | 2026-12-16 | [NIVA Network机场](https://vpspo.net/introductions/niva/) | [官网基础设施升级及迁移维护完成](https://vpspo.net/news/20261216-niva-official-maintenance-done/) — &gt; 2026.12.06 原公告：NIVA｜关于官网基础设施升级及迁移的预告 &gt; 为适应用户规模增长，并为未来两至三年的业务发展预留容量，NIVA 计划于 2026 年 12 月… |
@@ -346,6 +347,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 日期 | 机场 | 官网动态 | 官网入口 | 公告 |
 |---|---|---|---|---|
+| 2026-12-19 | AckNetwork机场 | 官网网址更新为acknet.cc | [acknet.cc](https://to.iix.im/ack01) | [原始公告](https://vpspo.net/news/#news-20261219-ack-official-domain-acknet-cc) |
 | 2026-12-14 | HuaHai花海云机场 | 新增机场官网入口与介绍文章 | [huahaiyun.online](https://to.iix.im/hh01) | [原始公告](https://vpspo.net/news/#news-20261214-huahai-official-directory-added) |
 | 2026-12-13 | Qcloud(Ping)机场 | QCloud接手运营，换新官网不限时翻倍 | [qcloud.click](https://to.iix.im/ping01) | [原始公告](https://vpspo.net/news/#news-20261213-qcloud-handover-unlimited-update) |
 | 2026-12-11 | FlyRoute航线网络机场 | 新增机场官网入口与介绍文章 | [fryun.net](https://to.iix.im/fr01) | [原始公告](https://vpspo.net/news/#news-20261211-flyroute-official-directory-added) |
@@ -456,7 +458,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 仅在真实公开内容发生变化时记录更新，完整历史同步日志见 [CHANGELOG.md](CHANGELOG.md)。
 
-- `2026-12-18`：同步 VPSPO 正式公开数据（47 条推荐 / 34 家实机测评 / 81 条新闻 / 87 篇介绍）。
+- `2026-12-19`：同步 VPSPO 正式公开数据（47 条推荐 / 34 家实机测评 / 82 条新闻 / 87 篇介绍）。
 
 [↑ 返回目录](#快速导航)
 

@@ -6,8 +6,8 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-47 条推荐 · 46 家机场 · 34 家实机测评 · 81 条新闻  
-🕒 公开内容更新：`2026-12-18`  
+47 条推荐 · 46 家机场 · 34 家实机测评 · 82 条新闻  
+🕒 公开内容更新：`2026-12-19`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
 <a id="快速导航"></a>
@@ -66,6 +66,12 @@
 
 ## 📰 最新机场新闻
 
+**[AckNetwork机场](https://vpspo.net/introductions/ack/)** · 2026-12-19  
+[官网网址更新为acknet.cc](https://vpspo.net/news/20261219-ack-official-domain-acknet-cc/)  
+AckNetwork 官网网址更新： acknet.cc acknet.co 已修复。
+
+---
+
 **[OKyun(OK云)机场](https://vpspo.net/introductions/ok/)** · 2026-12-18  
 [周末下发流量重置卡1张，月底到期](https://vpspo.net/news/#news-20261218-ok-weekend-reset-card)  
 #活动通知 周末快乐，已下发流量\*\*重置卡\*\*1张，有效期至12月31日（套餐到期后失效）
@@ -120,13 +126,13 @@ NiceCloud 长期优惠码：NICECLOUD，享 9.5 折优惠。
 
 ---
 
+<details><summary>更多历史新闻（72 条）</summary>
+
 **[LanYun博纳斯蓝云机场](https://vpspo.net/introductions/lanyun/)** · 2026-12-17  
 [长期8折优惠码lanyun2026](https://vpspo.net/news/#news-20261217-lanyun-long-term-coupon)  
 长期8折优惠码：lanyun2026
 
 ---
-
-<details><summary>更多历史新闻（71 条）</summary>
 
 **[Taffy塔菲云机场](https://vpspo.net/introductions/taffy/)** · 2026-12-16  
 [长期公共优惠：3元券与季付以上9折](https://vpspo.net/news/20261216-taffy-public-coupons/)  
@@ -1635,6 +1641,16 @@ year80
 
 来源：[主站机场官网动态](https://vpspo.net/officials/)。官网入口沿用主站维护的短链。
 
+**AckNetwork机场** · 2026-12-19
+
+官网网址更新为acknet.cc
+
+新域名 acknet.cc（该机场共 2 个官网链接，待指定替换目标，当前展示文字保持不变）
+
+[acknet.cc](https://to.iix.im/ack01) · [原始公告](https://vpspo.net/news/#news-20261219-ack-official-domain-acknet-cc)
+
+---
+
 **HuaHai花海云机场** · 2026-12-14
 
 新增机场官网入口与介绍文章
@@ -2324,11 +2340,11 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 ## 🗓️ 历史更新记录
 
-当前正式公开版本内容日期：`2026-12-18`。完整历史见 [CHANGELOG.md](CHANGELOG.md)。
+当前正式公开版本内容日期：`2026-12-19`。完整历史见 [CHANGELOG.md](CHANGELOG.md)。
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-18**：同步 VPSPO 正式公开数据（47 条推荐 / 34 家实机测评 / 81 条新闻）
+- **2026-12-19**：同步 VPSPO 正式公开数据（47 条推荐 / 34 家实机测评 / 82 条新闻）
 
 </details>
 
