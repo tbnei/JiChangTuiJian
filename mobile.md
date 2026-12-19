@@ -6,7 +6,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-47 条推荐 · 46 家机场 · 34 家实机测评 · 82 条新闻  
+47 条推荐 · 46 家机场 · 34 家实机测评 · 83 条新闻  
 🕒 公开内容更新：`2026-12-19`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -66,6 +66,12 @@
 
 ## 📰 最新机场新闻
 
+**[DengTa灯塔加速器机场](https://vpspo.net/introductions/dengta/)** · 2026-12-19  
+[客户端1.7.0上线，新增网卡修复功能](https://vpspo.net/news/20261219-dengta-client-v170/)  
+【版本更新说明】 windows和macos上线1.7.0版本 本次更新内容如下： 1.修复部分自定义规则中内网代理转发走隧道缺陷问题 2.windwos新增网卡修复功能，往设置-…
+
+---
+
 **[AckNetwork机场](https://vpspo.net/introductions/ack/)** · 2026-12-19  
 [官网网址更新为acknet.cc](https://vpspo.net/news/20261219-ack-official-domain-acknet-cc/)  
 AckNetwork 官网网址更新： acknet.cc acknet.co 已修复。
@@ -120,13 +126,13 @@ AckNetwork 官网网址更新： acknet.cc acknet.co 已修复。
 
 ---
 
+<details><summary>更多历史新闻（73 条）</summary>
+
 **[NiceCloud耐思云机场](https://vpspo.net/introductions/nicecloud/)** · 2026-12-17  
 [长期9.5折优惠码NICECLOUD](https://vpspo.net/news/#news-20261217-nicecloud-long-term-coupon)  
 NiceCloud 长期优惠码：NICECLOUD，享 9.5 折优惠。
 
 ---
-
-<details><summary>更多历史新闻（72 条）</summary>
 
 **[LanYun博纳斯蓝云机场](https://vpspo.net/introductions/lanyun/)** · 2026-12-17  
 [长期8折优惠码lanyun2026](https://vpspo.net/news/#news-20261217-lanyun-long-term-coupon)  
@@ -2344,7 +2350,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-19**：同步 VPSPO 正式公开数据（47 条推荐 / 34 家实机测评 / 82 条新闻）
+- **2026-12-19**：同步 VPSPO 正式公开数据（47 条推荐 / 34 家实机测评 / 83 条新闻）
 
 </details>
 
