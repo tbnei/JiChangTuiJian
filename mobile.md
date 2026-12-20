@@ -6,7 +6,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-47 条推荐 · 46 家机场 · 35 家实机测评 · 86 条新闻  
+47 条推荐 · 46 家机场 · 35 家实机测评 · 87 条新闻  
 🕒 公开内容更新：`2026-12-20`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -66,6 +66,12 @@
 
 ## 📰 最新机场新闻
 
+**[DengTa灯塔加速器机场](https://vpspo.net/introductions/dengta/)** · 2026-12-20  
+[与PIA合作，预计新增300+低倍率节点](https://vpspo.net/news/20261220-dengta-pia-cooperation/)  
+【灯塔加速器 × PIA 战略合作公告】 我们很高兴地宣布，灯塔加速器（Beaconlink）正式与国际知名 VPN 服务商、香港和记电讯旗下 3HK的 VPN 合作伙伴 Priv…
+
+---
+
 **[DoroCloud机场](https://vpspo.net/introductions/doro/)** · 2026-12-20  
 [新增美国PPF三网优化测试节点(1x)](https://vpspo.net/news/20261220-doro-us-ppf-node/)  
 新增🇺🇸America 三网顶尖ppf test 1x 该服务器来自ppf PPFlight - US.LAX02 GLIDE M3 • 线路：9929CMIN2/CUGVIP/C…
@@ -120,13 +126,13 @@ AckNetwork 官网网址更新： acknet.cc acknet.co 已修复。
 
 ---
 
+<details><summary>更多历史新闻（77 条）</summary>
+
 **[EdNovas云机场](https://vpspo.net/introductions/ednovas/)** · 2026-12-18  
 [圣诞新年全场8折，管中窥天等套餐开放](https://vpspo.net/news/20261218-ednovas-newyear-coupon/)  
 圣诞/新年全场8折优惠码： happynewyear 截止至北京时间 2027 年 1 月 4 日 12:59（原公告为加拿大时间 1 月 3 日） 每用户仅限使用1次 窥和探囊…
 
 ---
-
-<details><summary>更多历史新闻（76 条）</summary>
 
 **[GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/)** · 2026-12-17  
 [流量统计功能全新升级，支持时段查询](https://vpspo.net/news/20261217-guga-traffic-stats-upgrade/)  
@@ -2388,7 +2394,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-20**：同步 VPSPO 正式公开数据（47 条推荐 / 35 家实机测评 / 86 条新闻）
+- **2026-12-20**：同步 VPSPO 正式公开数据（47 条推荐 / 35 家实机测评 / 87 条新闻）
 
 </details>
 

@@ -1,9 +1,10 @@
 # 机场新闻完整历史索引
 
-共 **86** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
+共 **87** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-20 | [DengTa灯塔加速器机场](https://vpspo.net/introductions/dengta/) | [与PIA合作，预计新增300+低倍率节点](https://vpspo.net/news/20261220-dengta-pia-cooperation/)<br>【灯塔加速器 × PIA 战略合作公告】 我们很高兴地宣布，灯塔加速器（Beaconlink）正式与国际知名 VPN 服务商、香港和记电讯旗下 3HK的 VPN 合作伙伴 Priv… |
 | 2026-12-20 | [DoroCloud机场](https://vpspo.net/introductions/doro/) | [新增美国PPF三网优化测试节点(1x)](https://vpspo.net/news/20261220-doro-us-ppf-node/)<br>新增🇺🇸America 三网顶尖ppf test 1x 该服务器来自ppf PPFlight - US.LAX02 GLIDE M3 • 线路：9929CMIN2/CUGVIP/C… |
 | 2026-12-20 | [Taffy塔菲云机场](https://vpspo.net/introductions/taffy/) | [圣诞第一期福利：官网限量50份礼品盲盒](https://vpspo.net/news/20261220-taffy-christmas-phase1/)<br>Christmas Special · Phase 1 为大家准备了礼物 感谢大家的耐心等待。 圣诞第一期·礼品盲盒放送/50份，拼手速。 前往官网领取吧~ “ovo听说那里已经下… |
 | 2026-12-20 | [Mitce机场](https://vpspo.net/introductions/mitce/) | [2.0上线需重置密码，附8折码至月底](https://vpspo.net/news/20261220-mitce-v2-launched-coupon/)<br>平台 2.0 正式上线及账号迁移说明 各位用户大家好，平台 2.0 现已全面上线，请务必留意以下变动： 首次登录需重置密码： 请在登录页点击【重置密码】，设置新密码后即可正常进入。… |
