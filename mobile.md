@@ -6,7 +6,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-47 条推荐 · 46 家机场 · 35 家实机测评 · 83 条新闻  
+47 条推荐 · 46 家机场 · 35 家实机测评 · 84 条新闻  
 🕒 公开内容更新：`2026-12-20`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -66,6 +66,12 @@
 
 ## 📰 最新机场新闻
 
+**[Mitce机场](https://vpspo.net/introductions/mitce/)** · 2026-12-20  
+[2.0上线需重置密码，附8折码至月底](https://vpspo.net/news/20261220-mitce-v2-launched-coupon/)  
+平台 2.0 正式上线及账号迁移说明 各位用户大家好，平台 2.0 现已全面上线，请务必留意以下变动： 首次登录需重置密码： 请在登录页点击【重置密码】，设置新密码后即可正常进入。…
+
+---
+
 **[DengTa灯塔加速器机场](https://vpspo.net/introductions/dengta/)** · 2026-12-19  
 [客户端1.7.0上线，新增网卡修复功能](https://vpspo.net/news/20261219-dengta-client-v170/)  
 【版本更新说明】 windows和macos上线1.7.0版本 本次更新内容如下： 1.修复部分自定义规则中内网代理转发走隧道缺陷问题 2.windwos新增网卡修复功能，往设置-…
@@ -120,13 +126,13 @@ AckNetwork 官网网址更新： acknet.cc acknet.co 已修复。
 
 ---
 
+<details><summary>更多历史新闻（74 条）</summary>
+
 **[ChuiXueCloud吹雪云机场](https://vpspo.net/introductions/chuixuecloud/)** · 2026-12-17  
 [亚马逊风控致全节点离线，待上游修复](https://vpspo.net/news/20261217-chuixuecloud-aws-outage/)  
 今天18:00节点出现了全部故障，系亚马逊高风控导致了节点全部离线，上游服务商下发配置的IPA故障无法下发新的配置，节点无法正常修复；现需要等上游接口修复恢复正常，具体时间暂定，但…
 
 ---
-
-<details><summary>更多历史新闻（73 条）</summary>
 
 **[NiceCloud耐思云机场](https://vpspo.net/introductions/nicecloud/)** · 2026-12-17  
 [长期9.5折优惠码NICECLOUD](https://vpspo.net/news/#news-20261217-nicecloud-long-term-coupon)  
@@ -1251,6 +1257,19 @@ Speedtest 214 / 160 Mbps；延迟 100ms；YouTube 3840x2160@30 / 3840x2160@30；
 
 ## 🎟️ 最新优惠码动态
 
+**[Mitce机场](https://to.iix.im/mt01)** · 2026-12-20  
+[2.0上线需重置密码，附8折码至月底](https://vpspo.net/news/20261220-mitce-v2-launched-coupon/)
+
+8.0折 · 通用套餐
+
+```text
+3YG2TU
+```
+
+🟢 剩11天
+
+---
+
 **98K机场** · 2026-12-18  
 [三档周期优惠码，年付最高8.5折](https://vpspo.net/news/20261218-98k-cycle-coupons/)
 
@@ -2357,7 +2376,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-20**：同步 VPSPO 正式公开数据（47 条推荐 / 35 家实机测评 / 83 条新闻）
+- **2026-12-20**：同步 VPSPO 正式公开数据（47 条推荐 / 35 家实机测评 / 84 条新闻）
 
 </details>
 

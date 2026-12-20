@@ -1,9 +1,10 @@
 # 机场新闻完整历史索引
 
-共 **83** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
+共 **84** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-20 | [Mitce机场](https://vpspo.net/introductions/mitce/) | [2.0上线需重置密码，附8折码至月底](https://vpspo.net/news/20261220-mitce-v2-launched-coupon/)<br>平台 2.0 正式上线及账号迁移说明 各位用户大家好，平台 2.0 现已全面上线，请务必留意以下变动： 首次登录需重置密码： 请在登录页点击【重置密码】，设置新密码后即可正常进入。… |
 | 2026-12-19 | [DengTa灯塔加速器机场](https://vpspo.net/introductions/dengta/) | [客户端1.7.0上线，新增网卡修复功能](https://vpspo.net/news/20261219-dengta-client-v170/)<br>【版本更新说明】 windows和macos上线1.7.0版本 本次更新内容如下： 1.修复部分自定义规则中内网代理转发走隧道缺陷问题 2.windwos新增网卡修复功能，往设置-… |
 | 2026-12-19 | [AckNetwork机场](https://vpspo.net/introductions/ack/) | [官网网址更新为acknet.cc](https://vpspo.net/news/20261219-ack-official-domain-acknet-cc/)<br>AckNetwork 官网网址更新： acknet.cc acknet.co 已修复。 |
 | 2026-12-18 | [OKyun(OK云)机场](https://vpspo.net/introductions/ok/) | [周末下发流量重置卡1张，月底到期](https://vpspo.net/news/#news-20261218-ok-weekend-reset-card)<br>#活动通知 周末快乐，已下发流量**重置卡**1张，有效期至12月31日（套餐到期后失效） |
