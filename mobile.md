@@ -6,8 +6,8 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-47 条推荐 · 46 家机场 · 34 家实机测评 · 83 条新闻  
-🕒 公开内容更新：`2026-12-19`  
+47 条推荐 · 46 家机场 · 35 家实机测评 · 83 条新闻  
+🕒 公开内容更新：`2026-12-20`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
 <a id="快速导航"></a>
@@ -574,6 +574,13 @@ GFW持续干扰，会标记用户的出口国内 IP 进行反向墙，造成服�
 
 ## 📊 最新机场实机测评
 
+**[ShenXing神行加速](https://to.iix.im/sx01)**  
+2026-12-18 · 首次  
+Speedtest 161 / 184 Mbps；延迟 61ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 27.3s；IPPure 6%  
+[实机测评](https://vpspo.net/airports/9a50508e9b71a7ed3d6a908ce130122b/latest/) · [历史测评](https://vpspo.net/airports/9a50508e9b71a7ed3d6a908ce130122b/history/)
+
+---
+
 **[ChuiXueCloud吹雪云](https://to.iix.im/cx01)**  
 2026-12-17 · 复测  
 Speedtest 未取得 / 未取得 Mbps；延迟 296ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 43.2s；IPPure 51%  
@@ -651,14 +658,14 @@ Speedtest 76.6 / 90.3 Mbps；延迟 63ms；YouTube 3840x2160@30 / 3840x2160@30�
 
 ---
 
+<details><summary>更多历史实机测评（23 家）</summary>
+
 **[StepFly阶跃云](https://to.iix.im/sf01)**  
 2026-12-07 · 首次  
 Speedtest 1.45 / 31.9 Mbps；延迟 270ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 93%  
 [实机测评](https://vpspo.net/airports/95d02b462c4f6c4df68a437a600eb399/latest/) · [历史测评](https://vpspo.net/airports/95d02b462c4f6c4df68a437a600eb399/history/)
 
 ---
-
-<details><summary>更多历史实机测评（22 家）</summary>
 
 **[KooDog酷狗](https://to.iix.im/kg01)**  
 2026-12-06 · 首次  
@@ -1151,7 +1158,7 @@ Speedtest 214 / 160 Mbps；延迟 100ms；YouTube 3840x2160@30 / 3840x2160@30；
 ---
 
 **ShenXing神行加速机场**  
-[官网入口](https://to.iix.im/sx01) · ~~实机测评~~ · [Bot测评](https://vpspo.net/introductions/shenxing/)  
+[官网入口](https://to.iix.im/sx01) · [实机测评](https://vpspo.net/airports/9a50508e9b71a7ed3d6a908ce130122b/latest/) · [Bot测评](https://vpspo.net/introductions/shenxing/)  
 **💰 套餐：** 年付¥96(约¥8/月) · ¥23/120G · 不限设备  
 **📝 简介：** 小白友好，只支持客户端。最低价格，年付后，可到8元/月  
 **🏷️ 标签：** 周期性套餐 · 不限时套餐 · 不限设备数 · 专线
@@ -1977,7 +1984,7 @@ KooDog 酷狗机场是一家主打高性价比与稳定体验的网络服务商�
 
 **[ShenXing神行加速机场](https://vpspo.net/introductions/shenxing/)**  
 ShenXing神行加速机场是一家面向日常上网、影音娱乐及跨境使用场景的网络加速服务商，提供香港、台湾、日本、新加坡、美国等多个地区节点。套餐覆盖轻量到大流量需求，并提供月付与年付选择，适合个人、多设备及日常长期使用用…  
-
+[实机测评](https://vpspo.net/airports/9a50508e9b71a7ed3d6a908ce130122b/latest/)
 成长系列
 
 ---
@@ -2346,11 +2353,11 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 ## 🗓️ 历史更新记录
 
-当前正式公开版本内容日期：`2026-12-19`。完整历史见 [CHANGELOG.md](CHANGELOG.md)。
+当前正式公开版本内容日期：`2026-12-20`。完整历史见 [CHANGELOG.md](CHANGELOG.md)。
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-19**：同步 VPSPO 正式公开数据（47 条推荐 / 34 家实机测评 / 83 条新闻）
+- **2026-12-20**：同步 VPSPO 正式公开数据（47 条推荐 / 35 家实机测评 / 83 条新闻）
 
 </details>
 
