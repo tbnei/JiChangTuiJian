@@ -16,7 +16,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 - 🌐 **正式测评网站**：[https://vpspo.net/](https://vpspo.net/)
 - 🧭 **永久官方导航**：[https://vpspo.com/](https://vpspo.com/)
-- 📈 **公开数据统计**：共 **47** 条推荐记录（**46** 家独立机场）｜**35** 家实机测评｜**84** 条正式新闻｜**87** 篇机场介绍
+- 📈 **公开数据统计**：共 **47** 条推荐记录（**46** 家独立机场）｜**35** 家实机测评｜**85** 条正式新闻｜**87** 篇机场介绍
 - 🕒 **最后一次真实公开内容更新**：`2026-12-20`
 
 <a id="快速导航"></a>
@@ -41,6 +41,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-20 | [Taffy塔菲云机场](https://vpspo.net/introductions/taffy/) | [圣诞第一期福利：官网限量50份礼品盲盒](https://vpspo.net/news/20261220-taffy-christmas-phase1/)<br>Christmas Special · Phase 1 为大家准备了礼物 感谢大家的耐心等待。 圣诞第一期·礼品盲盒放送/50份，拼手速。 前往官网领取吧~ “ovo听说那里已经下… |
 | 2026-12-20 | [Mitce机场](https://vpspo.net/introductions/mitce/) | [2.0上线需重置密码，附8折码至月底](https://vpspo.net/news/20261220-mitce-v2-launched-coupon/)<br>平台 2.0 正式上线及账号迁移说明 各位用户大家好，平台 2.0 现已全面上线，请务必留意以下变动： 首次登录需重置密码： 请在登录页点击【重置密码】，设置新密码后即可正常进入。… |
 | 2026-12-19 | [DengTa灯塔加速器机场](https://vpspo.net/introductions/dengta/) | [客户端1.7.0上线，新增网卡修复功能](https://vpspo.net/news/20261219-dengta-client-v170/)<br>【版本更新说明】 windows和macos上线1.7.0版本 本次更新内容如下： 1.修复部分自定义规则中内网代理转发走隧道缺陷问题 2.windwos新增网卡修复功能，往设置-… |
 | 2026-12-19 | [AckNetwork机场](https://vpspo.net/introductions/ack/) | [官网网址更新为acknet.cc](https://vpspo.net/news/20261219-ack-official-domain-acknet-cc/)<br>AckNetwork 官网网址更新： acknet.cc acknet.co 已修复。 |
@@ -50,12 +51,12 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | 2026-12-18 | [ChuiXueCloud吹雪云机场](https://vpspo.net/introductions/chuixuecloud/) | [节点已全部恢复，异常请重新导入或更新订阅](https://vpspo.net/news/20261218-chuixuecloud-aws-restored/)<br>&gt; 2026.12.17 原公告：亚马逊风控致全节点离线，待上游修复 &gt; 今天18:00节点出现了全部故障，系亚马逊高风控导致了节点全部离线，上游服务商下发配置的IPA故障无法下发… |
 | 2026-12-18 | [EdNovas云机场](https://vpspo.net/introductions/ednovas/) | [圣诞新年全场8折，管中窥天等套餐开放](https://vpspo.net/news/20261218-ednovas-newyear-coupon/)<br>圣诞/新年全场8折优惠码： happynewyear 截止至北京时间 2027 年 1 月 4 日 12:59（原公告为加拿大时间 1 月 3 日） 每用户仅限使用1次 窥和探囊… |
 | 2026-12-17 | [GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/) | [流量统计功能全新升级，支持时段查询](https://vpspo.net/news/20261217-guga-traffic-stats-upgrade/)<br>📊 咕嘎云｜流量统计功能全新升级 🚀 为了让每一份流量消耗都有迹可循，我们对流量统计系统及用户中心进行了全面升级。📈 您可以登录咕嘎云用户中心，进入「流量记录」页面，切换至「时段查… |
-| 2026-12-17 | [GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/) | [美国01-07上线AI专属IPv6出口](https://vpspo.net/news/20261217-guga-us-ai-ipv6/)<br>美国节点升级公告 美国 Normal 01–07（1x）已正式上线 AI 专属 IPv6 出口！ ✅ 一人一 IP，告别多人共享出口 ✅ 固定专属地址，重连不变 ✅ 每个节点独立分… |
 
-<details><summary>展开更多历史新闻（共 74 条，或查看完整 <a href="news.md">news.md</a>）</summary>
+<details><summary>展开更多历史新闻（共 75 条，或查看完整 <a href="news.md">news.md</a>）</summary>
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-17 | [GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/) | [美国01-07上线AI专属IPv6出口](https://vpspo.net/news/20261217-guga-us-ai-ipv6/) — 美国节点升级公告 美国 Normal 01–07（1x）已正式上线 AI 专属 IPv6 出口！ ✅ 一人一 IP，告别多人共享出口 ✅ 固定专属地址，重连不变 ✅ 每个节点独立分… |
 | 2026-12-17 | [ChuiXueCloud吹雪云机场](https://vpspo.net/introductions/chuixuecloud/) | [亚马逊风控致全节点离线，待上游修复](https://vpspo.net/news/20261217-chuixuecloud-aws-outage/) — 今天18:00节点出现了全部故障，系亚马逊高风控导致了节点全部离线，上游服务商下发配置的IPA故障无法下发新的配置，节点无法正常修复；现需要等上游接口修复恢复正常，具体时间暂定，但… |
 | 2026-12-17 | [NiceCloud耐思云机场](https://vpspo.net/introductions/nicecloud/) | [长期9.5折优惠码NICECLOUD](https://vpspo.net/news/#news-20261217-nicecloud-long-term-coupon) — NiceCloud 长期优惠码：NICECLOUD，享 9.5 折优惠。 |
 | 2026-12-17 | [LanYun博纳斯蓝云机场](https://vpspo.net/introductions/lanyun/) | [长期8折优惠码lanyun2026](https://vpspo.net/news/#news-20261217-lanyun-long-term-coupon) — 长期8折优惠码：lanyun2026 |
@@ -462,7 +463,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 仅在真实公开内容发生变化时记录更新，完整历史同步日志见 [CHANGELOG.md](CHANGELOG.md)。
 
-- `2026-12-20`：同步 VPSPO 正式公开数据（47 条推荐 / 35 家实机测评 / 84 条新闻 / 87 篇介绍）。
+- `2026-12-20`：同步 VPSPO 正式公开数据（47 条推荐 / 35 家实机测评 / 85 条新闻 / 87 篇介绍）。
 
 [↑ 返回目录](#快速导航)
 

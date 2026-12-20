@@ -6,7 +6,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-47 条推荐 · 46 家机场 · 35 家实机测评 · 84 条新闻  
+47 条推荐 · 46 家机场 · 35 家实机测评 · 85 条新闻  
 🕒 公开内容更新：`2026-12-20`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -66,6 +66,12 @@
 
 ## 📰 最新机场新闻
 
+**[Taffy塔菲云机场](https://vpspo.net/introductions/taffy/)** · 2026-12-20  
+[圣诞第一期福利：官网限量50份礼品盲盒](https://vpspo.net/news/20261220-taffy-christmas-phase1/)  
+Christmas Special · Phase 1 为大家准备了礼物 感谢大家的耐心等待。 圣诞第一期·礼品盲盒放送/50份，拼手速。 前往官网领取吧~ “ovo听说那里已经下…
+
+---
+
 **[Mitce机场](https://vpspo.net/introductions/mitce/)** · 2026-12-20  
 [2.0上线需重置密码，附8折码至月底](https://vpspo.net/news/20261220-mitce-v2-launched-coupon/)  
 平台 2.0 正式上线及账号迁移说明 各位用户大家好，平台 2.0 现已全面上线，请务必留意以下变动： 首次登录需重置密码： 请在登录页点击【重置密码】，设置新密码后即可正常进入。…
@@ -120,13 +126,13 @@ AckNetwork 官网网址更新： acknet.cc acknet.co 已修复。
 
 ---
 
+<details><summary>更多历史新闻（75 条）</summary>
+
 **[GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/)** · 2026-12-17  
 [美国01-07上线AI专属IPv6出口](https://vpspo.net/news/20261217-guga-us-ai-ipv6/)  
 美国节点升级公告 美国 Normal 01–07（1x）已正式上线 AI 专属 IPv6 出口！ ✅ 一人一 IP，告别多人共享出口 ✅ 固定专属地址，重连不变 ✅ 每个节点独立分…
 
 ---
-
-<details><summary>更多历史新闻（74 条）</summary>
 
 **[ChuiXueCloud吹雪云机场](https://vpspo.net/introductions/chuixuecloud/)** · 2026-12-17  
 [亚马逊风控致全节点离线，待上游修复](https://vpspo.net/news/20261217-chuixuecloud-aws-outage/)  
@@ -2376,7 +2382,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-20**：同步 VPSPO 正式公开数据（47 条推荐 / 35 家实机测评 / 84 条新闻）
+- **2026-12-20**：同步 VPSPO 正式公开数据（47 条推荐 / 35 家实机测评 / 85 条新闻）
 
 </details>
 
