@@ -600,7 +600,7 @@ GFW持续干扰，会标记用户的出口国内 IP 进行反向墙，造成服�
 
 **[ShenXing神行加速](https://to.iix.im/sx01)**  
 2026-12-18 · 首次  
-Speedtest 161 / 184 Mbps；延迟 61ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 27.3s；IPPure 6%  
+Speedtest 161 / 184 Mbps；延迟 —；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 27.3s；IPPure 6%  
 [实机测评](https://vpspo.net/airports/9a50508e9b71a7ed3d6a908ce130122b/latest/) · [历史测评](https://vpspo.net/airports/9a50508e9b71a7ed3d6a908ce130122b/history/)
 
 ---

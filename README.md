@@ -144,7 +144,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 机场 | 测评日期 | 核心测评摘要 | 完整报告 |
 |---|---|---|---|
-| [ShenXing神行加速](https://to.iix.im/sx01) | 2026-12-18（首次） | Speedtest 161 / 184 Mbps；延迟 61ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 27.3s；IPPure 6% | [查看报告](https://vpspo.net/airports/9a50508e9b71a7ed3d6a908ce130122b/latest/) |
+| [ShenXing神行加速](https://to.iix.im/sx01) | 2026-12-18（首次） | Speedtest 161 / 184 Mbps；延迟 —；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 27.3s；IPPure 6% | [查看报告](https://vpspo.net/airports/9a50508e9b71a7ed3d6a908ce130122b/latest/) |
 | [ChuiXueCloud吹雪云](https://to.iix.im/cx01) | 2026-12-17（复测） | Speedtest 未取得 / 未取得 Mbps；延迟 296ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 43.2s；IPPure 51% | [查看报告](https://vpspo.net/airports/31e2e637f01f1b465d023e476cb94c45/latest/) |
 | [HuaHai花海云](https://to.iix.im/hh01) | 2026-12-15（首次） | Speedtest 91.5 / 122 Mbps；延迟 320ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 18.0s；IPPure 41% | [查看报告](https://vpspo.net/airports/dc6459c41e8005e8d051edcb34193a35/latest/) |
 | [XSUS十八线小](https://to.iix.im/xsus02) | 2026-12-14（复测） | Speedtest 327 / 14.6 Mbps；延迟 229ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 31.1s；IPPure 65% | [查看报告](https://vpspo.net/airports/074a1e8a5dbfa0b0c1e758a82d7f3247/latest/) |
