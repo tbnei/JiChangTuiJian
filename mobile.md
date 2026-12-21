@@ -4,6 +4,8 @@
 
 # ✈️ [2026最新好用的机场推荐与节点分享](https://to.iix.im/tuiian)
 
+<p align="center"><a href="https://github.com/tbnei"><img alt="Follow @tbnei" src="https://img.shields.io/github/followers/tbnei?label=Follow%20%40tbnei&amp;style=flat-square&amp;logo=github&amp;color=0969da&amp;labelColor=1f2328"></a> <a href="https://github.com/tbnei/JiChangTuiJian/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/tbnei/JiChangTuiJian?style=flat-square&amp;color=007ec6"></a> <a href="https://github.com/tbnei/JiChangTuiJian/forks"><img alt="GitHub forks" src="https://img.shields.io/github/forks/tbnei/JiChangTuiJian?style=flat-square&amp;color=007ec6"></a> <a href="https://github.com/tbnei/JiChangTuiJian/commits/main/"><img alt="GitHub last commit" src="https://img.shields.io/github/last-commit/tbnei/JiChangTuiJian?style=flat-square&amp;color=brightgreen"></a></p>
+
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
 47 条推荐 · 46 家机场 · 35 家实机测评 · 87 条新闻  
