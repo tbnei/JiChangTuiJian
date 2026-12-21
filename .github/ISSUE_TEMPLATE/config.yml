@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📚 贡献与反馈指南 (CONTRIBUTING)
+    url: https://github.com/tbnei/JiChangTuiJian/blob/main/CONTRIBUTING.md
+    about: 查看六类反馈说明、隐私脱敏要求、运营方披露及审核原则
+  - name: 🌐 VPSPO 正式测评网站
+    url: https://vpspo.net/
+    about: 访问 VPSPO.NET 查看完整实机测评报告、历史数据与最新机场推荐
+  - name: 🧭 VPSPO 永久官方导航
+    url: https://vpspo.com/
+    about: 访问永久官方导航页，获取最新可用入口

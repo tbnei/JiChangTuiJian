@@ -1,0 +1,47 @@
+name: ✈️ 新机场推荐 / 申请测评
+description: 推荐值得核查的新机场，或由机场运营方提交实机测评申请
+title: "[推荐] "
+labels: ["机场推荐", "待核查"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > 提交申请不代表承诺测评、收录或推荐。严禁提交私有订阅链接、节点凭据、账号密码或个人推广/邀请链接。
+  - type: dropdown
+    id: submitter_role
+    attributes:
+      label: 提交者身份
+      description: 机场运营方请如实选择并披露身份
+      options:
+        - 普通用户
+        - 机场运营方 / 官方代表
+    validations:
+      required: true
+  - type: input
+    id: airport_name
+    attributes:
+      label: 机场名称
+      placeholder: 例如：ExampleCloud 示例云
+    validations:
+      required: true
+  - type: input
+    id: official_url
+    attributes:
+      label: 官网地址（不含个人推广/邀请参数）
+      placeholder: https://example.com
+    validations:
+      required: true
+  - type: textarea
+    id: highlights
+    attributes:
+      label: 线路特点、代表性套餐价格与推荐理由
+      placeholder: 请简述线路类型（中转/专线/家宽等）、常见月付/年付价格及主要特色
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我已确认不含私有订阅、账号凭据、未脱敏隐私或个人推广链接，并理解提交不代表必然测评或收录
+          required: true

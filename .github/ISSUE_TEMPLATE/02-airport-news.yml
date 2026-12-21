@@ -1,0 +1,48 @@
+name: 📢 机场新闻 / 运营动态
+description: 反馈机场官方公告、线路扩容、维护通知或官网域名变更
+title: "[新闻] "
+labels: ["新闻动态", "待核查"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > 请提供可核查的官方公告内容或截图，勿贴入含订阅 Token 或个人隐私的信息。
+  - type: input
+    id: airport_name
+    attributes:
+      label: 机场名称
+      placeholder: 例如：Taffy云 / 花云
+    validations:
+      required: true
+  - type: input
+    id: event_date
+    attributes:
+      label: 公告发布日期 / 发现时间
+      placeholder: 例如：2026-12-21
+    validations:
+      required: true
+  - type: dropdown
+    id: news_type
+    attributes:
+      label: 动态类型
+      options:
+        - 线路/节点更新或维护
+        - 官网域名变更
+        - 运营公告 / 补偿通知
+        - 其他公开动态
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: 公告摘要与公开证据
+      placeholder: 请简述公告核心内容，并附上脱敏后的官方通知截图或公开来源说明
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 隐私与合规确认
+      options:
+        - label: 我已脱敏所有隐私信息，未包含私有订阅、节点凭据、账号密码或个人推广链接
+          required: true

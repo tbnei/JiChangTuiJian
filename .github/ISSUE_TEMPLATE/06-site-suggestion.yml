@@ -1,0 +1,30 @@
+name: 💡 网站问题 / 功能建议
+description: 反馈 VPSPO.NET 网站或本 GitHub 仓库的排版、访问及功能建议
+title: "[建议] "
+labels: ["功能建议", "待核查"]
+body:
+  - type: dropdown
+    id: scope
+    attributes:
+      label: 反馈范围
+      options:
+        - GitHub 电脑版 README.md
+        - GitHub 手机版 mobile.md
+        - VPSPO.NET 正式测评网站
+        - 其他功能建议
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 问题描述或改进建议
+      placeholder: 请说明使用设备（桌面/手机）、遇到的问题或希望新增的实用功能
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 提交确认
+      options:
+        - label: 我已确认不含任何敏感信息、个人隐私或广告推广内容
+          required: true

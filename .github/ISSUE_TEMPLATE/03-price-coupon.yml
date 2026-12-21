@@ -1,0 +1,54 @@
+name: 💰 套餐价格 / 优惠码更新
+description: 反馈套餐调价、新优惠码活动或已失效优惠码清理
+title: "[优惠/价格] "
+labels: ["优惠码更新", "待核查"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > 请提供准确的优惠码、折扣、适用套餐及截止日期；严禁提交个人推广/邀请链接。
+  - type: input
+    id: airport_name
+    attributes:
+      label: 机场名称
+      placeholder: 例如：M78星云 / 扬帆云
+    validations:
+      required: true
+  - type: dropdown
+    id: change_type
+    attributes:
+      label: 更新类型
+      options:
+        - 新增优惠码活动
+        - 优惠码已过期 / 提前失效
+        - 套餐价格或流量调整
+    validations:
+      required: true
+  - type: input
+    id: coupon_code
+    attributes:
+      label: 优惠码（如适用）
+      placeholder: 例如：year80（仅套餐调价可留空）
+    validations:
+      required: false
+  - type: input
+    id: validity
+    attributes:
+      label: 有效期 / 发现时间
+      placeholder: 例如：截止 2026-12-31 或 长期有效
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 变更详情与公开依据
+      placeholder: 请说明折扣比例、适用周期/套餐、最新价格或官方公告依据
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 隐私与合规确认
+      options:
+        - label: 我已确认不含个人推广链接、未脱敏订单或任何账号/订阅凭据
+          required: true

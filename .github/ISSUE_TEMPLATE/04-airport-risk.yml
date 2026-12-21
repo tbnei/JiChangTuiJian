@@ -1,0 +1,57 @@
+name: 🚨 机场异常 / 风险反馈
+description: 反馈官网失联、长期断流、无法使用或疑似跑路风险
+title: "[风险反馈] "
+labels: ["风险反馈", "待核查"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > **审慎核查声明**：本表单用于收集用户风险报告，单条反馈不代表已核实事实，不会自动认定机场跑路或下架。请务必提供发生时间与可核查证据，并做好隐私脱敏。
+  - type: input
+    id: airport_name
+    attributes:
+      label: 机场名称
+      placeholder: 请输入完整机场名称
+    validations:
+      required: true
+  - type: input
+    id: official_url
+    attributes:
+      label: 受影响的官网地址
+      placeholder: https://example.com
+    validations:
+      required: true
+  - type: input
+    id: occurred_at
+    attributes:
+      label: 异常发生 / 首次发现时间
+      placeholder: 例如：2026-12-20 20:00（北京时间）
+    validations:
+      required: true
+  - type: dropdown
+    id: issue_type
+    attributes:
+      label: 异常类型
+      options:
+        - 官网长时间无法访问 / 失联
+        - 全部或大面积节点持续不可用
+        - 官方群组解散 / 客服长期失联
+        - 疑似跑路 / 停止服务
+        - 其他重大异常
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 现象描述与可核查证据（须脱敏）
+      description: 请提供具体报错、持续时长、脱敏截图等客观信息
+      placeholder: 请客观描述问题经过与已尝试的排查方式
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 确认事项
+      options:
+        - label: 我理解该反馈仅为用户报告，需经人工核查，且已移除订阅链接、订单号、账号密码等隐私信息
+          required: true
