@@ -8,8 +8,8 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-47 条推荐 · 46 家机场 · 35 家实机测评 · 87 条新闻  
-🕒 公开内容更新：`2026-12-20`  
+47 条推荐 · 46 家机场 · 35 家实机测评 · 91 条新闻  
+🕒 公开内容更新：`2026-12-21`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
 💬 **参与 VPSPO 社区建设**：[贡献指南](CONTRIBUTING.md) ｜ [✈️ 推荐/申测](https://github.com/tbnei/JiChangTuiJian/issues/new?template=01-airport-recommend.yml) ｜ [📢 机场新闻](https://github.com/tbnei/JiChangTuiJian/issues/new?template=02-airport-news.yml) ｜ [💰 价格/优惠码](https://github.com/tbnei/JiChangTuiJian/issues/new?template=03-price-coupon.yml) ｜ [🚨 异常/风险](https://github.com/tbnei/JiChangTuiJian/issues/new?template=04-airport-risk.yml) ｜ [📊 测评纠错](https://github.com/tbnei/JiChangTuiJian/issues/new?template=05-review-feedback.yml) ｜ [💡 网站建议](https://github.com/tbnei/JiChangTuiJian/issues/new?template=06-site-suggestion.yml)
@@ -70,6 +70,30 @@
 
 ## 📰 最新机场新闻
 
+**[NIVA Network机场](https://vpspo.net/introductions/niva/)** · 2026-12-21  
+[更新四个官网域名：niva.sh等](https://vpspo.net/news/20261221-niva-official-domains-update/)  
+NIVA 更新官网地址： niva.sh niva.lol niva.page nivagate.com
+
+---
+
+**[Murss穆尔斯机场](https://vpspo.net/introductions/murss/)** · 2026-12-21  
+[长期9折优惠码Muess](https://vpspo.net/news/#news-20261221-murss-long-term-coupon)  
+Murss穆尔斯机场长期 9 折优惠码：Muess
+
+---
+
+**[SpiderVenomous毒蜘蛛机场](https://vpspo.net/introductions/duzhizhu/)** · 2026-12-21  
+[公布全球10地区节点上游机房配置清单](https://vpspo.net/news/20261221-duzhizhu-node-providers/)  
+机场配置： 🇭🇰 香港：Cloudie、Eons Data 🇨🇳台湾：AWS 🇲🇴 澳门：CTM 🇯🇵 日本：ByteVirt、Sakura 🇰🇷 韩国：Oracle、KT、SK…
+
+---
+
+**[Mitce机场](https://vpspo.net/introductions/mitce/)** · 2026-12-21  
+[2.0余额误差与无法重置密码处理指引](https://vpspo.net/news/20261221-mitce-v2-migration-support/)  
+一、如果您的套餐再转移时，出现套餐剩余价值误差或者余额误差的客户，请发送邮箱到在线客服处进行登记处理。（前提是Mitce2.0和1.0的邮箱一致）方便查证。 二、无法重置密码登陆的…
+
+---
+
 **[DengTa灯塔加速器机场](https://vpspo.net/introductions/dengta/)** · 2026-12-20  
 [与PIA合作，预计新增300+低倍率节点](https://vpspo.net/news/20261220-dengta-pia-cooperation/)  
 【灯塔加速器 × PIA 战略合作公告】 我们很高兴地宣布，灯塔加速器（Beaconlink）正式与国际知名 VPN 服务商、香港和记电讯旗下 3HK的 VPN 合作伙伴 Priv…
@@ -106,6 +130,8 @@ AckNetwork 官网网址更新： acknet.cc acknet.co 已修复。
 
 ---
 
+<details><summary>更多历史新闻（81 条）</summary>
+
 **[OKyun(OK云)机场](https://vpspo.net/introductions/ok/)** · 2026-12-18  
 [周末下发流量重置卡1张，月底到期](https://vpspo.net/news/#news-20261218-ok-weekend-reset-card)  
 #活动通知 周末快乐，已下发流量\*\*重置卡\*\*1张，有效期至12月31日（套餐到期后失效）
@@ -129,8 +155,6 @@ AckNetwork 官网网址更新： acknet.cc acknet.co 已修复。
 &gt; 2026.12.17 原公告：亚马逊风控致全节点离线，待上游修复 &gt; 今天18:00节点出现了全部故障，系亚马逊高风控导致了节点全部离线，上游服务商下发配置的IPA故障无法下发…
 
 ---
-
-<details><summary>更多历史新闻（77 条）</summary>
 
 **[EdNovas云机场](https://vpspo.net/introductions/ednovas/)** · 2026-12-18  
 [圣诞新年全场8折，管中窥天等套餐开放](https://vpspo.net/news/20261218-ednovas-newyear-coupon/)  
@@ -602,6 +626,13 @@ GFW持续干扰，会标记用户的出口国内 IP 进行反向墙，造成服�
 
 ## 📊 最新机场实机测评
 
+**[OKyun(OK云)](https://to.iix.im/ok01)**  
+2026-12-21 · 复测  
+Speedtest 194 / 290 Mbps；延迟 101ms；YouTube 3840x2160@30；ChatGPT 未完成；IPPure 46%  
+[实机测评](https://vpspo.net/airports/59d0216d1ac761fa58eedc0749c96ddd/latest/) · [历史测评](https://vpspo.net/airports/59d0216d1ac761fa58eedc0749c96ddd/history/)
+
+---
+
 **[ShenXing神行加速](https://to.iix.im/sx01)**  
 2026-12-18 · 首次  
 Speedtest 161 / 184 Mbps；延迟 —；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 27.3s；IPPure 6%  
@@ -679,14 +710,14 @@ Speedtest 26.4 / 36.3 Mbps；延迟 131ms；YouTube 3840x2160@30 / 3840x2160@30�
 
 ---
 
+<details><summary>更多历史实机测评（23 家）</summary>
+
 **[JFCloud疾风云](https://to.iix.im/jf01)**  
 2026-12-07 · 首次  
 Speedtest 76.6 / 90.3 Mbps；延迟 63ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 89%  
 [实机测评](https://vpspo.net/airports/1d06a3c01f9fbc176b0873c795cfc368/latest/) · [历史测评](https://vpspo.net/airports/1d06a3c01f9fbc176b0873c795cfc368/history/)
 
 ---
-
-<details><summary>更多历史实机测评（23 家）</summary>
 
 **[StepFly阶跃云](https://to.iix.im/sf01)**  
 2026-12-07 · 首次  
@@ -825,13 +856,6 @@ Speedtest 150 / 152 Mbps；延迟 93ms；YouTube 3840x2160@30 / 3840x2160@30；C
 2026-11-24 · 首次  
 Speedtest 33 / 77.8 Mbps；延迟 107ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 53.1s；IPPure 22%  
 [实机测评](https://vpspo.net/airports/cbeb9d1f356ccec385fcdf61485add64/latest/) · [历史测评](https://vpspo.net/airports/cbeb9d1f356ccec385fcdf61485add64/history/)
-
----
-
-**[OKyun(OK云)](https://to.iix.im/ok01)**  
-2026-11-23 · 首次  
-Speedtest 198 / 196 Mbps；延迟 501ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 25.7s；IPPure 46%  
-[实机测评](https://vpspo.net/airports/59d0216d1ac761fa58eedc0749c96ddd/latest/) · [历史测评](https://vpspo.net/airports/59d0216d1ac761fa58eedc0749c96ddd/history/)
 
 ---
 
@@ -1279,6 +1303,19 @@ Speedtest 214 / 160 Mbps；延迟 100ms；YouTube 3840x2160@30 / 3840x2160@30；
 
 ## 🎟️ 最新优惠码动态
 
+**Murss穆尔斯机场** · 2026-12-21  
+[长期9折优惠码Muess](https://vpspo.net/news/#news-20261221-murss-long-term-coupon)
+
+9.0折 · 通用套餐
+
+```text
+Muess
+```
+
+🟢 长期有效
+
+---
+
 **[Mitce机场](https://to.iix.im/mt01)** · 2026-12-20  
 [2.0上线需重置密码，附8折码至月底](https://vpspo.net/news/20261220-mitce-v2-launched-coupon/)
 
@@ -1694,6 +1731,16 @@ year80
 
 
 来源：[主站机场官网动态](https://vpspo.net/officials/)。官网入口沿用主站维护的短链。
+
+**NIVA Network机场** · 2026-12-21
+
+更新四个官网域名：niva.sh等
+
+当前展示网址：niva.sh
+
+[niva.sh](https://to.iix.im/niva03) · [原始公告](https://vpspo.net/news/#news-20261221-niva-official-domains-update)
+
+---
 
 **AckNetwork机场** · 2026-12-19
 
@@ -2394,11 +2441,11 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 ## 🗓️ 历史更新记录
 
-当前正式公开版本内容日期：`2026-12-20`。完整历史见 [CHANGELOG.md](CHANGELOG.md)。
+当前正式公开版本内容日期：`2026-12-21`。完整历史见 [CHANGELOG.md](CHANGELOG.md)。
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-20**：同步 VPSPO 正式公开数据（47 条推荐 / 35 家实机测评 / 87 条新闻）
+- **2026-12-21**：同步 VPSPO 正式公开数据（47 条推荐 / 35 家实机测评 / 91 条新闻）
 
 </details>
 

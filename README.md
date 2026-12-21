@@ -16,8 +16,8 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 - 🌐 **正式测评网站**：[https://vpspo.net/](https://vpspo.net/)
 - 🧭 **永久官方导航**：[https://vpspo.com/](https://vpspo.com/)
-- 📈 **公开数据统计**：共 **47** 条推荐记录（**46** 家独立机场）｜**35** 家实机测评｜**87** 条正式新闻｜**87** 篇机场介绍
-- 🕒 **最后一次真实公开内容更新**：`2026-12-20`
+- 📈 **公开数据统计**：共 **47** 条推荐记录（**46** 家独立机场）｜**35** 家实机测评｜**91** 条正式新闻｜**87** 篇机场介绍
+- 🕒 **最后一次真实公开内容更新**：`2026-12-21`
 
 💬 **参与 VPSPO 社区建设**：[贡献指南](CONTRIBUTING.md) ｜ [✈️ 推荐/申测](https://github.com/tbnei/JiChangTuiJian/issues/new?template=01-airport-recommend.yml) ｜ [📢 机场新闻](https://github.com/tbnei/JiChangTuiJian/issues/new?template=02-airport-news.yml) ｜ [💰 价格/优惠码](https://github.com/tbnei/JiChangTuiJian/issues/new?template=03-price-coupon.yml) ｜ [🚨 异常/风险](https://github.com/tbnei/JiChangTuiJian/issues/new?template=04-airport-risk.yml) ｜ [📊 测评纠错](https://github.com/tbnei/JiChangTuiJian/issues/new?template=05-review-feedback.yml) ｜ [💡 网站建议](https://github.com/tbnei/JiChangTuiJian/issues/new?template=06-site-suggestion.yml)
 
@@ -43,21 +43,25 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-21 | [NIVA Network机场](https://vpspo.net/introductions/niva/) | [更新四个官网域名：niva.sh等](https://vpspo.net/news/20261221-niva-official-domains-update/)<br>NIVA 更新官网地址： niva.sh niva.lol niva.page nivagate.com |
+| 2026-12-21 | [Murss穆尔斯机场](https://vpspo.net/introductions/murss/) | [长期9折优惠码Muess](https://vpspo.net/news/#news-20261221-murss-long-term-coupon)<br>Murss穆尔斯机场长期 9 折优惠码：Muess |
+| 2026-12-21 | [SpiderVenomous毒蜘蛛机场](https://vpspo.net/introductions/duzhizhu/) | [公布全球10地区节点上游机房配置清单](https://vpspo.net/news/20261221-duzhizhu-node-providers/)<br>机场配置： 🇭🇰 香港：Cloudie、Eons Data 🇨🇳台湾：AWS 🇲🇴 澳门：CTM 🇯🇵 日本：ByteVirt、Sakura 🇰🇷 韩国：Oracle、KT、SK… |
+| 2026-12-21 | [Mitce机场](https://vpspo.net/introductions/mitce/) | [2.0余额误差与无法重置密码处理指引](https://vpspo.net/news/20261221-mitce-v2-migration-support/)<br>一、如果您的套餐再转移时，出现套餐剩余价值误差或者余额误差的客户，请发送邮箱到在线客服处进行登记处理。（前提是Mitce2.0和1.0的邮箱一致）方便查证。 二、无法重置密码登陆的… |
 | 2026-12-20 | [DengTa灯塔加速器机场](https://vpspo.net/introductions/dengta/) | [与PIA合作，预计新增300+低倍率节点](https://vpspo.net/news/20261220-dengta-pia-cooperation/)<br>【灯塔加速器 × PIA 战略合作公告】 我们很高兴地宣布，灯塔加速器（Beaconlink）正式与国际知名 VPN 服务商、香港和记电讯旗下 3HK的 VPN 合作伙伴 Priv… |
 | 2026-12-20 | [DoroCloud机场](https://vpspo.net/introductions/doro/) | [新增美国PPF三网优化测试节点(1x)](https://vpspo.net/news/20261220-doro-us-ppf-node/)<br>新增🇺🇸America 三网顶尖ppf test 1x 该服务器来自ppf PPFlight - US.LAX02 GLIDE M3 • 线路：9929CMIN2/CUGVIP/C… |
 | 2026-12-20 | [Taffy塔菲云机场](https://vpspo.net/introductions/taffy/) | [圣诞第一期福利：官网限量50份礼品盲盒](https://vpspo.net/news/20261220-taffy-christmas-phase1/)<br>Christmas Special · Phase 1 为大家准备了礼物 感谢大家的耐心等待。 圣诞第一期·礼品盲盒放送/50份，拼手速。 前往官网领取吧~ “ovo听说那里已经下… |
 | 2026-12-20 | [Mitce机场](https://vpspo.net/introductions/mitce/) | [2.0上线需重置密码，附8折码至月底](https://vpspo.net/news/20261220-mitce-v2-launched-coupon/)<br>平台 2.0 正式上线及账号迁移说明 各位用户大家好，平台 2.0 现已全面上线，请务必留意以下变动： 首次登录需重置密码： 请在登录页点击【重置密码】，设置新密码后即可正常进入。… |
 | 2026-12-19 | [DengTa灯塔加速器机场](https://vpspo.net/introductions/dengta/) | [客户端1.7.0上线，新增网卡修复功能](https://vpspo.net/news/20261219-dengta-client-v170/)<br>【版本更新说明】 windows和macos上线1.7.0版本 本次更新内容如下： 1.修复部分自定义规则中内网代理转发走隧道缺陷问题 2.windwos新增网卡修复功能，往设置-… |
 | 2026-12-19 | [AckNetwork机场](https://vpspo.net/introductions/ack/) | [官网网址更新为acknet.cc](https://vpspo.net/news/20261219-ack-official-domain-acknet-cc/)<br>AckNetwork 官网网址更新： acknet.cc acknet.co 已修复。 |
-| 2026-12-18 | [OKyun(OK云)机场](https://vpspo.net/introductions/ok/) | [周末下发流量重置卡1张，月底到期](https://vpspo.net/news/#news-20261218-ok-weekend-reset-card)<br>#活动通知 周末快乐，已下发流量**重置卡**1张，有效期至12月31日（套餐到期后失效） |
-| 2026-12-18 | [98K机场](https://vpspo.net/introductions/98k/) | [三档周期优惠码，年付最高8.5折](https://vpspo.net/news/20261218-98k-cycle-coupons/)<br>🎟 98K · 优惠券 季付 95 折：98k999 半年付 9 折：98k666 年付 85 折：98k888 |
-| 2026-12-18 | [HuaHai花海云机场](https://vpspo.net/introductions/huahai/) | [抽奖送18份套餐，12月24日中午开奖](https://vpspo.net/news/20261218-huahai-december-giveaway/)<br>花海云抽奖 开奖时间 12月24日 周四 12:24 · 北京时间 奖品 月付108GB*1 × 5 季度108GB*1 × 5 108GB半年付*1 × 3 108GB年费*1… |
-| 2026-12-18 | [ChuiXueCloud吹雪云机场](https://vpspo.net/introductions/chuixuecloud/) | [节点已全部恢复，异常请重新导入或更新订阅](https://vpspo.net/news/20261218-chuixuecloud-aws-restored/)<br>&gt; 2026.12.17 原公告：亚马逊风控致全节点离线，待上游修复 &gt; 今天18:00节点出现了全部故障，系亚马逊高风控导致了节点全部离线，上游服务商下发配置的IPA故障无法下发… |
 
-<details><summary>展开更多历史新闻（共 77 条，或查看完整 <a href="news.md">news.md</a>）</summary>
+<details><summary>展开更多历史新闻（共 81 条，或查看完整 <a href="news.md">news.md</a>）</summary>
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-18 | [OKyun(OK云)机场](https://vpspo.net/introductions/ok/) | [周末下发流量重置卡1张，月底到期](https://vpspo.net/news/#news-20261218-ok-weekend-reset-card) — #活动通知 周末快乐，已下发流量**重置卡**1张，有效期至12月31日（套餐到期后失效） |
+| 2026-12-18 | [98K机场](https://vpspo.net/introductions/98k/) | [三档周期优惠码，年付最高8.5折](https://vpspo.net/news/20261218-98k-cycle-coupons/) — 🎟 98K · 优惠券 季付 95 折：98k999 半年付 9 折：98k666 年付 85 折：98k888 |
+| 2026-12-18 | [HuaHai花海云机场](https://vpspo.net/introductions/huahai/) | [抽奖送18份套餐，12月24日中午开奖](https://vpspo.net/news/20261218-huahai-december-giveaway/) — 花海云抽奖 开奖时间 12月24日 周四 12:24 · 北京时间 奖品 月付108GB*1 × 5 季度108GB*1 × 5 108GB半年付*1 × 3 108GB年费*1… |
+| 2026-12-18 | [ChuiXueCloud吹雪云机场](https://vpspo.net/introductions/chuixuecloud/) | [节点已全部恢复，异常请重新导入或更新订阅](https://vpspo.net/news/20261218-chuixuecloud-aws-restored/) — &gt; 2026.12.17 原公告：亚马逊风控致全节点离线，待上游修复 &gt; 今天18:00节点出现了全部故障，系亚马逊高风控导致了节点全部离线，上游服务商下发配置的IPA故障无法下发… |
 | 2026-12-18 | [EdNovas云机场](https://vpspo.net/introductions/ednovas/) | [圣诞新年全场8折，管中窥天等套餐开放](https://vpspo.net/news/20261218-ednovas-newyear-coupon/) — 圣诞/新年全场8折优惠码： happynewyear 截止至北京时间 2027 年 1 月 4 日 12:59（原公告为加拿大时间 1 月 3 日） 每用户仅限使用1次 窥和探囊… |
 | 2026-12-17 | [GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/) | [流量统计功能全新升级，支持时段查询](https://vpspo.net/news/20261217-guga-traffic-stats-upgrade/) — 📊 咕嘎云｜流量统计功能全新升级 🚀 为了让每一份流量消耗都有迹可循，我们对流量统计系统及用户中心进行了全面升级。📈 您可以登录咕嘎云用户中心，进入「流量记录」页面，切换至「时段查… |
 | 2026-12-17 | [GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/) | [美国01-07上线AI专属IPv6出口](https://vpspo.net/news/20261217-guga-us-ai-ipv6/) — 美国节点升级公告 美国 Normal 01–07（1x）已正式上线 AI 专属 IPv6 出口！ ✅ 一人一 IP，告别多人共享出口 ✅ 固定专属地址，重连不变 ✅ 每个节点独立分… |
@@ -146,6 +150,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 机场 | 测评日期 | 核心测评摘要 | 完整报告 |
 |---|---|---|---|
+| [OKyun(OK云)](https://to.iix.im/ok01) | 2026-12-21（复测） | Speedtest 194 / 290 Mbps；延迟 101ms；YouTube 3840x2160@30；ChatGPT 未完成；IPPure 46% | [查看报告](https://vpspo.net/airports/59d0216d1ac761fa58eedc0749c96ddd/latest/) |
 | [ShenXing神行加速](https://to.iix.im/sx01) | 2026-12-18（首次） | Speedtest 161 / 184 Mbps；延迟 —；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 27.3s；IPPure 6% | [查看报告](https://vpspo.net/airports/9a50508e9b71a7ed3d6a908ce130122b/latest/) |
 | [ChuiXueCloud吹雪云](https://to.iix.im/cx01) | 2026-12-17（复测） | Speedtest 未取得 / 未取得 Mbps；延迟 296ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 43.2s；IPPure 51% | [查看报告](https://vpspo.net/airports/31e2e637f01f1b465d023e476cb94c45/latest/) |
 | [HuaHai花海云](https://to.iix.im/hh01) | 2026-12-15（首次） | Speedtest 91.5 / 122 Mbps；延迟 320ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 18.0s；IPPure 41% | [查看报告](https://vpspo.net/airports/dc6459c41e8005e8d051edcb34193a35/latest/) |
@@ -157,12 +162,12 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | [FlyRoute航线网络](https://to.iix.im/fr01) | 2026-12-12（复测） | Speedtest 343 / 112 Mbps；延迟 64ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 12.4s；IPPure 39% | [查看报告](https://vpspo.net/airports/5aecdb4ee245677c59c0a8ec5b9c09c4/latest/) |
 | [YangFanCloud扬帆云](https://to.iix.im/yang01) | 2026-12-08（首次） | Speedtest 12.58 / 38.51 Mbps；延迟 62ms；YouTube 失败；ChatGPT 未完成；IPPure 88% | [查看报告](https://vpspo.net/airports/5b117427bbc7024c2a9a5fc922a2de0c/latest/) |
 | [SpiderVenomous毒蜘蛛](https://to.iix.im/yh01) | 2026-12-07（首次） | Speedtest 26.4 / 36.3 Mbps；延迟 131ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 36% | [查看报告](https://vpspo.net/airports/ea2f6d3d6df71371facbddedff7abae7/latest/) |
-| [JFCloud疾风云](https://to.iix.im/jf01) | 2026-12-07（首次） | Speedtest 76.6 / 90.3 Mbps；延迟 63ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 89% | [查看报告](https://vpspo.net/airports/1d06a3c01f9fbc176b0873c795cfc368/latest/) |
 
 <details><summary>展开更多历史实机测评（共 23 家，或查看完整 <a href="reviews.md">reviews.md</a>）</summary>
 
 | 机场 | 测评日期 | 核心测评摘要 | 完整报告 |
 |---|---|---|---|
+| [JFCloud疾风云](https://to.iix.im/jf01) | 2026-12-07（首次） | Speedtest 76.6 / 90.3 Mbps；延迟 63ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 89% | [查看报告](https://vpspo.net/airports/1d06a3c01f9fbc176b0873c795cfc368/latest/) |
 | [StepFly阶跃云](https://to.iix.im/sf01) | 2026-12-07（首次） | Speedtest 1.45 / 31.9 Mbps；延迟 270ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 93% | [查看报告](https://vpspo.net/airports/95d02b462c4f6c4df68a437a600eb399/latest/) |
 | [KooDog酷狗](https://to.iix.im/kg01) | 2026-12-06（首次） | Speedtest 326 / 41.6 Mbps；延迟 98ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 88% | [查看报告](https://vpspo.net/airports/5b8afac3b59d9b0671733a102ac84687/latest/) |
 | [YiYun逸云](https://to.iix.im/yi01) | 2026-12-06（首次） | Speedtest 28.9 / 98.4 Mbps；延迟 431ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 20% | [查看报告](https://vpspo.net/airports/19a3bf8bab9c365fe66b8eaf72a93f45/latest/) |
@@ -183,7 +188,6 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | [mojie魔戒](https://to.iix.im/mj06) | 2026-11-26（首次） | Speedtest 320 / 170 Mbps；延迟 146ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 30.1s；IPPure 81% | [查看报告](https://vpspo.net/airports/0bc9372795ad89f0c74a557172699871/latest/) |
 | [Mesl专线](https://to.iix.im/mesl03) | 2026-11-25（首次） | Speedtest 150 / 152 Mbps；延迟 93ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 26.2s；IPPure 52% | [查看报告](https://vpspo.net/airports/ed5fe3b26fbeeccb22d66eb7dd3da17e/latest/) |
 | [LiuLianCloud榴莲云](https://to.iix.im/ll01) | 2026-11-24（首次） | Speedtest 33 / 77.8 Mbps；延迟 107ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 53.1s；IPPure 22% | [查看报告](https://vpspo.net/airports/cbeb9d1f356ccec385fcdf61485add64/latest/) |
-| [OKyun(OK云)](https://to.iix.im/ok01) | 2026-11-23（首次） | Speedtest 198 / 196 Mbps；延迟 501ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 25.7s；IPPure 46% | [查看报告](https://vpspo.net/airports/59d0216d1ac761fa58eedc0749c96ddd/latest/) |
 | [DengTa灯塔加速器](https://to.iix.im/dt01) | 2026-11-23（复测） | Speedtest 160 / 163 Mbps；延迟 43ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 36.3s；IPPure 37% | [查看报告](https://vpspo.net/airports/63e63f21b920f5cdc2d1e27701b88bc4/latest/) |
 | [DoroCloud](https://to.iix.im/doro01) | 2026-11-22（复测） | Speedtest 214 / 160 Mbps；延迟 100ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 19.9s；IPPure 7% | [查看报告](https://vpspo.net/airports/d86e85fc27bf9fc221e331a79ed518e7/latest/) |
 
@@ -305,6 +309,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 更新日期 | 机场 | 优惠码 | 优惠内容 | 有效期 |
 |---|---|---|---|---|
+| 2026-12-21 | Murss穆尔斯机场 | `Muess` | [9.0折 通用套餐](https://vpspo.net/news/#news-20261221-murss-long-term-coupon) | 长期有效 |
 | 2026-12-20 | [Mitce机场](https://to.iix.im/mt01) | `3YG2TU` | [8.0折 通用套餐](https://vpspo.net/news/20261220-mitce-v2-launched-coupon/) | 2026-12-31（🟢 剩10天） |
 | 2026-12-18 | 98K机场 | `98k999` | [9.5折 季付套餐](https://vpspo.net/news/20261218-98k-cycle-coupons/) | 长期有效 |
 | 2026-12-18 | 98K机场 | `98k666` | [9.0折 半年付套餐](https://vpspo.net/news/20261218-98k-cycle-coupons/) | 长期有效 |
@@ -356,6 +361,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 日期 | 机场 | 官网动态 | 官网入口 | 公告 |
 |---|---|---|---|---|
+| 2026-12-21 | NIVA Network机场 | 更新四个官网域名：niva.sh等 | [niva.sh](https://to.iix.im/niva03) | [原始公告](https://vpspo.net/news/#news-20261221-niva-official-domains-update) |
 | 2026-12-19 | AckNetwork机场 | 官网网址更新为acknet.cc | [acknet.cc](https://to.iix.im/ack01) | [原始公告](https://vpspo.net/news/#news-20261219-ack-official-domain-acknet-cc) |
 | 2026-12-14 | HuaHai花海云机场 | 新增机场官网入口与介绍文章 | [huahaiyun.online](https://to.iix.im/hh01) | [原始公告](https://vpspo.net/news/#news-20261214-huahai-official-directory-added) |
 | 2026-12-13 | Qcloud(Ping)机场 | QCloud接手运营，换新官网不限时翻倍 | [qcloud.click](https://to.iix.im/ping01) | [原始公告](https://vpspo.net/news/#news-20261213-qcloud-handover-unlimited-update) |
@@ -467,7 +473,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 仅在真实公开内容发生变化时记录更新，完整历史同步日志见 [CHANGELOG.md](CHANGELOG.md)。
 
-- `2026-12-20`：同步 VPSPO 正式公开数据（47 条推荐 / 35 家实机测评 / 87 条新闻 / 87 篇介绍）。
+- `2026-12-21`：同步 VPSPO 正式公开数据（47 条推荐 / 35 家实机测评 / 91 条新闻 / 87 篇介绍）。
 
 [↑ 返回目录](#快速导航)
 

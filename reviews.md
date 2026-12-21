@@ -1,9 +1,10 @@
 # 实机测评与历史报告索引
 
-共 **35** 家已完成实机测评的机场（最新测评日期 `2026-12-18`）。返回 [README.md](README.md)。
+共 **35** 家已完成实机测评的机场（最新测评日期 `2026-12-21`）。返回 [README.md](README.md)。
 
 | 机场 | 类型 | 测评日期 | 报告数 | 核心测评摘要 | 完整报告 |
 |---|---|---|---|---|---|
+| [OKyun(OK云)](https://to.iix.im/ok01) | 复测 | 2026-12-21 | 2 | Speedtest 194 / 290 Mbps；延迟 101ms；YouTube 3840x2160@30；ChatGPT 未完成；IPPure 46% | [最新报告](https://vpspo.net/airports/59d0216d1ac761fa58eedc0749c96ddd/latest/) · [历史](https://vpspo.net/airports/59d0216d1ac761fa58eedc0749c96ddd/history/) |
 | [ShenXing神行加速](https://to.iix.im/sx01) | 首次 | 2026-12-18 | 1 | Speedtest 161 / 184 Mbps；延迟 —；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 27.3s；IPPure 6% | [最新报告](https://vpspo.net/airports/9a50508e9b71a7ed3d6a908ce130122b/latest/) · [历史](https://vpspo.net/airports/9a50508e9b71a7ed3d6a908ce130122b/history/) |
 | [ChuiXueCloud吹雪云](https://to.iix.im/cx01) | 复测 | 2026-12-17 | 4 | Speedtest 未取得 / 未取得 Mbps；延迟 296ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 43.2s；IPPure 51% | [最新报告](https://vpspo.net/airports/31e2e637f01f1b465d023e476cb94c45/latest/) · [历史](https://vpspo.net/airports/31e2e637f01f1b465d023e476cb94c45/history/) |
 | [HuaHai花海云](https://to.iix.im/hh01) | 首次 | 2026-12-15 | 1 | Speedtest 91.5 / 122 Mbps；延迟 320ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 18.0s；IPPure 41% | [最新报告](https://vpspo.net/airports/dc6459c41e8005e8d051edcb34193a35/latest/) · [历史](https://vpspo.net/airports/dc6459c41e8005e8d051edcb34193a35/history/) |
@@ -36,6 +37,5 @@
 | [mojie魔戒](https://to.iix.im/mj06) | 首次 | 2026-11-26 | 1 | Speedtest 320 / 170 Mbps；延迟 146ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 30.1s；IPPure 81% | [最新报告](https://vpspo.net/airports/0bc9372795ad89f0c74a557172699871/latest/) · [历史](https://vpspo.net/airports/0bc9372795ad89f0c74a557172699871/history/) |
 | [Mesl专线](https://to.iix.im/mesl03) | 首次 | 2026-11-25 | 1 | Speedtest 150 / 152 Mbps；延迟 93ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 26.2s；IPPure 52% | [最新报告](https://vpspo.net/airports/ed5fe3b26fbeeccb22d66eb7dd3da17e/latest/) · [历史](https://vpspo.net/airports/ed5fe3b26fbeeccb22d66eb7dd3da17e/history/) |
 | [LiuLianCloud榴莲云](https://to.iix.im/ll01) | 首次 | 2026-11-24 | 1 | Speedtest 33 / 77.8 Mbps；延迟 107ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 53.1s；IPPure 22% | [最新报告](https://vpspo.net/airports/cbeb9d1f356ccec385fcdf61485add64/latest/) · [历史](https://vpspo.net/airports/cbeb9d1f356ccec385fcdf61485add64/history/) |
-| [OKyun(OK云)](https://to.iix.im/ok01) | 首次 | 2026-11-23 | 1 | Speedtest 198 / 196 Mbps；延迟 501ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 25.7s；IPPure 46% | [最新报告](https://vpspo.net/airports/59d0216d1ac761fa58eedc0749c96ddd/latest/) · [历史](https://vpspo.net/airports/59d0216d1ac761fa58eedc0749c96ddd/history/) |
 | [DengTa灯塔加速器](https://to.iix.im/dt01) | 复测 | 2026-11-23 | 2 | Speedtest 160 / 163 Mbps；延迟 43ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 36.3s；IPPure 37% | [最新报告](https://vpspo.net/airports/63e63f21b920f5cdc2d1e27701b88bc4/latest/) · [历史](https://vpspo.net/airports/63e63f21b920f5cdc2d1e27701b88bc4/history/) |
 | [DoroCloud](https://to.iix.im/doro01) | 复测 | 2026-11-22 | 3 | Speedtest 214 / 160 Mbps；延迟 100ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 19.9s；IPPure 7% | [最新报告](https://vpspo.net/airports/d86e85fc27bf9fc221e331a79ed518e7/latest/) · [历史](https://vpspo.net/airports/d86e85fc27bf9fc221e331a79ed518e7/history/) |
