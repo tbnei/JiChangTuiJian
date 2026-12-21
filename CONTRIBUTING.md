@@ -32,4 +32,4 @@
 ## 四、免责与支持边界
 
 - VPSPO 仅提供独立测评与公开信息整理，**不提供任何第三方机场的售后服务、退款协调或账户技术支持**。
-- 如需查看完整实机测评报告与最新公开数据，请访问正式测评网站：[https://vpspo.net/](https://vpspo.net/) ｜ 永久官方导航：[https://vpspo.com/](https://vpspo.com/)
+- 如需查看完整实机测评报告与最新公开数据，请访问</br>正式测评网站：[https://vpspo.net/](https://vpspo.net/) ｜ 永久官方导航：[https://vpspo.com/](https://vpspo.com/)
