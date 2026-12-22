@@ -1,9 +1,10 @@
 # 机场新闻完整历史索引
 
-共 **94** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
+共 **95** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-22 | [TianJiCloud天机云机场](https://vpspo.net/introductions/tianjicloud/) | [新增机场官网入口与介绍文章](https://vpspo.net/news/20261222-tianjicloud-official-directory-added/)<br>本站新增收录 TianJiCloud天机云机场官网入口及介绍文章。 官网域名：panel.tianjiyun.org 点击官网入口使用本站维护的短链。 本条为本站收录动态，日期采用… |
 | 2026-12-22 | [SpiderVenomous毒蜘蛛机场](https://vpspo.net/introductions/duzhizhu/) | [原官网被屏蔽，新增直连备用入口](https://vpspo.net/news/20261222-duzhizhu-backup-domain/)<br>之前的官网被墙内屏蔽了，我们做了新的备用入口在群介绍里面，不用梯子可以正常访问，以后我们会陆续更改备用域名，保障可以用国内局域网打开 最新备用入口：k9d.spiderapp.cc |
 | 2026-12-22 | [XingDaoMeng星岛梦机场](https://vpspo.net/introductions/xingdaomeng/) | [更新最新官网域名，保留两个有效入口](https://vpspo.net/news/20261222-xingdaomeng-official-domains-update/)<br>星岛梦机场最新官网网址更新： 最新地址01：wwwshare.xingdaoaqatt.homes 最新地址02：wuyou202001.xdmvipaff.cc |
 | 2026-12-22 | [TAG专线机场](https://vpspo.net/introductions/TAG/) | [27年元旦停用1.0客户端，须升至2.0](https://vpspo.net/news/20261222-tag-client-v1-eol/)<br>关于 1.0 版本客户端下线及强制更新的通知 由于 1.0 版本客户端存在部分问题，为保障用户的账户及服务稳定性，我们将于 2027 年 1 月 1 日正式开启强制更新机制，并停止… |

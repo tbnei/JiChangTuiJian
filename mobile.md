@@ -8,7 +8,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-47 条推荐 · 46 家机场 · 35 家实机测评 · 94 条新闻  
+47 条推荐 · 46 家机场 · 35 家实机测评 · 95 条新闻  
 🕒 公开内容更新：`2026-12-22`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -70,6 +70,12 @@
 
 ## 📰 最新机场新闻
 
+**[TianJiCloud天机云机场](https://vpspo.net/introductions/tianjicloud/)** · 2026-12-22  
+[新增机场官网入口与介绍文章](https://vpspo.net/news/20261222-tianjicloud-official-directory-added/)  
+本站新增收录 TianJiCloud天机云机场官网入口及介绍文章。 官网域名：panel.tianjiyun.org 点击官网入口使用本站维护的短链。 本条为本站收录动态，日期采用…
+
+---
+
 **[SpiderVenomous毒蜘蛛机场](https://vpspo.net/introductions/duzhizhu/)** · 2026-12-22  
 [原官网被屏蔽，新增直连备用入口](https://vpspo.net/news/20261222-duzhizhu-backup-domain/)  
 之前的官网被墙内屏蔽了，我们做了新的备用入口在群介绍里面，不用梯子可以正常访问，以后我们会陆续更改备用域名，保障可以用国内局域网打开 最新备用入口：k9d.spiderapp.cc
@@ -124,13 +130,13 @@ Murss穆尔斯机场长期 9 折优惠码：Muess
 
 ---
 
+<details><summary>更多历史新闻（85 条）</summary>
+
 **[Taffy塔菲云机场](https://vpspo.net/introductions/taffy/)** · 2026-12-20  
 [圣诞第一期福利：官网限量50份礼品盲盒](https://vpspo.net/news/20261220-taffy-christmas-phase1/)  
 Christmas Special · Phase 1 为大家准备了礼物 感谢大家的耐心等待。 圣诞第一期·礼品盲盒放送/50份，拼手速。 前往官网领取吧~ “ovo听说那里已经下…
 
 ---
-
-<details><summary>更多历史新闻（84 条）</summary>
 
 **[Mitce机场](https://vpspo.net/introductions/mitce/)** · 2026-12-20  
 [2.0上线需重置密码，附8折码至月底](https://vpspo.net/news/20261220-mitce-v2-launched-coupon/)  
@@ -1745,7 +1751,7 @@ year80
 
 ## 📚 机场介绍索引
 
-共 **87** 篇正式发布的机场介绍。
+共 **88** 篇正式发布的机场介绍。
 
 
 来源：[主站机场官网动态](https://vpspo.net/officials/)。官网入口沿用主站维护的短链。
@@ -1757,6 +1763,16 @@ year80
 当前展示网址：wwwshare.xingdaoaqatt.homes
 
 [wwwshare.xingdaoaqatt.homes](https://to.iix.im/xmd03) · [原始公告](https://vpspo.net/news/#news-20261222-xingdaomeng-official-domains-update)
+
+---
+
+**TianJiCloud天机云机场** · 2026-12-22
+
+新增机场官网入口与介绍文章
+
+当前展示网址：panel.tianjiyun.org
+
+[panel.tianjiyun.org](https://to.iix.im/tj01) · [原始公告](https://vpspo.net/news/#news-20261222-tianjicloud-official-directory-added)
 
 ---
 
@@ -1840,18 +1856,8 @@ QCloud接手运营，换新官网不限时翻倍
 
 ---
 
-**Qcloud(Ping)机场** · 2026-11-25
 
-启用全新官网域名，账号套餐及订阅不受影响
-
-展示网址已更新：qcloud.click → dashboard.pingnetwork.org
-
-[dashboard.pingnetwork.org](https://to.iix.im/ping01) · [原始公告](https://vpspo.net/news/#news-20261125-ping-official-domain-change)
-
----
-
-
-<details><summary>展开全部机场介绍（87 篇）</summary>
+<details><summary>展开全部机场介绍（88 篇）</summary>
 
 **[NiceCloud耐思云机场](https://vpspo.net/introductions/nicecloud/)**  
 NiceCloud是一款专注于高速网络连接与全球节点优化的云VPN加速服务，为用户提供稳定、便捷的网络访问体验。通过多地区节点布局与智能线路优化，帮助用户提升访问速度，减少网络延迟，支持多平台设备连接，满足日常浏览、影…  
@@ -2462,6 +2468,13 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 ---
 
+**[TianJiCloud天机云机场](https://vpspo.net/introductions/tianjicloud/)**  
+天机云（TIANJI CLOUD）是一家主打全球AI加速与原生住宅IP线路的网络服务商，提供日本、美国、香港等多地区节点，采用VLESS Reality、Hysteria2等协议。支持ChatGPT、Claude、Ge…  
+
+
+
+---
+
 </details>
 
 [↑ 返回目录](#快速导航)
@@ -2473,7 +2486,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-22**：同步 VPSPO 正式公开数据（47 条推荐 / 35 家实机测评 / 94 条新闻）
+- **2026-12-22**：同步 VPSPO 正式公开数据（47 条推荐 / 35 家实机测评 / 95 条新闻）
 
 </details>
 

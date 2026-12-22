@@ -16,7 +16,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 - 🌐 **正式测评网站**：[https://vpspo.net/](https://vpspo.net/)
 - 🧭 **永久官方导航**：[https://vpspo.com/](https://vpspo.com/)
-- 📈 **公开数据统计**：共 **47** 条推荐记录（**46** 家独立机场）｜**35** 家实机测评｜**94** 条正式新闻｜**87** 篇机场介绍
+- 📈 **公开数据统计**：共 **47** 条推荐记录（**46** 家独立机场）｜**35** 家实机测评｜**95** 条正式新闻｜**88** 篇机场介绍
 - 🕒 **最后一次真实公开内容更新**：`2026-12-22`
 
 💬 **参与 VPSPO 社区建设**：[贡献指南](CONTRIBUTING.md) ｜ [✈️ 推荐/申测](https://github.com/tbnei/JiChangTuiJian/issues/new?template=01-airport-recommend.yml) ｜ [📢 机场新闻](https://github.com/tbnei/JiChangTuiJian/issues/new?template=02-airport-news.yml) ｜ [💰 价格/优惠码](https://github.com/tbnei/JiChangTuiJian/issues/new?template=03-price-coupon.yml) ｜ [🚨 异常/风险](https://github.com/tbnei/JiChangTuiJian/issues/new?template=04-airport-risk.yml) ｜ [📊 测评纠错](https://github.com/tbnei/JiChangTuiJian/issues/new?template=05-review-feedback.yml) ｜ [💡 网站建议](https://github.com/tbnei/JiChangTuiJian/issues/new?template=06-site-suggestion.yml)
@@ -43,6 +43,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-22 | [TianJiCloud天机云机场](https://vpspo.net/introductions/tianjicloud/) | [新增机场官网入口与介绍文章](https://vpspo.net/news/20261222-tianjicloud-official-directory-added/)<br>本站新增收录 TianJiCloud天机云机场官网入口及介绍文章。 官网域名：panel.tianjiyun.org 点击官网入口使用本站维护的短链。 本条为本站收录动态，日期采用… |
 | 2026-12-22 | [SpiderVenomous毒蜘蛛机场](https://vpspo.net/introductions/duzhizhu/) | [原官网被屏蔽，新增直连备用入口](https://vpspo.net/news/20261222-duzhizhu-backup-domain/)<br>之前的官网被墙内屏蔽了，我们做了新的备用入口在群介绍里面，不用梯子可以正常访问，以后我们会陆续更改备用域名，保障可以用国内局域网打开 最新备用入口：k9d.spiderapp.cc |
 | 2026-12-22 | [XingDaoMeng星岛梦机场](https://vpspo.net/introductions/xingdaomeng/) | [更新最新官网域名，保留两个有效入口](https://vpspo.net/news/20261222-xingdaomeng-official-domains-update/)<br>星岛梦机场最新官网网址更新： 最新地址01：wwwshare.xingdaoaqatt.homes 最新地址02：wuyou202001.xdmvipaff.cc |
 | 2026-12-22 | [TAG专线机场](https://vpspo.net/introductions/TAG/) | [27年元旦停用1.0客户端，须升至2.0](https://vpspo.net/news/20261222-tag-client-v1-eol/)<br>关于 1.0 版本客户端下线及强制更新的通知 由于 1.0 版本客户端存在部分问题，为保障用户的账户及服务稳定性，我们将于 2027 年 1 月 1 日正式开启强制更新机制，并停止… |
@@ -52,12 +53,12 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | 2026-12-21 | [Mitce机场](https://vpspo.net/introductions/mitce/) | [2.0余额误差与无法重置密码处理指引](https://vpspo.net/news/20261221-mitce-v2-migration-support/)<br>一、如果您的套餐再转移时，出现套餐剩余价值误差或者余额误差的客户，请发送邮箱到在线客服处进行登记处理。（前提是Mitce2.0和1.0的邮箱一致）方便查证。 二、无法重置密码登陆的… |
 | 2026-12-20 | [DengTa灯塔加速器机场](https://vpspo.net/introductions/dengta/) | [与PIA合作，预计新增300+低倍率节点](https://vpspo.net/news/20261220-dengta-pia-cooperation/)<br>【灯塔加速器 × PIA 战略合作公告】 我们很高兴地宣布，灯塔加速器（Beaconlink）正式与国际知名 VPN 服务商、香港和记电讯旗下 3HK的 VPN 合作伙伴 Priv… |
 | 2026-12-20 | [DoroCloud机场](https://vpspo.net/introductions/doro/) | [新增美国PPF三网优化测试节点(1x)](https://vpspo.net/news/20261220-doro-us-ppf-node/)<br>新增🇺🇸America 三网顶尖ppf test 1x 该服务器来自ppf PPFlight - US.LAX02 GLIDE M3 • 线路：9929CMIN2/CUGVIP/C… |
-| 2026-12-20 | [Taffy塔菲云机场](https://vpspo.net/introductions/taffy/) | [圣诞第一期福利：官网限量50份礼品盲盒](https://vpspo.net/news/20261220-taffy-christmas-phase1/)<br>Christmas Special · Phase 1 为大家准备了礼物 感谢大家的耐心等待。 圣诞第一期·礼品盲盒放送/50份，拼手速。 前往官网领取吧~ “ovo听说那里已经下… |
 
-<details><summary>展开更多历史新闻（共 84 条，或查看完整 <a href="news.md">news.md</a>）</summary>
+<details><summary>展开更多历史新闻（共 85 条，或查看完整 <a href="news.md">news.md</a>）</summary>
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-20 | [Taffy塔菲云机场](https://vpspo.net/introductions/taffy/) | [圣诞第一期福利：官网限量50份礼品盲盒](https://vpspo.net/news/20261220-taffy-christmas-phase1/) — Christmas Special · Phase 1 为大家准备了礼物 感谢大家的耐心等待。 圣诞第一期·礼品盲盒放送/50份，拼手速。 前往官网领取吧~ “ovo听说那里已经下… |
 | 2026-12-20 | [Mitce机场](https://vpspo.net/introductions/mitce/) | [2.0上线需重置密码，附8折码至月底](https://vpspo.net/news/20261220-mitce-v2-launched-coupon/) — 平台 2.0 正式上线及账号迁移说明 各位用户大家好，平台 2.0 现已全面上线，请务必留意以下变动： 首次登录需重置密码： 请在登录页点击【重置密码】，设置新密码后即可正常进入。… |
 | 2026-12-19 | [DengTa灯塔加速器机场](https://vpspo.net/introductions/dengta/) | [客户端1.7.0上线，新增网卡修复功能](https://vpspo.net/news/20261219-dengta-client-v170/) — 【版本更新说明】 windows和macos上线1.7.0版本 本次更新内容如下： 1.修复部分自定义规则中内网代理转发走隧道缺陷问题 2.windwos新增网卡修复功能，往设置-… |
 | 2026-12-19 | [AckNetwork机场](https://vpspo.net/introductions/ack/) | [官网网址更新为acknet.cc](https://vpspo.net/news/20261219-ack-official-domain-acknet-cc/) — AckNetwork 官网网址更新： acknet.cc acknet.co 已修复。 |
@@ -357,7 +358,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 ## 📚 机场介绍索引
 
-共收录 **87** 篇已正式发布的机场介绍文章，完整独立索引可查看 [introductions.md](introductions.md)。
+共收录 **88** 篇已正式发布的机场介绍文章，完整独立索引可查看 [introductions.md](introductions.md)。
 
 
 来源：[主站机场官网动态](https://vpspo.net/officials/)。官网入口沿用主站维护的短链。
@@ -365,6 +366,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | 日期 | 机场 | 官网动态 | 官网入口 | 公告 |
 |---|---|---|---|---|
 | 2026-12-22 | XingDaoMeng星岛梦机场 | 更新最新官网域名，保留两个有效入口 | [wwwshare.xingdaoaqatt.homes](https://to.iix.im/xmd03) | [原始公告](https://vpspo.net/news/#news-20261222-xingdaomeng-official-domains-update) |
+| 2026-12-22 | TianJiCloud天机云机场 | 新增机场官网入口与介绍文章 | [panel.tianjiyun.org](https://to.iix.im/tj01) | [原始公告](https://vpspo.net/news/#news-20261222-tianjicloud-official-directory-added) |
 | 2026-12-22 | SpiderVenomous毒蜘蛛机场 | 原官网被屏蔽，新增直连备用入口 | [k9d.spiderapp.cc](https://to.iix.im/yh04) | [原始公告](https://vpspo.net/news/#news-20261222-duzhizhu-backup-domain) |
 | 2026-12-21 | NIVA Network机场 | 更新四个官网域名：niva.sh等 | [niva.sh](https://to.iix.im/niva03) | [原始公告](https://vpspo.net/news/#news-20261221-niva-official-domains-update) |
 | 2026-12-19 | AckNetwork机场 | 官网网址更新为acknet.cc | [acknet.cc](https://to.iix.im/ack01) | [原始公告](https://vpspo.net/news/#news-20261219-ack-official-domain-acknet-cc) |
@@ -373,9 +375,8 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | 2026-12-11 | FlyRoute航线网络机场 | 新增机场官网入口与介绍文章 | [fryun.net](https://to.iix.im/fr01) | [原始公告](https://vpspo.net/news/#news-20261211-flyroute-official-directory-added) |
 | 2026-12-10 | Taffy塔菲云机场 | 官网域名调整，新增主站taffy.my | [taffy.my](https://to.iix.im/vanq03) | [原始公告](https://vpspo.net/news/#news-20261210-taffy-official-domain-taffy-my) |
 | 2026-12-05 | Taffy塔菲云机场 | 新增国内直连官网，订阅需重新获取 | [taffy.wanwan.eu.cc](https://to.iix.im/vanq02) | [原始公告](https://vpspo.net/news/#news-20261205-taffy-direct-official-site) |
-| 2026-11-25 | Qcloud(Ping)机场 | 启用全新官网域名，账号套餐及订阅不受影响 | [dashboard.pingnetwork.org](https://to.iix.im/ping01) | [原始公告](https://vpspo.net/news/#news-20261125-ping-official-domain-change) |
 
-<details><summary>展开完整机场介绍索引（共 87 篇）</summary>
+<details><summary>展开完整机场介绍索引（共 88 篇）</summary>
 
 | 机场介绍 | 简介 |
 |---|---|
@@ -466,6 +467,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | [YangFanCloud扬帆云机场](https://vpspo.net/introductions/yangfancloud/) | YangFanCloud扬帆云机场是一家提供全球网络加速服务的机场，覆盖多地区节点，支持日常上网、高清视频、游戏加速及跨境办公等场景。套餐涵盖周期流量、不限时流量和独享节点，流量档位丰富，设备数量灵活，适合个人、家庭及… |
 | [YinYun隐云机场](https://vpspo.net/introductions/yinyun/) | YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速稳定节点，支持流媒体、ChatGPT及多地区网络加速。 YinYun隐云机场采用专属客户端与通用订阅双模式设计，可按设备数或流量需求灵活选择。线路方面融合 I… |
 | [FlyRoute航线网络机场](https://vpspo.net/introductions/FlyRoute/) | 航线网络（FlyRoute Network，简称 FR Cloud）是一家于2026年9月上线的网络加速服务商，主打精品直连与海外中转线路，采用VLESS等协议。提供AWS低倍率直连、常规直连及三网优化节点，套餐涵盖6… |
+| [TianJiCloud天机云机场](https://vpspo.net/introductions/tianjicloud/) | 天机云（TIANJI CLOUD）是一家主打全球AI加速与原生住宅IP线路的网络服务商，提供日本、美国、香港等多地区节点，采用VLESS Reality、Hysteria2等协议。支持ChatGPT、Claude、Ge… |
 
 </details>
 
@@ -477,7 +479,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 仅在真实公开内容发生变化时记录更新，完整历史同步日志见 [CHANGELOG.md](CHANGELOG.md)。
 
-- `2026-12-22`：同步 VPSPO 正式公开数据（47 条推荐 / 35 家实机测评 / 94 条新闻 / 87 篇介绍）。
+- `2026-12-22`：同步 VPSPO 正式公开数据（47 条推荐 / 35 家实机测评 / 95 条新闻 / 88 篇介绍）。
 
 [↑ 返回目录](#快速导航)
 
