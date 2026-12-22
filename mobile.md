@@ -8,7 +8,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-47 条推荐 · 46 家机场 · 35 家实机测评 · 93 条新闻  
+47 条推荐 · 46 家机场 · 35 家实机测评 · 94 条新闻  
 🕒 公开内容更新：`2026-12-22`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -70,6 +70,12 @@
 
 ## 📰 最新机场新闻
 
+**[SpiderVenomous毒蜘蛛机场](https://vpspo.net/introductions/duzhizhu/)** · 2026-12-22  
+[原官网被屏蔽，新增直连备用入口](https://vpspo.net/news/20261222-duzhizhu-backup-domain/)  
+之前的官网被墙内屏蔽了，我们做了新的备用入口在群介绍里面，不用梯子可以正常访问，以后我们会陆续更改备用域名，保障可以用国内局域网打开 最新备用入口：k9d.spiderapp.cc
+
+---
+
 **[XingDaoMeng星岛梦机场](https://vpspo.net/introductions/xingdaomeng/)** · 2026-12-22  
 [更新最新官网域名，保留两个有效入口](https://vpspo.net/news/20261222-xingdaomeng-official-domains-update/)  
 星岛梦机场最新官网网址更新： 最新地址01：wwwshare.xingdaoaqatt.homes 最新地址02：wuyou202001.xdmvipaff.cc
@@ -124,13 +130,13 @@ Christmas Special · Phase 1 为大家准备了礼物 感谢大家的耐心等�
 
 ---
 
+<details><summary>更多历史新闻（84 条）</summary>
+
 **[Mitce机场](https://vpspo.net/introductions/mitce/)** · 2026-12-20  
 [2.0上线需重置密码，附8折码至月底](https://vpspo.net/news/20261220-mitce-v2-launched-coupon/)  
 平台 2.0 正式上线及账号迁移说明 各位用户大家好，平台 2.0 现已全面上线，请务必留意以下变动： 首次登录需重置密码： 请在登录页点击【重置密码】，设置新密码后即可正常进入。…
 
 ---
-
-<details><summary>更多历史新闻（83 条）</summary>
 
 **[DengTa灯塔加速器机场](https://vpspo.net/introductions/dengta/)** · 2026-12-19  
 [客户端1.7.0上线，新增网卡修复功能](https://vpspo.net/news/20261219-dengta-client-v170/)  
@@ -1238,7 +1244,7 @@ Speedtest 214 / 160 Mbps；延迟 100ms；YouTube 3840x2160@30 / 3840x2160@30；
 ---
 
 **SpiderVenomous毒蜘蛛机场**  
-[官网入口](https://to.iix.im/yh03) · [实机测评](https://vpspo.net/airports/ea2f6d3d6df71371facbddedff7abae7/latest/) · [Bot测评](https://vpspo.net/introductions/duzhizhu/)  
+[官网入口](https://to.iix.im/yh04) · [实机测评](https://vpspo.net/airports/ea2f6d3d6df71371facbddedff7abae7/latest/) · [Bot测评](https://vpspo.net/introductions/duzhizhu/)  
 **💰 套餐：** ¥9.9/月50G起 · 永久300G¥100 · 新疆可用  
 **📝 简介：** 用量不大的，季付可到10元/月，支持订阅链接和客户端  
 **🏷️ 标签：** 周期性套餐 · 不限时套餐 · 专线
@@ -1473,7 +1479,7 @@ YY90
 
 ---
 
-**[SpiderVenomous毒蜘蛛机场](https://to.iix.im/yh03)** · 2026-12-09  
+**[SpiderVenomous毒蜘蛛机场](https://to.iix.im/yh04)** · 2026-12-09  
 [9折优惠码66F88，12.31到期](https://vpspo.net/news/#news-20261209-duzhizhu-coupon)
 
 9.0折 · 通用套餐
@@ -1754,6 +1760,16 @@ year80
 
 ---
 
+**SpiderVenomous毒蜘蛛机场** · 2026-12-22
+
+原官网被屏蔽，新增直连备用入口
+
+当前展示网址：k9d.spiderapp.cc
+
+[k9d.spiderapp.cc](https://to.iix.im/yh04) · [原始公告](https://vpspo.net/news/#news-20261222-duzhizhu-backup-domain)
+
+---
+
 **NIVA Network机场** · 2026-12-21
 
 更新四个官网域名：niva.sh等
@@ -1831,16 +1847,6 @@ QCloud接手运营，换新官网不限时翻倍
 展示网址已更新：qcloud.click → dashboard.pingnetwork.org
 
 [dashboard.pingnetwork.org](https://to.iix.im/ping01) · [原始公告](https://vpspo.net/news/#news-20261125-ping-official-domain-change)
-
----
-
-**NowHere机场** · 2026-11-25
-
-旧址访问异常启用新域名，账号订阅不受影响
-
-展示网址已更新：dashboard.nowhere.best → app.nowhere.best
-
-[app.nowhere.best](https://to.iix.im/nw01) · [原始公告](https://vpspo.net/news/#news-20261125-nowhere-official-domain-change)
 
 ---
 
@@ -2467,7 +2473,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-22**：同步 VPSPO 正式公开数据（47 条推荐 / 35 家实机测评 / 93 条新闻）
+- **2026-12-22**：同步 VPSPO 正式公开数据（47 条推荐 / 35 家实机测评 / 94 条新闻）
 
 </details>
 
