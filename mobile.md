@@ -8,7 +8,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-47 条推荐 · 46 家机场 · 35 家实机测评 · 92 条新闻  
+47 条推荐 · 46 家机场 · 35 家实机测评 · 93 条新闻  
 🕒 公开内容更新：`2026-12-22`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -70,6 +70,12 @@
 
 ## 📰 最新机场新闻
 
+**[XingDaoMeng星岛梦机场](https://vpspo.net/introductions/xingdaomeng/)** · 2026-12-22  
+[更新最新官网域名，保留两个有效入口](https://vpspo.net/news/20261222-xingdaomeng-official-domains-update/)  
+星岛梦机场最新官网网址更新： 最新地址01：wwwshare.xingdaoaqatt.homes 最新地址02：wuyou202001.xdmvipaff.cc
+
+---
+
 **[TAG专线机场](https://vpspo.net/introductions/TAG/)** · 2026-12-22  
 [27年元旦停用1.0客户端，须升至2.0](https://vpspo.net/news/20261222-tag-client-v1-eol/)  
 关于 1.0 版本客户端下线及强制更新的通知 由于 1.0 版本客户端存在部分问题，为保障用户的账户及服务稳定性，我们将于 2027 年 1 月 1 日正式开启强制更新机制，并停止…
@@ -124,13 +130,13 @@ Christmas Special · Phase 1 为大家准备了礼物 感谢大家的耐心等�
 
 ---
 
+<details><summary>更多历史新闻（83 条）</summary>
+
 **[DengTa灯塔加速器机场](https://vpspo.net/introductions/dengta/)** · 2026-12-19  
 [客户端1.7.0上线，新增网卡修复功能](https://vpspo.net/news/20261219-dengta-client-v170/)  
 【版本更新说明】 windows和macos上线1.7.0版本 本次更新内容如下： 1.修复部分自定义规则中内网代理转发走隧道缺陷问题 2.windwos新增网卡修复功能，往设置-…
 
 ---
-
-<details><summary>更多历史新闻（82 条）</summary>
 
 **[AckNetwork机场](https://vpspo.net/introductions/ack/)** · 2026-12-19  
 [官网网址更新为acknet.cc](https://vpspo.net/news/20261219-ack-official-domain-acknet-cc/)  
@@ -1738,6 +1744,16 @@ year80
 
 来源：[主站机场官网动态](https://vpspo.net/officials/)。官网入口沿用主站维护的短链。
 
+**XingDaoMeng星岛梦机场** · 2026-12-22
+
+更新最新官网域名，保留两个有效入口
+
+当前展示网址：wwwshare.xingdaoaqatt.homes
+
+[wwwshare.xingdaoaqatt.homes](https://to.iix.im/xmd03) · [原始公告](https://vpspo.net/news/#news-20261222-xingdaomeng-official-domains-update)
+
+---
+
 **NIVA Network机场** · 2026-12-21
 
 更新四个官网域名：niva.sh等
@@ -2451,7 +2467,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-22**：同步 VPSPO 正式公开数据（47 条推荐 / 35 家实机测评 / 92 条新闻）
+- **2026-12-22**：同步 VPSPO 正式公开数据（47 条推荐 / 35 家实机测评 / 93 条新闻）
 
 </details>
 
