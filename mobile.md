@@ -8,7 +8,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-47 条推荐 · 46 家机场 · 35 家实机测评 · 95 条新闻  
+47 条推荐 · 46 家机场 · 35 家实机测评 · 96 条新闻  
 🕒 公开内容更新：`2026-12-22`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -70,6 +70,12 @@
 
 ## 📰 最新机场新闻
 
+**[Taffy塔菲云机场](https://vpspo.net/introductions/taffy/)** · 2026-12-22  
+[双诞盛典全场8折，限定套餐分批开抢](https://vpspo.net/news/20261222-taffy-christmas-newyear-sale/)  
+🎄 叮！taffy 塔菲云「双诞限定盛典」今晚 20:00 正式开启！ ✨ 活动时间：12.22 晚 — 01.01 🎟 全场 8 折优惠码：taffy双蛋盛宴（结算页可一键填入）…
+
+---
+
 **[TianJiCloud天机云机场](https://vpspo.net/introductions/tianjicloud/)** · 2026-12-22  
 [新增机场官网入口与介绍文章](https://vpspo.net/news/20261222-tianjicloud-official-directory-added/)  
 本站新增收录 TianJiCloud天机云机场官网入口及介绍文章。 官网域名：panel.tianjiyun.org 点击官网入口使用本站维护的短链。 本条为本站收录动态，日期采用…
@@ -124,13 +130,13 @@ Murss穆尔斯机场长期 9 折优惠码：Muess
 
 ---
 
+<details><summary>更多历史新闻（86 条）</summary>
+
 **[DoroCloud机场](https://vpspo.net/introductions/doro/)** · 2026-12-20  
 [新增美国PPF三网优化测试节点(1x)](https://vpspo.net/news/20261220-doro-us-ppf-node/)  
 新增🇺🇸America 三网顶尖ppf test 1x 该服务器来自ppf PPFlight - US.LAX02 GLIDE M3 • 线路：9929CMIN2/CUGVIP/C…
 
 ---
-
-<details><summary>更多历史新闻（85 条）</summary>
 
 **[Taffy塔菲云机场](https://vpspo.net/introductions/taffy/)** · 2026-12-20  
 [圣诞第一期福利：官网限量50份礼品盲盒](https://vpspo.net/news/20261220-taffy-christmas-phase1/)  
@@ -1327,6 +1333,20 @@ Speedtest 214 / 160 Mbps；延迟 100ms；YouTube 3840x2160@30 / 3840x2160@30；
 
 ## 🎟️ 最新优惠码动态
 
+**[Taffy塔菲云机场](https://to.iix.im/vanq02)** · 2026-12-22  
+[双诞盛典全场8折，限定套餐分批开抢](https://vpspo.net/news/20261222-taffy-christmas-newyear-sale/)
+
+8.0折 · 全场套餐
+
+```text
+taffy双蛋盛宴
+```
+
+🟢 剩10天
+适用条件：双诞限定盛典（2026.12.22 20:00 — 2027.01.01），结算页可一键填入
+
+---
+
 **Murss穆尔斯机场** · 2026-12-21  
 [长期9折优惠码Muess](https://vpspo.net/news/#news-20261221-murss-long-term-coupon)
 
@@ -2486,7 +2506,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-22**：同步 VPSPO 正式公开数据（47 条推荐 / 35 家实机测评 / 95 条新闻）
+- **2026-12-22**：同步 VPSPO 正式公开数据（47 条推荐 / 35 家实机测评 / 96 条新闻）
 
 </details>
 

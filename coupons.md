@@ -6,6 +6,7 @@
 
 | 更新日期 | 机场 | 优惠码 | 优惠内容 | 有效期 |
 |---|---|---|---|---|
+| 2026-12-22 | [Taffy塔菲云机场](https://to.iix.im/vanq02) | `taffy双蛋盛宴` | [8.0折 全场套餐](https://vpspo.net/news/20261222-taffy-christmas-newyear-sale/) | 2027-01-01（🟢 剩10天） |
 | 2026-12-21 | Murss穆尔斯机场 | `Muess` | [9.0折 通用套餐](https://vpspo.net/news/#news-20261221-murss-long-term-coupon) | 长期有效 |
 | 2026-12-20 | [Mitce机场](https://to.iix.im/mt01) | `3YG2TU` | [8.0折 通用套餐](https://vpspo.net/news/20261220-mitce-v2-launched-coupon/) | 2026-12-31（🟢 剩9天） |
 | 2026-12-18 | 98K机场 | `98k999` | [9.5折 季付套餐](https://vpspo.net/news/20261218-98k-cycle-coupons/) | 长期有效 |
