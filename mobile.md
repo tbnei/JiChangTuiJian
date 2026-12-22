@@ -8,8 +8,8 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-47 条推荐 · 46 家机场 · 35 家实机测评 · 91 条新闻  
-🕒 公开内容更新：`2026-12-21`  
+47 条推荐 · 46 家机场 · 35 家实机测评 · 92 条新闻  
+🕒 公开内容更新：`2026-12-22`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
 💬 **参与 VPSPO 社区建设**：[贡献指南](CONTRIBUTING.md) ｜ [✈️ 推荐/申测](https://github.com/tbnei/JiChangTuiJian/issues/new?template=01-airport-recommend.yml) ｜ [📢 机场新闻](https://github.com/tbnei/JiChangTuiJian/issues/new?template=02-airport-news.yml) ｜ [💰 价格/优惠码](https://github.com/tbnei/JiChangTuiJian/issues/new?template=03-price-coupon.yml) ｜ [🚨 异常/风险](https://github.com/tbnei/JiChangTuiJian/issues/new?template=04-airport-risk.yml) ｜ [📊 测评纠错](https://github.com/tbnei/JiChangTuiJian/issues/new?template=05-review-feedback.yml) ｜ [💡 网站建议](https://github.com/tbnei/JiChangTuiJian/issues/new?template=06-site-suggestion.yml)
@@ -70,6 +70,12 @@
 
 ## 📰 最新机场新闻
 
+**[TAG专线机场](https://vpspo.net/introductions/TAG/)** · 2026-12-22  
+[27年元旦停用1.0客户端，须升至2.0](https://vpspo.net/news/20261222-tag-client-v1-eol/)  
+关于 1.0 版本客户端下线及强制更新的通知 由于 1.0 版本客户端存在部分问题，为保障用户的账户及服务稳定性，我们将于 2027 年 1 月 1 日正式开启强制更新机制，并停止…
+
+---
+
 **[NIVA Network机场](https://vpspo.net/introductions/niva/)** · 2026-12-21  
 [更新四个官网域名：niva.sh等](https://vpspo.net/news/20261221-niva-official-domains-update/)  
 NIVA 更新官网地址： niva.sh niva.lol niva.page nivagate.com
@@ -124,13 +130,13 @@ Christmas Special · Phase 1 为大家准备了礼物 感谢大家的耐心等�
 
 ---
 
+<details><summary>更多历史新闻（82 条）</summary>
+
 **[AckNetwork机场](https://vpspo.net/introductions/ack/)** · 2026-12-19  
 [官网网址更新为acknet.cc](https://vpspo.net/news/20261219-ack-official-domain-acknet-cc/)  
 AckNetwork 官网网址更新： acknet.cc acknet.co 已修复。
 
 ---
-
-<details><summary>更多历史新闻（81 条）</summary>
 
 **[OKyun(OK云)机场](https://vpspo.net/introductions/ok/)** · 2026-12-18  
 [周末下发流量重置卡1张，月底到期](https://vpspo.net/news/#news-20261218-ok-weekend-reset-card)  
@@ -2441,11 +2447,11 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 ## 🗓️ 历史更新记录
 
-当前正式公开版本内容日期：`2026-12-21`。完整历史见 [CHANGELOG.md](CHANGELOG.md)。
+当前正式公开版本内容日期：`2026-12-22`。完整历史见 [CHANGELOG.md](CHANGELOG.md)。
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-21**：同步 VPSPO 正式公开数据（47 条推荐 / 35 家实机测评 / 91 条新闻）
+- **2026-12-22**：同步 VPSPO 正式公开数据（47 条推荐 / 35 家实机测评 / 92 条新闻）
 
 </details>
 

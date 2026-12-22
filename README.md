@@ -16,8 +16,8 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 - 🌐 **正式测评网站**：[https://vpspo.net/](https://vpspo.net/)
 - 🧭 **永久官方导航**：[https://vpspo.com/](https://vpspo.com/)
-- 📈 **公开数据统计**：共 **47** 条推荐记录（**46** 家独立机场）｜**35** 家实机测评｜**91** 条正式新闻｜**87** 篇机场介绍
-- 🕒 **最后一次真实公开内容更新**：`2026-12-21`
+- 📈 **公开数据统计**：共 **47** 条推荐记录（**46** 家独立机场）｜**35** 家实机测评｜**92** 条正式新闻｜**87** 篇机场介绍
+- 🕒 **最后一次真实公开内容更新**：`2026-12-22`
 
 💬 **参与 VPSPO 社区建设**：[贡献指南](CONTRIBUTING.md) ｜ [✈️ 推荐/申测](https://github.com/tbnei/JiChangTuiJian/issues/new?template=01-airport-recommend.yml) ｜ [📢 机场新闻](https://github.com/tbnei/JiChangTuiJian/issues/new?template=02-airport-news.yml) ｜ [💰 价格/优惠码](https://github.com/tbnei/JiChangTuiJian/issues/new?template=03-price-coupon.yml) ｜ [🚨 异常/风险](https://github.com/tbnei/JiChangTuiJian/issues/new?template=04-airport-risk.yml) ｜ [📊 测评纠错](https://github.com/tbnei/JiChangTuiJian/issues/new?template=05-review-feedback.yml) ｜ [💡 网站建议](https://github.com/tbnei/JiChangTuiJian/issues/new?template=06-site-suggestion.yml)
 
@@ -43,6 +43,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-22 | [TAG专线机场](https://vpspo.net/introductions/TAG/) | [27年元旦停用1.0客户端，须升至2.0](https://vpspo.net/news/20261222-tag-client-v1-eol/)<br>关于 1.0 版本客户端下线及强制更新的通知 由于 1.0 版本客户端存在部分问题，为保障用户的账户及服务稳定性，我们将于 2027 年 1 月 1 日正式开启强制更新机制，并停止… |
 | 2026-12-21 | [NIVA Network机场](https://vpspo.net/introductions/niva/) | [更新四个官网域名：niva.sh等](https://vpspo.net/news/20261221-niva-official-domains-update/)<br>NIVA 更新官网地址： niva.sh niva.lol niva.page nivagate.com |
 | 2026-12-21 | [Murss穆尔斯机场](https://vpspo.net/introductions/murss/) | [长期9折优惠码Muess](https://vpspo.net/news/#news-20261221-murss-long-term-coupon)<br>Murss穆尔斯机场长期 9 折优惠码：Muess |
 | 2026-12-21 | [SpiderVenomous毒蜘蛛机场](https://vpspo.net/introductions/duzhizhu/) | [公布全球10地区节点上游机房配置清单](https://vpspo.net/news/20261221-duzhizhu-node-providers/)<br>机场配置： 🇭🇰 香港：Cloudie、Eons Data 🇨🇳台湾：AWS 🇲🇴 澳门：CTM 🇯🇵 日本：ByteVirt、Sakura 🇰🇷 韩国：Oracle、KT、SK… |
@@ -52,12 +53,12 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | 2026-12-20 | [Taffy塔菲云机场](https://vpspo.net/introductions/taffy/) | [圣诞第一期福利：官网限量50份礼品盲盒](https://vpspo.net/news/20261220-taffy-christmas-phase1/)<br>Christmas Special · Phase 1 为大家准备了礼物 感谢大家的耐心等待。 圣诞第一期·礼品盲盒放送/50份，拼手速。 前往官网领取吧~ “ovo听说那里已经下… |
 | 2026-12-20 | [Mitce机场](https://vpspo.net/introductions/mitce/) | [2.0上线需重置密码，附8折码至月底](https://vpspo.net/news/20261220-mitce-v2-launched-coupon/)<br>平台 2.0 正式上线及账号迁移说明 各位用户大家好，平台 2.0 现已全面上线，请务必留意以下变动： 首次登录需重置密码： 请在登录页点击【重置密码】，设置新密码后即可正常进入。… |
 | 2026-12-19 | [DengTa灯塔加速器机场](https://vpspo.net/introductions/dengta/) | [客户端1.7.0上线，新增网卡修复功能](https://vpspo.net/news/20261219-dengta-client-v170/)<br>【版本更新说明】 windows和macos上线1.7.0版本 本次更新内容如下： 1.修复部分自定义规则中内网代理转发走隧道缺陷问题 2.windwos新增网卡修复功能，往设置-… |
-| 2026-12-19 | [AckNetwork机场](https://vpspo.net/introductions/ack/) | [官网网址更新为acknet.cc](https://vpspo.net/news/20261219-ack-official-domain-acknet-cc/)<br>AckNetwork 官网网址更新： acknet.cc acknet.co 已修复。 |
 
-<details><summary>展开更多历史新闻（共 81 条，或查看完整 <a href="news.md">news.md</a>）</summary>
+<details><summary>展开更多历史新闻（共 82 条，或查看完整 <a href="news.md">news.md</a>）</summary>
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-19 | [AckNetwork机场](https://vpspo.net/introductions/ack/) | [官网网址更新为acknet.cc](https://vpspo.net/news/20261219-ack-official-domain-acknet-cc/) — AckNetwork 官网网址更新： acknet.cc acknet.co 已修复。 |
 | 2026-12-18 | [OKyun(OK云)机场](https://vpspo.net/introductions/ok/) | [周末下发流量重置卡1张，月底到期](https://vpspo.net/news/#news-20261218-ok-weekend-reset-card) — #活动通知 周末快乐，已下发流量**重置卡**1张，有效期至12月31日（套餐到期后失效） |
 | 2026-12-18 | [98K机场](https://vpspo.net/introductions/98k/) | [三档周期优惠码，年付最高8.5折](https://vpspo.net/news/20261218-98k-cycle-coupons/) — 🎟 98K · 优惠券 季付 95 折：98k999 半年付 9 折：98k666 年付 85 折：98k888 |
 | 2026-12-18 | [HuaHai花海云机场](https://vpspo.net/introductions/huahai/) | [抽奖送18份套餐，12月24日中午开奖](https://vpspo.net/news/20261218-huahai-december-giveaway/) — 花海云抽奖 开奖时间 12月24日 周四 12:24 · 北京时间 奖品 月付108GB*1 × 5 季度108GB*1 × 5 108GB半年付*1 × 3 108GB年费*1… |
@@ -473,7 +474,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 仅在真实公开内容发生变化时记录更新，完整历史同步日志见 [CHANGELOG.md](CHANGELOG.md)。
 
-- `2026-12-21`：同步 VPSPO 正式公开数据（47 条推荐 / 35 家实机测评 / 91 条新闻 / 87 篇介绍）。
+- `2026-12-22`：同步 VPSPO 正式公开数据（47 条推荐 / 35 家实机测评 / 92 条新闻 / 87 篇介绍）。
 
 [↑ 返回目录](#快速导航)
 

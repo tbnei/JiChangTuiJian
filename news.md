@@ -1,9 +1,10 @@
 # 机场新闻完整历史索引
 
-共 **91** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
+共 **92** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-22 | [TAG专线机场](https://vpspo.net/introductions/TAG/) | [27年元旦停用1.0客户端，须升至2.0](https://vpspo.net/news/20261222-tag-client-v1-eol/)<br>关于 1.0 版本客户端下线及强制更新的通知 由于 1.0 版本客户端存在部分问题，为保障用户的账户及服务稳定性，我们将于 2027 年 1 月 1 日正式开启强制更新机制，并停止… |
 | 2026-12-21 | [NIVA Network机场](https://vpspo.net/introductions/niva/) | [更新四个官网域名：niva.sh等](https://vpspo.net/news/20261221-niva-official-domains-update/)<br>NIVA 更新官网地址： niva.sh niva.lol niva.page nivagate.com |
 | 2026-12-21 | [Murss穆尔斯机场](https://vpspo.net/introductions/murss/) | [长期9折优惠码Muess](https://vpspo.net/news/#news-20261221-murss-long-term-coupon)<br>Murss穆尔斯机场长期 9 折优惠码：Muess |
 | 2026-12-21 | [SpiderVenomous毒蜘蛛机场](https://vpspo.net/introductions/duzhizhu/) | [公布全球10地区节点上游机房配置清单](https://vpspo.net/news/20261221-duzhizhu-node-providers/)<br>机场配置： 🇭🇰 香港：Cloudie、Eons Data 🇨🇳台湾：AWS 🇲🇴 澳门：CTM 🇯🇵 日本：ByteVirt、Sakura 🇰🇷 韩国：Oracle、KT、SK… |
