@@ -9,7 +9,7 @@
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
 48 条推荐 · 47 家机场 · 36 家实机测评 · 99 条新闻  
-🕒 公开内容更新：`2026-12-23`  
+🕒 公开内容更新：`2026-12-24`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
 💬 **参与 VPSPO 社区建设**：[贡献指南](CONTRIBUTING.md) ｜ [✈️ 推荐/申测](https://github.com/tbnei/JiChangTuiJian/issues/new?template=01-airport-recommend.yml) ｜ [📢 机场新闻](https://github.com/tbnei/JiChangTuiJian/issues/new?template=02-airport-news.yml) ｜ [💰 价格/优惠码](https://github.com/tbnei/JiChangTuiJian/issues/new?template=03-price-coupon.yml) ｜ [🚨 异常/风险](https://github.com/tbnei/JiChangTuiJian/issues/new?template=04-airport-risk.yml) ｜ [📊 测评纠错](https://github.com/tbnei/JiChangTuiJian/issues/new?template=05-review-feedback.yml) ｜ [💡 网站建议](https://github.com/tbnei/JiChangTuiJian/issues/new?template=06-site-suggestion.yml)
@@ -1375,7 +1375,7 @@ Speedtest 214 / 160 Mbps；延迟 100ms；YouTube 3840x2160@30 / 3840x2160@30；
 55AA22
 ```
 
-🟢 剩11天
+🟢 剩10天
 适用条件：续费/新购可用
 
 ---
@@ -1389,7 +1389,7 @@ Speedtest 214 / 160 Mbps；延迟 100ms；YouTube 3840x2160@30 / 3840x2160@30；
 55YY22
 ```
 
-🟢 剩11天
+🟢 剩10天
 
 ---
 
@@ -1402,7 +1402,7 @@ Speedtest 214 / 160 Mbps；延迟 100ms；YouTube 3840x2160@30 / 3840x2160@30；
 55KK22
 ```
 
-🟢 剩11天
+🟢 剩10天
 
 ---
 
@@ -1415,7 +1415,7 @@ Speedtest 214 / 160 Mbps；延迟 100ms；YouTube 3840x2160@30 / 3840x2160@30；
 lanyun2026
 ```
 
-🟢 剩13天
+🟢 剩12天
 
 ---
 
@@ -1428,7 +1428,7 @@ lanyun2026
 lanyun777
 ```
 
-🟢 剩13天
+🟢 剩12天
 
 ---
 
@@ -1441,7 +1441,7 @@ lanyun777
 Christmas
 ```
 
-🟢 剩13天
+🟢 剩12天
 
 ---
 
@@ -1467,7 +1467,7 @@ lanyun2027
 taffy双蛋盛宴
 ```
 
-🟢 剩9天
+🟢 剩8天
 适用条件：双诞限定盛典（2026.12.22 20:00 — 2027.01.01），结算页可一键填入
 
 ---
@@ -1494,7 +1494,7 @@ Muess
 3YG2TU
 ```
 
-🟢 剩8天
+🟢 剩7天
 
 ---
 
@@ -1546,7 +1546,7 @@ Muess
 happynewyear
 ```
 
-🟢 剩12天
+🟢 剩11天
 适用条件：每用户仅限使用1次；按加拿大东部时间(UTC-5)2027年1月3日23:59折合北京时间2027年1月4日12:59
 
 ---
@@ -1612,7 +1612,7 @@ taffy不烧心
 YY90
 ```
 
-🟢 剩67天
+🟢 剩66天
 
 ---
 
@@ -1625,7 +1625,7 @@ YY90
 1212
 ```
 
-🟢 剩2天
+🟢 剩1天
 适用条件：下单时填写优惠码；付款后不补优惠。公告截止表述为12月25号晚上，未提供具体时刻。
 
 ---
@@ -1639,7 +1639,7 @@ YY90
 66F88
 ```
 
-🟢 剩8天
+🟢 剩7天
 
 ---
 
@@ -1652,7 +1652,7 @@ YY90
 stepfly
 ```
 
-🟢 剩8天
+🟢 剩7天
 
 ---
 
@@ -1665,7 +1665,7 @@ stepfly
 halfyear9
 ```
 
-🟢 剩8天
+🟢 剩7天
 
 ---
 
@@ -1678,7 +1678,7 @@ halfyear9
 jf5169
 ```
 
-🟢 剩8天
+🟢 剩7天
 
 ---
 
@@ -1691,7 +1691,7 @@ jf5169
 jff5165
 ```
 
-🟢 剩8天
+🟢 剩7天
 
 ---
 
@@ -1704,7 +1704,7 @@ jff5165
 halfyear9
 ```
 
-🟢 剩8天
+🟢 剩7天
 
 ---
 
@@ -1717,7 +1717,7 @@ halfyear9
 yf5169
 ```
 
-🟢 剩8天
+🟢 剩7天
 
 ---
 
@@ -1730,7 +1730,7 @@ yf5169
 yf5165
 ```
 
-🟢 剩8天
+🟢 剩7天
 
 ---
 
@@ -1743,7 +1743,7 @@ yf5165
 M7VL8SAK5R
 ```
 
-🟢 剩8天
+🟢 剩7天
 适用条件：不包括 Air / 企业套餐；依据已收录的花云官方公告
 
 ---
@@ -2627,11 +2627,11 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 ## 🗓️ 历史更新记录
 
-当前正式公开版本内容日期：`2026-12-23`。完整历史见 [CHANGELOG.md](CHANGELOG.md)。
+当前正式公开版本内容日期：`2026-12-24`。完整历史见 [CHANGELOG.md](CHANGELOG.md)。
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-23**：同步 VPSPO 正式公开数据（48 条推荐 / 36 家实机测评 / 99 条新闻）
+- **2026-12-24**：同步 VPSPO 正式公开数据（48 条推荐 / 36 家实机测评 / 99 条新闻）
 
 </details>
 
