@@ -16,7 +16,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 - 🌐 **正式测评网站**：[https://vpspo.net/](https://vpspo.net/)
 - 🧭 **永久官方导航**：[https://vpspo.com/](https://vpspo.com/)
-- 📈 **公开数据统计**：共 **48** 条推荐记录（**47** 家独立机场）｜**36** 家实机测评｜**97** 条正式新闻｜**88** 篇机场介绍
+- 📈 **公开数据统计**：共 **48** 条推荐记录（**47** 家独立机场）｜**36** 家实机测评｜**98** 条正式新闻｜**88** 篇机场介绍
 - 🕒 **最后一次真实公开内容更新**：`2026-12-23`
 
 💬 **参与 VPSPO 社区建设**：[贡献指南](CONTRIBUTING.md) ｜ [✈️ 推荐/申测](https://github.com/tbnei/JiChangTuiJian/issues/new?template=01-airport-recommend.yml) ｜ [📢 机场新闻](https://github.com/tbnei/JiChangTuiJian/issues/new?template=02-airport-news.yml) ｜ [💰 价格/优惠码](https://github.com/tbnei/JiChangTuiJian/issues/new?template=03-price-coupon.yml) ｜ [🚨 异常/风险](https://github.com/tbnei/JiChangTuiJian/issues/new?template=04-airport-risk.yml) ｜ [📊 测评纠错](https://github.com/tbnei/JiChangTuiJian/issues/new?template=05-review-feedback.yml) ｜ [💡 网站建议](https://github.com/tbnei/JiChangTuiJian/issues/new?template=06-site-suggestion.yml)
@@ -43,6 +43,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-23 | [Jeeyio鸡油机场](https://vpspo.net/introductions/jeeyio/) | [节点恢复并补偿5G+1天，本周降至1倍](https://vpspo.net/news/20261223-jeeyio-nodes-restored/)<br>节点已恢复🐣 ⬜ 1.重置了流量统计 ⬜ 2.修复GM/NB入口大姨妈问题 ⬜ 3.注意检查订阅无法拉取的，需要后台或者机器人获取新的订阅地址 7*24不姨妈（更换入口，节点版本更… |
 | 2026-12-23 | [LanYun博纳斯蓝云机场](https://vpspo.net/introductions/lanyun/) | [双旦补偿：多档8折/7元券及7天礼品卡](https://vpspo.net/news/20261223-lanyun-christmas-newyear-offers/)<br>补偿发放通知｜网站通知 尊敬的用户您好！ 2026年12月6日，平台网络出现大面积攻击，造成网络波动。目前已全面升级防火墙，增加了系统稳定性。此外由于大量新用户注册使用，造成了近期… |
 | 2026-12-22 | [Taffy塔菲云机场](https://vpspo.net/introductions/taffy/) | [双诞盛典全场8折，限定套餐分批开抢](https://vpspo.net/news/20261222-taffy-christmas-newyear-sale/)<br>🎄 叮！taffy 塔菲云「双诞限定盛典」今晚 20:00 正式开启！ ✨ 活动时间：12.22 晚 — 01.01 🎟 全场 8 折优惠码：taffy双蛋盛宴（结算页可一键填入）… |
 | 2026-12-22 | [TianJiCloud天机云机场](https://vpspo.net/introductions/tianjicloud/) | [新增机场官网入口与介绍文章](https://vpspo.net/news/20261222-tianjicloud-official-directory-added/)<br>本站新增收录 TianJiCloud天机云机场官网入口及介绍文章。 官网域名：panel.tianjiyun.org 点击官网入口使用本站维护的短链。 本条为本站收录动态，日期采用… |
@@ -52,12 +53,12 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | 2026-12-21 | [NIVA Network机场](https://vpspo.net/introductions/niva/) | [更新四个官网域名：niva.sh等](https://vpspo.net/news/20261221-niva-official-domains-update/)<br>NIVA 更新官网地址： niva.sh niva.lol niva.page nivagate.com |
 | 2026-12-21 | [Murss穆尔斯机场](https://vpspo.net/introductions/murss/) | [长期9折优惠码Muess](https://vpspo.net/news/#news-20261221-murss-long-term-coupon)<br>Murss穆尔斯机场长期 9 折优惠码：Muess |
 | 2026-12-21 | [SpiderVenomous毒蜘蛛机场](https://vpspo.net/introductions/duzhizhu/) | [公布全球10地区节点上游机房配置清单](https://vpspo.net/news/20261221-duzhizhu-node-providers/)<br>机场配置： 🇭🇰 香港：Cloudie、Eons Data 🇨🇳台湾：AWS 🇲🇴 澳门：CTM 🇯🇵 日本：ByteVirt、Sakura 🇰🇷 韩国：Oracle、KT、SK… |
-| 2026-12-21 | [Mitce机场](https://vpspo.net/introductions/mitce/) | [2.0余额误差与无法重置密码处理指引](https://vpspo.net/news/20261221-mitce-v2-migration-support/)<br>一、如果您的套餐再转移时，出现套餐剩余价值误差或者余额误差的客户，请发送邮箱到在线客服处进行登记处理。（前提是Mitce2.0和1.0的邮箱一致）方便查证。 二、无法重置密码登陆的… |
 
-<details><summary>展开更多历史新闻（共 87 条，或查看完整 <a href="news.md">news.md</a>）</summary>
+<details><summary>展开更多历史新闻（共 88 条，或查看完整 <a href="news.md">news.md</a>）</summary>
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-21 | [Mitce机场](https://vpspo.net/introductions/mitce/) | [2.0余额误差与无法重置密码处理指引](https://vpspo.net/news/20261221-mitce-v2-migration-support/) — 一、如果您的套餐再转移时，出现套餐剩余价值误差或者余额误差的客户，请发送邮箱到在线客服处进行登记处理。（前提是Mitce2.0和1.0的邮箱一致）方便查证。 二、无法重置密码登陆的… |
 | 2026-12-20 | [DengTa灯塔加速器机场](https://vpspo.net/introductions/dengta/) | [与PIA合作，预计新增300+低倍率节点](https://vpspo.net/news/20261220-dengta-pia-cooperation/) — 【灯塔加速器 × PIA 战略合作公告】 我们很高兴地宣布，灯塔加速器（Beaconlink）正式与国际知名 VPN 服务商、香港和记电讯旗下 3HK的 VPN 合作伙伴 Priv… |
 | 2026-12-20 | [DoroCloud机场](https://vpspo.net/introductions/doro/) | [新增美国PPF三网优化测试节点(1x)](https://vpspo.net/news/20261220-doro-us-ppf-node/) — 新增🇺🇸America 三网顶尖ppf test 1x 该服务器来自ppf PPFlight - US.LAX02 GLIDE M3 • 线路：9929CMIN2/CUGVIP/C… |
 | 2026-12-20 | [Taffy塔菲云机场](https://vpspo.net/introductions/taffy/) | [圣诞第一期福利：官网限量50份礼品盲盒](https://vpspo.net/news/20261220-taffy-christmas-phase1/) — Christmas Special · Phase 1 为大家准备了礼物 感谢大家的耐心等待。 圣诞第一期·礼品盲盒放送/50份，拼手速。 前往官网领取吧~ “ovo听说那里已经下… |
@@ -488,7 +489,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 仅在真实公开内容发生变化时记录更新，完整历史同步日志见 [CHANGELOG.md](CHANGELOG.md)。
 
-- `2026-12-23`：同步 VPSPO 正式公开数据（48 条推荐 / 36 家实机测评 / 97 条新闻 / 88 篇介绍）。
+- `2026-12-23`：同步 VPSPO 正式公开数据（48 条推荐 / 36 家实机测评 / 98 条新闻 / 88 篇介绍）。
 
 [↑ 返回目录](#快速导航)
 

@@ -8,7 +8,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-48 条推荐 · 47 家机场 · 36 家实机测评 · 97 条新闻  
+48 条推荐 · 47 家机场 · 36 家实机测评 · 98 条新闻  
 🕒 公开内容更新：`2026-12-23`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -70,6 +70,12 @@
 
 ## 📰 最新机场新闻
 
+**[Jeeyio鸡油机场](https://vpspo.net/introductions/jeeyio/)** · 2026-12-23  
+[节点恢复并补偿5G+1天，本周降至1倍](https://vpspo.net/news/20261223-jeeyio-nodes-restored/)  
+节点已恢复🐣 ⬜ 1.重置了流量统计 ⬜ 2.修复GM/NB入口大姨妈问题 ⬜ 3.注意检查订阅无法拉取的，需要后台或者机器人获取新的订阅地址 7\*24不姨妈（更换入口，节点版本更…
+
+---
+
 **[LanYun博纳斯蓝云机场](https://vpspo.net/introductions/lanyun/)** · 2026-12-23  
 [双旦补偿：多档8折/7元券及7天礼品卡](https://vpspo.net/news/20261223-lanyun-christmas-newyear-offers/)  
 补偿发放通知｜网站通知 尊敬的用户您好！ 2026年12月6日，平台网络出现大面积攻击，造成网络波动。目前已全面升级防火墙，增加了系统稳定性。此外由于大量新用户注册使用，造成了近期…
@@ -124,13 +130,13 @@ Murss穆尔斯机场长期 9 折优惠码：Muess
 
 ---
 
+<details><summary>更多历史新闻（88 条）</summary>
+
 **[Mitce机场](https://vpspo.net/introductions/mitce/)** · 2026-12-21  
 [2.0余额误差与无法重置密码处理指引](https://vpspo.net/news/20261221-mitce-v2-migration-support/)  
 一、如果您的套餐再转移时，出现套餐剩余价值误差或者余额误差的客户，请发送邮箱到在线客服处进行登记处理。（前提是Mitce2.0和1.0的邮箱一致）方便查证。 二、无法重置密码登陆的…
 
 ---
-
-<details><summary>更多历史新闻（87 条）</summary>
 
 **[DengTa灯塔加速器机场](https://vpspo.net/introductions/dengta/)** · 2026-12-20  
 [与PIA合作，预计新增300+低倍率节点](https://vpspo.net/news/20261220-dengta-pia-cooperation/)  
@@ -2579,7 +2585,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-23**：同步 VPSPO 正式公开数据（48 条推荐 / 36 家实机测评 / 97 条新闻）
+- **2026-12-23**：同步 VPSPO 正式公开数据（48 条推荐 / 36 家实机测评 / 98 条新闻）
 
 </details>
 
