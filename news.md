@@ -1,9 +1,10 @@
 # 机场新闻完整历史索引
 
-共 **98** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
+共 **99** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-23 | [SpiderVenomous毒蜘蛛机场](https://vpspo.net/introductions/duzhizhu/) | [双旦三档优惠上线，月付9折至半年付8折](https://vpspo.net/news/20261223-duzhizhu-christmas-newyear-offers/)<br>🎄 毒蜘蛛 · 2026 圣诞狂欢 & 跨年元旦双旦特惠 🎅 叮叮当，叮叮当，铃儿响叮当～ 感谢大家一直以来的支持与陪伴！双旦狂欢现已拉开帷幕，全场套餐周期专属优惠券重磅上线，无论… |
 | 2026-12-23 | [Jeeyio鸡油机场](https://vpspo.net/introductions/jeeyio/) | [节点恢复并补偿5G+1天，本周降至1倍](https://vpspo.net/news/20261223-jeeyio-nodes-restored/)<br>节点已恢复🐣 ⬜ 1.重置了流量统计 ⬜ 2.修复GM/NB入口大姨妈问题 ⬜ 3.注意检查订阅无法拉取的，需要后台或者机器人获取新的订阅地址 7*24不姨妈（更换入口，节点版本更… |
 | 2026-12-23 | [LanYun博纳斯蓝云机场](https://vpspo.net/introductions/lanyun/) | [双旦补偿：多档8折/7元券及7天礼品卡](https://vpspo.net/news/20261223-lanyun-christmas-newyear-offers/)<br>补偿发放通知｜网站通知 尊敬的用户您好！ 2026年12月6日，平台网络出现大面积攻击，造成网络波动。目前已全面升级防火墙，增加了系统稳定性。此外由于大量新用户注册使用，造成了近期… |
 | 2026-12-22 | [Taffy塔菲云机场](https://vpspo.net/introductions/taffy/) | [双诞盛典全场8折，限定套餐分批开抢](https://vpspo.net/news/20261222-taffy-christmas-newyear-sale/)<br>🎄 叮！taffy 塔菲云「双诞限定盛典」今晚 20:00 正式开启！ ✨ 活动时间：12.22 晚 — 01.01 🎟 全场 8 折优惠码：taffy双蛋盛宴（结算页可一键填入）… |

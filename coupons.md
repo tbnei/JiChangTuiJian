@@ -6,6 +6,9 @@
 
 | 更新日期 | 机场 | 优惠码 | 优惠内容 | 有效期 |
 |---|---|---|---|---|
+| 2026-12-23 | [SpiderVenomous毒蜘蛛机场](https://to.iix.im/yh04) | `55AA22` | [9.0折 月付](https://vpspo.net/news/20261223-duzhizhu-christmas-newyear-offers/) | 2027-01-03（🟢 剩11天） |
+| 2026-12-23 | [SpiderVenomous毒蜘蛛机场](https://to.iix.im/yh04) | `55YY22` | [8.5折 季付](https://vpspo.net/news/20261223-duzhizhu-christmas-newyear-offers/) | 2027-01-03（🟢 剩11天） |
+| 2026-12-23 | [SpiderVenomous毒蜘蛛机场](https://to.iix.im/yh04) | `55KK22` | [8.0折 半年付](https://vpspo.net/news/20261223-duzhizhu-christmas-newyear-offers/) | 2027-01-03（🟢 剩11天） |
 | 2026-12-23 | [LanYun博纳斯蓝云机场](https://to.iix.im/lan01) | `lanyun2026` | [9.0折 年付套餐](https://vpspo.net/news/20261223-lanyun-christmas-newyear-offers/) | 2027-01-05（🟢 剩13天） |
 | 2026-12-23 | [LanYun博纳斯蓝云机场](https://to.iix.im/lan01) | `lanyun777` | [7.0元 2027元旦抵扣券](https://vpspo.net/news/20261223-lanyun-christmas-newyear-offers/) | 2027-01-05（🟢 剩13天） |
 | 2026-12-23 | [LanYun博纳斯蓝云机场](https://to.iix.im/lan01) | `Christmas` | [8.0折 圣诞全平台](https://vpspo.net/news/20261223-lanyun-christmas-newyear-offers/) | 2027-01-05（🟢 剩13天） |

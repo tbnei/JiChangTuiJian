@@ -8,7 +8,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-48 条推荐 · 47 家机场 · 36 家实机测评 · 98 条新闻  
+48 条推荐 · 47 家机场 · 36 家实机测评 · 99 条新闻  
 🕒 公开内容更新：`2026-12-23`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -70,6 +70,12 @@
 
 ## 📰 最新机场新闻
 
+**[SpiderVenomous毒蜘蛛机场](https://vpspo.net/introductions/duzhizhu/)** · 2026-12-23  
+[双旦三档优惠上线，月付9折至半年付8折](https://vpspo.net/news/20261223-duzhizhu-christmas-newyear-offers/)  
+🎄 毒蜘蛛 · 2026 圣诞狂欢 & 跨年元旦双旦特惠 🎅 叮叮当，叮叮当，铃儿响叮当～ 感谢大家一直以来的支持与陪伴！双旦狂欢现已拉开帷幕，全场套餐周期专属优惠券重磅上线，无论…
+
+---
+
 **[Jeeyio鸡油机场](https://vpspo.net/introductions/jeeyio/)** · 2026-12-23  
 [节点恢复并补偿5G+1天，本周降至1倍](https://vpspo.net/news/20261223-jeeyio-nodes-restored/)  
 节点已恢复🐣 ⬜ 1.重置了流量统计 ⬜ 2.修复GM/NB入口大姨妈问题 ⬜ 3.注意检查订阅无法拉取的，需要后台或者机器人获取新的订阅地址 7\*24不姨妈（更换入口，节点版本更…
@@ -124,13 +130,13 @@ Murss穆尔斯机场长期 9 折优惠码：Muess
 
 ---
 
+<details><summary>更多历史新闻（89 条）</summary>
+
 **[SpiderVenomous毒蜘蛛机场](https://vpspo.net/introductions/duzhizhu/)** · 2026-12-21  
 [公布全球10地区节点上游机房配置清单](https://vpspo.net/news/20261221-duzhizhu-node-providers/)  
 机场配置： 🇭🇰 香港：Cloudie、Eons Data 🇨🇳台湾：AWS 🇲🇴 澳门：CTM 🇯🇵 日本：ByteVirt、Sakura 🇰🇷 韩国：Oracle、KT、SK…
 
 ---
-
-<details><summary>更多历史新闻（88 条）</summary>
 
 **[Mitce机场](https://vpspo.net/introductions/mitce/)** · 2026-12-21  
 [2.0余额误差与无法重置密码处理指引](https://vpspo.net/news/20261221-mitce-v2-migration-support/)  
@@ -1360,6 +1366,46 @@ Speedtest 214 / 160 Mbps；延迟 100ms；YouTube 3840x2160@30 / 3840x2160@30；
 
 ## 🎟️ 最新优惠码动态
 
+**[SpiderVenomous毒蜘蛛机场](https://to.iix.im/yh04)** · 2026-12-23  
+[双旦三档优惠上线，月付9折至半年付8折](https://vpspo.net/news/20261223-duzhizhu-christmas-newyear-offers/)
+
+9.0折 · 月付
+
+```text
+55AA22
+```
+
+🟢 剩11天
+适用条件：续费/新购可用
+
+---
+
+**[SpiderVenomous毒蜘蛛机场](https://to.iix.im/yh04)** · 2026-12-23  
+[双旦三档优惠上线，月付9折至半年付8折](https://vpspo.net/news/20261223-duzhizhu-christmas-newyear-offers/)
+
+8.5折 · 季付
+
+```text
+55YY22
+```
+
+🟢 剩11天
+
+---
+
+**[SpiderVenomous毒蜘蛛机场](https://to.iix.im/yh04)** · 2026-12-23  
+[双旦三档优惠上线，月付9折至半年付8折](https://vpspo.net/news/20261223-duzhizhu-christmas-newyear-offers/)
+
+8.0折 · 半年付
+
+```text
+55KK22
+```
+
+🟢 剩11天
+
+---
+
 **[LanYun博纳斯蓝云机场](https://to.iix.im/lan01)** · 2026-12-23  
 [双旦补偿：多档8折/7元券及7天礼品卡](https://vpspo.net/news/20261223-lanyun-christmas-newyear-offers/)
 
@@ -2585,7 +2631,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-23**：同步 VPSPO 正式公开数据（48 条推荐 / 36 家实机测评 / 98 条新闻）
+- **2026-12-23**：同步 VPSPO 正式公开数据（48 条推荐 / 36 家实机测评 / 99 条新闻）
 
 </details>
 
