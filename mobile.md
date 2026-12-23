@@ -8,8 +8,8 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-47 条推荐 · 46 家机场 · 36 家实机测评 · 96 条新闻  
-🕒 公开内容更新：`2026-12-22`  
+47 条推荐 · 46 家机场 · 36 家实机测评 · 97 条新闻  
+🕒 公开内容更新：`2026-12-23`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
 💬 **参与 VPSPO 社区建设**：[贡献指南](CONTRIBUTING.md) ｜ [✈️ 推荐/申测](https://github.com/tbnei/JiChangTuiJian/issues/new?template=01-airport-recommend.yml) ｜ [📢 机场新闻](https://github.com/tbnei/JiChangTuiJian/issues/new?template=02-airport-news.yml) ｜ [💰 价格/优惠码](https://github.com/tbnei/JiChangTuiJian/issues/new?template=03-price-coupon.yml) ｜ [🚨 异常/风险](https://github.com/tbnei/JiChangTuiJian/issues/new?template=04-airport-risk.yml) ｜ [📊 测评纠错](https://github.com/tbnei/JiChangTuiJian/issues/new?template=05-review-feedback.yml) ｜ [💡 网站建议](https://github.com/tbnei/JiChangTuiJian/issues/new?template=06-site-suggestion.yml)
@@ -70,6 +70,12 @@
 
 ## 📰 最新机场新闻
 
+**[LanYun博纳斯蓝云机场](https://vpspo.net/introductions/lanyun/)** · 2026-12-23  
+[双旦补偿：多档8折/7元券及7天礼品卡](https://vpspo.net/news/20261223-lanyun-christmas-newyear-offers/)  
+补偿发放通知｜网站通知 尊敬的用户您好！ 2026年12月6日，平台网络出现大面积攻击，造成网络波动。目前已全面升级防火墙，增加了系统稳定性。此外由于大量新用户注册使用，造成了近期…
+
+---
+
 **[Taffy塔菲云机场](https://vpspo.net/introductions/taffy/)** · 2026-12-22  
 [双诞盛典全场8折，限定套餐分批开抢](https://vpspo.net/news/20261222-taffy-christmas-newyear-sale/)  
 🎄 叮！taffy 塔菲云「双诞限定盛典」今晚 20:00 正式开启！ ✨ 活动时间：12.22 晚 — 01.01 🎟 全场 8 折优惠码：taffy双蛋盛宴（结算页可一键填入）…
@@ -124,13 +130,13 @@ Murss穆尔斯机场长期 9 折优惠码：Muess
 
 ---
 
+<details><summary>更多历史新闻（87 条）</summary>
+
 **[DengTa灯塔加速器机场](https://vpspo.net/introductions/dengta/)** · 2026-12-20  
 [与PIA合作，预计新增300+低倍率节点](https://vpspo.net/news/20261220-dengta-pia-cooperation/)  
 【灯塔加速器 × PIA 战略合作公告】 我们很高兴地宣布，灯塔加速器（Beaconlink）正式与国际知名 VPN 服务商、香港和记电讯旗下 3HK的 VPN 合作伙伴 Priv…
 
 ---
-
-<details><summary>更多历史新闻（86 条）</summary>
 
 **[DoroCloud机场](https://vpspo.net/introductions/doro/)** · 2026-12-20  
 [新增美国PPF三网优化测试节点(1x)](https://vpspo.net/news/20261220-doro-us-ppf-node/)  
@@ -1340,6 +1346,58 @@ Speedtest 214 / 160 Mbps；延迟 100ms；YouTube 3840x2160@30 / 3840x2160@30；
 
 ## 🎟️ 最新优惠码动态
 
+**[LanYun博纳斯蓝云机场](https://to.iix.im/lan01)** · 2026-12-23  
+[双旦补偿：多档8折/7元券及7天礼品卡](https://vpspo.net/news/20261223-lanyun-christmas-newyear-offers/)
+
+9.0折 · 年付套餐
+
+```text
+lanyun2026
+```
+
+🟢 剩13天
+
+---
+
+**[LanYun博纳斯蓝云机场](https://to.iix.im/lan01)** · 2026-12-23  
+[双旦补偿：多档8折/7元券及7天礼品卡](https://vpspo.net/news/20261223-lanyun-christmas-newyear-offers/)
+
+7.0元 · 2027元旦抵扣券
+
+```text
+lanyun777
+```
+
+🟢 剩13天
+
+---
+
+**[LanYun博纳斯蓝云机场](https://to.iix.im/lan01)** · 2026-12-23  
+[双旦补偿：多档8折/7元券及7天礼品卡](https://vpspo.net/news/20261223-lanyun-christmas-newyear-offers/)
+
+8.0折 · 圣诞全平台
+
+```text
+Christmas
+```
+
+🟢 剩13天
+
+---
+
+**[LanYun博纳斯蓝云机场](https://to.iix.im/lan01)** · 2026-12-23  
+[双旦补偿：多档8折/7元券及7天礼品卡](https://vpspo.net/news/20261223-lanyun-christmas-newyear-offers/)
+
+8.0折 · 新年付套餐
+
+```text
+lanyun2027
+```
+
+🟢 长期有效
+
+---
+
 **[Taffy塔菲云机场](https://to.iix.im/vanq02)** · 2026-12-22  
 [双诞盛典全场8折，限定套餐分批开抢](https://vpspo.net/news/20261222-taffy-christmas-newyear-sale/)
 
@@ -2509,11 +2567,11 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 ## 🗓️ 历史更新记录
 
-当前正式公开版本内容日期：`2026-12-22`。完整历史见 [CHANGELOG.md](CHANGELOG.md)。
+当前正式公开版本内容日期：`2026-12-23`。完整历史见 [CHANGELOG.md](CHANGELOG.md)。
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-22**：同步 VPSPO 正式公开数据（47 条推荐 / 36 家实机测评 / 96 条新闻）
+- **2026-12-23**：同步 VPSPO 正式公开数据（47 条推荐 / 36 家实机测评 / 97 条新闻）
 
 </details>
 

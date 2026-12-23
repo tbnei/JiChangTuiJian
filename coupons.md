@@ -6,6 +6,10 @@
 
 | 更新日期 | 机场 | 优惠码 | 优惠内容 | 有效期 |
 |---|---|---|---|---|
+| 2026-12-23 | [LanYun博纳斯蓝云机场](https://to.iix.im/lan01) | `lanyun2026` | [9.0折 年付套餐](https://vpspo.net/news/20261223-lanyun-christmas-newyear-offers/) | 2027-01-05（🟢 剩13天） |
+| 2026-12-23 | [LanYun博纳斯蓝云机场](https://to.iix.im/lan01) | `lanyun777` | [7.0元 2027元旦抵扣券](https://vpspo.net/news/20261223-lanyun-christmas-newyear-offers/) | 2027-01-05（🟢 剩13天） |
+| 2026-12-23 | [LanYun博纳斯蓝云机场](https://to.iix.im/lan01) | `Christmas` | [8.0折 圣诞全平台](https://vpspo.net/news/20261223-lanyun-christmas-newyear-offers/) | 2027-01-05（🟢 剩13天） |
+| 2026-12-23 | [LanYun博纳斯蓝云机场](https://to.iix.im/lan01) | `lanyun2027` | [8.0折 新年付套餐](https://vpspo.net/news/20261223-lanyun-christmas-newyear-offers/) | 长期有效 |
 | 2026-12-22 | [Taffy塔菲云机场](https://to.iix.im/vanq02) | `taffy双蛋盛宴` | [8.0折 全场套餐](https://vpspo.net/news/20261222-taffy-christmas-newyear-sale/) | 2027-01-01（🟢 剩9天） |
 | 2026-12-21 | Murss穆尔斯机场 | `Muess` | [9.0折 通用套餐](https://vpspo.net/news/#news-20261221-murss-long-term-coupon) | 长期有效 |
 | 2026-12-20 | [Mitce机场](https://to.iix.im/mt01) | `3YG2TU` | [8.0折 通用套餐](https://vpspo.net/news/20261220-mitce-v2-launched-coupon/) | 2026-12-31（🟢 剩8天） |
