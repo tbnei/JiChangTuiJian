@@ -8,7 +8,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-47 条推荐 · 46 家机场 · 36 家实机测评 · 97 条新闻  
+48 条推荐 · 47 家机场 · 36 家实机测评 · 97 条新闻  
 🕒 公开内容更新：`2026-12-23`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -924,7 +924,7 @@ Speedtest 214 / 160 Mbps；延迟 100ms；YouTube 3840x2160@30 / 3840x2160@30；
 
 ## 🌟 最新机场推荐
 
-全部 47 条推荐，分类、排序及数据与电脑表格版一致。
+全部 48 条推荐，分类、排序及数据与电脑表格版一致。
 
 <a id="普通系列"></a>
 
@@ -1242,7 +1242,7 @@ Speedtest 214 / 160 Mbps；延迟 100ms；YouTube 3840x2160@30 / 3840x2160@30；
 
 ## 🌱 成长系列
 
-共 **12** 条推荐。
+共 **13** 条推荐。
 
 **9527机场**  
 [官网入口](https://to.iix.im/952701) · [实机测评](https://vpspo.net/airports/e7ae90b9d8c498675b4aa6780b0a1032/latest/) · [Bot测评](https://vpspo.net/introductions/9527/)  
@@ -1337,6 +1337,14 @@ Speedtest 214 / 160 Mbps；延迟 100ms；YouTube 3840x2160@30 / 3840x2160@30；
 **💰 套餐：** 月付108GB ¥8.88起 · 不限时388GB ¥27.88起  
 **📝 简介：** 晚高峰稳定、解锁好，可试用，nb奶爸顶级线路  
 **🏷️ 标签：** 周期性套餐 · 不限时套餐 · 家宽
+
+---
+
+**TianJiCloud天机云机场**  
+[官网入口](https://to.iix.im/tj01) · [实机测评](https://vpspo.net/airports/94e072c94f46a27ea17ac990e07b4980/latest/) · [Bot测评](https://vpspo.net/introductions/tianjicloud/)  
+**💰 套餐：** 月付200G ¥19起 · 永久200G ¥190起  
+**📝 简介：** 节点多，专线晚高峰稳定、带家宽AI解锁好  
+**🏷️ 标签：** 周期性套餐 · 不限时套餐 · 家宽 · 专线
 
 ---
 
@@ -2266,6 +2274,13 @@ HuaHai花海云是一家2026年上线的网络加速服务商，主打精品直�
 
 ---
 
+**[TianJiCloud天机云机场](https://vpspo.net/introductions/tianjicloud/)**  
+天机云（TIANJI CLOUD）是一家主打全球AI加速与原生住宅IP线路的网络服务商，提供日本、美国、香港等多地区节点，采用VLESS Reality、Hysteria2等协议。支持ChatGPT、Claude、Ge…  
+[实机测评](https://vpspo.net/airports/94e072c94f46a27ea17ac990e07b4980/latest/)
+成长系列
+
+---
+
 **[naiyun奈云机场](https://vpspo.net/introductions/naiyun/)**  
 “奈云”是一款专业的网络链路优化服务，支持全球 86 ~~接入点并且配有美国家宽，香港家宽，台湾家宽，日本家宽，韩国家宽，马来西亚家宽~~。旨在为跨境办公、海外学术搜索及影音爱好者提供稳定的网络加速支持。 此邀请码注册…  
 [实机测评](https://vpspo.net/airports/26ca312dccd9826992d1587d366a84f4/latest/)
@@ -2553,13 +2568,6 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 ---
 
-**[TianJiCloud天机云机场](https://vpspo.net/introductions/tianjicloud/)**  
-天机云（TIANJI CLOUD）是一家主打全球AI加速与原生住宅IP线路的网络服务商，提供日本、美国、香港等多地区节点，采用VLESS Reality、Hysteria2等协议。支持ChatGPT、Claude、Ge…  
-[实机测评](https://vpspo.net/airports/94e072c94f46a27ea17ac990e07b4980/latest/)
-
-
----
-
 </details>
 
 [↑ 返回目录](#快速导航)
@@ -2571,7 +2579,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-23**：同步 VPSPO 正式公开数据（47 条推荐 / 36 家实机测评 / 97 条新闻）
+- **2026-12-23**：同步 VPSPO 正式公开数据（48 条推荐 / 36 家实机测评 / 97 条新闻）
 
 </details>
 
