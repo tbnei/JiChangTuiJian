@@ -16,7 +16,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 - 🌐 **正式测评网站**：[https://vpspo.net/](https://vpspo.net/)
 - 🧭 **永久官方导航**：[https://vpspo.com/](https://vpspo.com/)
-- 📈 **公开数据统计**：共 **47** 条推荐记录（**46** 家独立机场）｜**35** 家实机测评｜**96** 条正式新闻｜**88** 篇机场介绍
+- 📈 **公开数据统计**：共 **47** 条推荐记录（**46** 家独立机场）｜**36** 家实机测评｜**96** 条正式新闻｜**88** 篇机场介绍
 - 🕒 **最后一次真实公开内容更新**：`2026-12-22`
 
 💬 **参与 VPSPO 社区建设**：[贡献指南](CONTRIBUTING.md) ｜ [✈️ 推荐/申测](https://github.com/tbnei/JiChangTuiJian/issues/new?template=01-airport-recommend.yml) ｜ [📢 机场新闻](https://github.com/tbnei/JiChangTuiJian/issues/new?template=02-airport-news.yml) ｜ [💰 价格/优惠码](https://github.com/tbnei/JiChangTuiJian/issues/new?template=03-price-coupon.yml) ｜ [🚨 异常/风险](https://github.com/tbnei/JiChangTuiJian/issues/new?template=04-airport-risk.yml) ｜ [📊 测评纠错](https://github.com/tbnei/JiChangTuiJian/issues/new?template=05-review-feedback.yml) ｜ [💡 网站建议](https://github.com/tbnei/JiChangTuiJian/issues/new?template=06-site-suggestion.yml)
@@ -155,6 +155,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 机场 | 测评日期 | 核心测评摘要 | 完整报告 |
 |---|---|---|---|
+| [TianJiCloud天机云](https://to.iix.im/tj01) | 2026-12-22（首次） | Speedtest 201 / 148 Mbps；延迟 128ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 22.1s；IPPure 10% | [查看报告](https://vpspo.net/airports/94e072c94f46a27ea17ac990e07b4980/latest/) |
 | [OKyun(OK云)](https://to.iix.im/ok01) | 2026-12-21（复测） | Speedtest 194 / 290 Mbps；延迟 101ms；YouTube 3840x2160@30；ChatGPT 未完成；IPPure 46% | [查看报告](https://vpspo.net/airports/59d0216d1ac761fa58eedc0749c96ddd/latest/) |
 | [ShenXing神行加速](https://to.iix.im/sx01) | 2026-12-18（首次） | Speedtest 161 / 184 Mbps；延迟 —；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 27.3s；IPPure 6% | [查看报告](https://vpspo.net/airports/9a50508e9b71a7ed3d6a908ce130122b/latest/) |
 | [ChuiXueCloud吹雪云](https://to.iix.im/cx01) | 2026-12-17（复测） | Speedtest 未取得 / 未取得 Mbps；延迟 296ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 43.2s；IPPure 51% | [查看报告](https://vpspo.net/airports/31e2e637f01f1b465d023e476cb94c45/latest/) |
@@ -166,12 +167,12 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | [KenDeJi肯の机](https://to.iix.im/kdj01) | 2026-12-12（复测） | Speedtest 173 / 23.2 Mbps；延迟 107ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 14.7s；IPPure 77% | [查看报告](https://vpspo.net/airports/552e7d406ce6f9b58ea2a70e24c434c4/latest/) |
 | [FlyRoute航线网络](https://to.iix.im/fr01) | 2026-12-12（复测） | Speedtest 343 / 112 Mbps；延迟 64ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 12.4s；IPPure 39% | [查看报告](https://vpspo.net/airports/5aecdb4ee245677c59c0a8ec5b9c09c4/latest/) |
 | [YangFanCloud扬帆云](https://to.iix.im/yang01) | 2026-12-08（首次） | Speedtest 12.58 / 38.51 Mbps；延迟 62ms；YouTube 失败；ChatGPT 未完成；IPPure 88% | [查看报告](https://vpspo.net/airports/5b117427bbc7024c2a9a5fc922a2de0c/latest/) |
-| [SpiderVenomous毒蜘蛛](https://to.iix.im/yh01) | 2026-12-07（首次） | Speedtest 26.4 / 36.3 Mbps；延迟 131ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 36% | [查看报告](https://vpspo.net/airports/ea2f6d3d6df71371facbddedff7abae7/latest/) |
 
-<details><summary>展开更多历史实机测评（共 23 家，或查看完整 <a href="reviews.md">reviews.md</a>）</summary>
+<details><summary>展开更多历史实机测评（共 24 家，或查看完整 <a href="reviews.md">reviews.md</a>）</summary>
 
 | 机场 | 测评日期 | 核心测评摘要 | 完整报告 |
 |---|---|---|---|
+| [SpiderVenomous毒蜘蛛](https://to.iix.im/yh01) | 2026-12-07（首次） | Speedtest 26.4 / 36.3 Mbps；延迟 131ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 36% | [查看报告](https://vpspo.net/airports/ea2f6d3d6df71371facbddedff7abae7/latest/) |
 | [JFCloud疾风云](https://to.iix.im/jf01) | 2026-12-07（首次） | Speedtest 76.6 / 90.3 Mbps；延迟 63ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 89% | [查看报告](https://vpspo.net/airports/1d06a3c01f9fbc176b0873c795cfc368/latest/) |
 | [StepFly阶跃云](https://to.iix.im/sf01) | 2026-12-07（首次） | Speedtest 1.45 / 31.9 Mbps；延迟 270ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 93% | [查看报告](https://vpspo.net/airports/95d02b462c4f6c4df68a437a600eb399/latest/) |
 | [KooDog酷狗](https://to.iix.im/kg01) | 2026-12-06（首次） | Speedtest 326 / 41.6 Mbps；延迟 98ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 88% | [查看报告](https://vpspo.net/airports/5b8afac3b59d9b0671733a102ac84687/latest/) |
@@ -481,7 +482,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 仅在真实公开内容发生变化时记录更新，完整历史同步日志见 [CHANGELOG.md](CHANGELOG.md)。
 
-- `2026-12-22`：同步 VPSPO 正式公开数据（47 条推荐 / 35 家实机测评 / 96 条新闻 / 88 篇介绍）。
+- `2026-12-22`：同步 VPSPO 正式公开数据（47 条推荐 / 36 家实机测评 / 96 条新闻 / 88 篇介绍）。
 
 [↑ 返回目录](#快速导航)
 

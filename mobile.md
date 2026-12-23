@@ -8,7 +8,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-47 条推荐 · 46 家机场 · 35 家实机测评 · 96 条新闻  
+47 条推荐 · 46 家机场 · 36 家实机测评 · 96 条新闻  
 🕒 公开内容更新：`2026-12-22`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -656,6 +656,13 @@ GFW持续干扰，会标记用户的出口国内 IP 进行反向墙，造成服�
 
 ## 📊 最新机场实机测评
 
+**[TianJiCloud天机云](https://to.iix.im/tj01)**  
+2026-12-22 · 首次  
+Speedtest 201 / 148 Mbps；延迟 128ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 22.1s；IPPure 10%  
+[实机测评](https://vpspo.net/airports/94e072c94f46a27ea17ac990e07b4980/latest/) · [历史测评](https://vpspo.net/airports/94e072c94f46a27ea17ac990e07b4980/history/)
+
+---
+
 **[OKyun(OK云)](https://to.iix.im/ok01)**  
 2026-12-21 · 复测  
 Speedtest 194 / 290 Mbps；延迟 101ms；YouTube 3840x2160@30；ChatGPT 未完成；IPPure 46%  
@@ -733,14 +740,14 @@ Speedtest 12.58 / 38.51 Mbps；延迟 62ms；YouTube 失败；ChatGPT 未完成�
 
 ---
 
+<details><summary>更多历史实机测评（24 家）</summary>
+
 **[SpiderVenomous毒蜘蛛](https://to.iix.im/yh01)**  
 2026-12-07 · 首次  
 Speedtest 26.4 / 36.3 Mbps；延迟 131ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 36%  
 [实机测评](https://vpspo.net/airports/ea2f6d3d6df71371facbddedff7abae7/latest/) · [历史测评](https://vpspo.net/airports/ea2f6d3d6df71371facbddedff7abae7/history/)
 
 ---
-
-<details><summary>更多历史实机测评（23 家）</summary>
 
 **[JFCloud疾风云](https://to.iix.im/jf01)**  
 2026-12-07 · 首次  
@@ -2490,7 +2497,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 **[TianJiCloud天机云机场](https://vpspo.net/introductions/tianjicloud/)**  
 天机云（TIANJI CLOUD）是一家主打全球AI加速与原生住宅IP线路的网络服务商，提供日本、美国、香港等多地区节点，采用VLESS Reality、Hysteria2等协议。支持ChatGPT、Claude、Ge…  
-
+[实机测评](https://vpspo.net/airports/94e072c94f46a27ea17ac990e07b4980/latest/)
 
 
 ---
@@ -2506,7 +2513,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-22**：同步 VPSPO 正式公开数据（47 条推荐 / 35 家实机测评 / 96 条新闻）
+- **2026-12-22**：同步 VPSPO 正式公开数据（47 条推荐 / 36 家实机测评 / 96 条新闻）
 
 </details>
 

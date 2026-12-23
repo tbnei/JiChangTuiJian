@@ -1,9 +1,10 @@
 # 实机测评与历史报告索引
 
-共 **35** 家已完成实机测评的机场（最新测评日期 `2026-12-21`）。返回 [README.md](README.md)。
+共 **36** 家已完成实机测评的机场（最新测评日期 `2026-12-22`）。返回 [README.md](README.md)。
 
 | 机场 | 类型 | 测评日期 | 报告数 | 核心测评摘要 | 完整报告 |
 |---|---|---|---|---|---|
+| [TianJiCloud天机云](https://to.iix.im/tj01) | 首次 | 2026-12-22 | 1 | Speedtest 201 / 148 Mbps；延迟 128ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 22.1s；IPPure 10% | [最新报告](https://vpspo.net/airports/94e072c94f46a27ea17ac990e07b4980/latest/) · [历史](https://vpspo.net/airports/94e072c94f46a27ea17ac990e07b4980/history/) |
 | [OKyun(OK云)](https://to.iix.im/ok01) | 复测 | 2026-12-21 | 2 | Speedtest 194 / 290 Mbps；延迟 101ms；YouTube 3840x2160@30；ChatGPT 未完成；IPPure 46% | [最新报告](https://vpspo.net/airports/59d0216d1ac761fa58eedc0749c96ddd/latest/) · [历史](https://vpspo.net/airports/59d0216d1ac761fa58eedc0749c96ddd/history/) |
 | [ShenXing神行加速](https://to.iix.im/sx01) | 首次 | 2026-12-18 | 1 | Speedtest 161 / 184 Mbps；延迟 —；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 27.3s；IPPure 6% | [最新报告](https://vpspo.net/airports/9a50508e9b71a7ed3d6a908ce130122b/latest/) · [历史](https://vpspo.net/airports/9a50508e9b71a7ed3d6a908ce130122b/history/) |
 | [ChuiXueCloud吹雪云](https://to.iix.im/cx01) | 复测 | 2026-12-17 | 4 | Speedtest 未取得 / 未取得 Mbps；延迟 296ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 43.2s；IPPure 51% | [最新报告](https://vpspo.net/airports/31e2e637f01f1b465d023e476cb94c45/latest/) · [历史](https://vpspo.net/airports/31e2e637f01f1b465d023e476cb94c45/history/) |
