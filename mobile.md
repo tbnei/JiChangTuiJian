@@ -8,7 +8,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-48 条推荐 · 47 家机场 · 36 家实机测评 · 99 条新闻  
+48 条推荐 · 47 家机场 · 36 家实机测评 · 104 条新闻  
 🕒 公开内容更新：`2026-12-24`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -70,6 +70,36 @@
 
 ## 📰 最新机场新闻
 
+**[EdNovas云机场](https://vpspo.net/introductions/ednovas/)** · 2026-12-24  
+[新增0.5倍率北美友好中国广播IP节点](https://vpspo.net/news/20261224-ednovas-cn-broadcast-node/)  
+新上 0.5X 🇨🇳 日志记录 中国 广播 可上谷歌 此节点为 Cloudflare 广播 IP 节点，可解锁腾讯、QQ音乐、爱奇艺等流媒体，并可访问 Google、YouTube…
+
+---
+
+**[ChuiXueCloud吹雪云机场](https://vpspo.net/introductions/chuixuecloud/)** · 2026-12-24  
+[双旦全场75折至1月3日](https://vpspo.net/news/20261224-chuixue-newyear-coupon/)  
+🎄 圣诞元旦 · 双旦狂欢 🎄 辞旧迎新，双旦限时优惠来袭！ 🎟 优惠券：元旦 活动内容：所有套餐七五折 ⏰ 活动时间： 2026/12/24 00:00 ~ 2027/01/03…
+
+---
+
+**[DoroCloud机场](https://vpspo.net/introductions/doro/)** · 2026-12-24  
+[平安夜双券：不限时88折、月付9折](https://vpspo.net/news/20261224-doro-christmas-coupons/)  
+Merry Christmas 圣诞快乐🎄 我们在平安夜为各位准备了优惠券。 Merry Christmas lifetime 用于不限时88折 Merry Christmas m…
+
+---
+
+**[HuaHai花海云机场](https://vpspo.net/introductions/huahai/)** · 2026-12-24  
+[全场75折，双旦限时至1月3日](https://vpspo.net/news/20261224-huahai-christmas-75-off/)  
+各位圣诞快乐，在下给各位发个小福利。 全场75折，仅限12.24-1.3。 优惠码：TTKX
+
+---
+
+**[GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/)** · 2026-12-24  
+[双旦套餐折扣与赠流活动至1月5日](https://vpspo.net/news/20261224-guga-double-holiday-offer/)  
+🎄 咕嘎云 2026-2027 双旦限时优惠 圣诞迎新，福利加码！感谢大家一路以来的支持与陪伴，咕嘎云双旦优惠活动正式开启！ 💰 套餐折扣 • Basic 基础套餐：9 折 • P…
+
+---
+
 **[SpiderVenomous毒蜘蛛机场](https://vpspo.net/introductions/duzhizhu/)** · 2026-12-23  
 [双旦三档优惠上线，月付9折至半年付8折](https://vpspo.net/news/20261223-duzhizhu-christmas-newyear-offers/)  
 🎄 毒蜘蛛 · 2026 圣诞狂欢 & 跨年元旦双旦特惠 🎅 叮叮当，叮叮当，铃儿响叮当～ 感谢大家一直以来的支持与陪伴！双旦狂欢现已拉开帷幕，全场套餐周期专属优惠券重磅上线，无论…
@@ -100,6 +130,8 @@
 
 ---
 
+<details><summary>更多历史新闻（94 条）</summary>
+
 **[SpiderVenomous毒蜘蛛机场](https://vpspo.net/introductions/duzhizhu/)** · 2026-12-22  
 [原官网被屏蔽，新增直连备用入口](https://vpspo.net/news/20261222-duzhizhu-backup-domain/)  
 之前的官网被墙内屏蔽了，我们做了新的备用入口在群介绍里面，不用梯子可以正常访问，以后我们会陆续更改备用域名，保障可以用国内局域网打开 最新备用入口：k9d.spiderapp.cc
@@ -129,8 +161,6 @@ NIVA 更新官网地址： niva.sh niva.lol niva.page nivagate.com
 Murss穆尔斯机场长期 9 折优惠码：Muess
 
 ---
-
-<details><summary>更多历史新闻（89 条）</summary>
 
 **[SpiderVenomous毒蜘蛛机场](https://vpspo.net/introductions/duzhizhu/)** · 2026-12-21  
 [公布全球10地区节点上游机房配置清单](https://vpspo.net/news/20261221-duzhizhu-node-providers/)  
@@ -1365,6 +1395,72 @@ Speedtest 214 / 160 Mbps；延迟 100ms；YouTube 3840x2160@30 / 3840x2160@30；
 <a id="最新优惠码动态"></a>
 
 ## 🎟️ 最新优惠码动态
+
+**[ChuiXueCloud吹雪云机场](https://to.iix.im/cx01)** · 2026-12-24  
+[双旦全场75折至1月3日](https://vpspo.net/news/20261224-chuixue-newyear-coupon/)
+
+7.5折 · 所有套餐
+
+```text
+元旦
+```
+
+🟢 剩10天
+
+---
+
+**[DoroCloud机场](https://to.iix.im/doro01)** · 2026-12-24  
+[平安夜双券：不限时88折、月付9折](https://vpspo.net/news/20261224-doro-christmas-coupons/)
+
+8.8折 · 不限时套餐
+
+```text
+Merry Christmas lifetime
+```
+
+🟢 剩6天
+
+---
+
+**[DoroCloud机场](https://to.iix.im/doro01)** · 2026-12-24  
+[平安夜双券：不限时88折、月付9折](https://vpspo.net/news/20261224-doro-christmas-coupons/)
+
+9.0折 · 月付套餐
+
+```text
+Merry Christmas month
+```
+
+🟢 剩6天
+
+---
+
+**[HuaHai花海云机场](https://to.iix.im/hh01)** · 2026-12-24  
+[全场75折，双旦限时至1月3日](https://vpspo.net/news/20261224-huahai-christmas-75-off/)
+
+7.5折 · 全场套餐
+
+```text
+TTKX
+```
+
+🟢 剩10天
+
+---
+
+**[GugaCloud咕嘎云(奈云)机场](https://to.iix.im/gu01)** · 2026-12-24  
+[双旦套餐折扣与赠流活动至1月5日](https://vpspo.net/news/20261224-guga-double-holiday-offer/)
+
+9.0折/8.0折 · Basic 9折，Pro/Max 8折，符合条件赠100/200/300 GiB
+
+```text
+无需优惠码
+```
+
+🟢 剩12天
+适用条件：新老用户每人限享一次；升级订单不参与流量赠送；权益以结算页为准
+
+---
 
 **[SpiderVenomous毒蜘蛛机场](https://to.iix.im/yh04)** · 2026-12-23  
 [双旦三档优惠上线，月付9折至半年付8折](https://vpspo.net/news/20261223-duzhizhu-christmas-newyear-offers/)
@@ -2631,7 +2727,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-24**：同步 VPSPO 正式公开数据（48 条推荐 / 36 家实机测评 / 99 条新闻）
+- **2026-12-24**：同步 VPSPO 正式公开数据（48 条推荐 / 36 家实机测评 / 104 条新闻）
 
 </details>
 
