@@ -8,7 +8,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-48 条推荐 · 47 家机场 · 36 家实机测评 · 112 条新闻  
+48 条推荐 · 47 家机场 · 36 家实机测评 · 114 条新闻  
 🕒 公开内容更新：`2026-12-25`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -70,6 +70,18 @@
 
 ## 📰 最新机场新闻
 
+**[NianYun念云机场](https://vpspo.net/introductions/nianyun/)** · 2026-12-25  
+[双旦周期8.5折、一次性9.3折至元旦](https://vpspo.net/news/20261225-nianyun-christmas-newyear-offers/)  
+🎄 念云 · 圣诞有礼，元旦同欢 🎆 叮叮当，叮叮当，圣诞的铃声已经响起，新年的钟声也即将到来！ 在 2026 年的最后一段旅程里，小念为大家准备了两份冬日限定礼物，让这份跨越岁末…
+
+---
+
+**[NIVA Network机场](https://vpspo.net/introductions/niva/)** · 2026-12-25  
+[双旦7.5折至元旦，MIO新增29名额](https://vpspo.net/news/20261225-niva-christmas-newyear-offer/)  
+圣诞 × 元旦 · 套餐 7.5 折 结算时输入 NIVA2027，立享 7.5 折。 NIVA 和 MIO 新购、续费均可用。 含一次性套餐，不含流量重置。 共 500 次，每账…
+
+---
+
 **[DengTa灯塔加速器机场](https://vpspo.net/introductions/dengta/)** · 2026-12-25  
 [圣诞跨年全场75折，优惠至1月1日](https://vpspo.net/news/20261225-dengta-christmas-newyear-offer/)  
 今晚平安夜，我们可能比你爸妈还盼着你有对象。 为了鼓励大家出门约会，今晚的约会经费，灯塔也给大家凑点。 🎁 灯塔加速器 · 圣诞 & 元旦跨年特惠 🏷 全场 75 折 🎫 优惠码：…
@@ -118,6 +130,8 @@
 
 ---
 
+<details><summary>更多历史新闻（104 条）</summary>
+
 **[ChuiXueCloud吹雪云机场](https://vpspo.net/introductions/chuixuecloud/)** · 2026-12-24  
 [双旦全场75折至1月3日](https://vpspo.net/news/20261224-chuixue-newyear-coupon/)  
 🎄 圣诞元旦 · 双旦狂欢 🎄 辞旧迎新，双旦限时优惠来袭！ 🎟 优惠券：元旦 活动内容：所有套餐七五折 ⏰ 活动时间： 2026/12/24 00:00 ~ 2027/01/03…
@@ -129,8 +143,6 @@
 Merry Christmas 圣诞快乐🎄 我们在平安夜为各位准备了优惠券。 Merry Christmas lifetime 用于不限时88折 Merry Christmas m…
 
 ---
-
-<details><summary>更多历史新闻（102 条）</summary>
 
 **[HuaHai花海云机场](https://vpspo.net/introductions/huahai/)** · 2026-12-24  
 [全场75折，双旦限时至1月3日](https://vpspo.net/news/20261224-huahai-christmas-75-off/)  
@@ -1443,6 +1455,48 @@ Speedtest 214 / 160 Mbps；延迟 100ms；YouTube 3840x2160@30 / 3840x2160@30；
 <a id="最新优惠码动态"></a>
 
 ## 🎟️ 最新优惠码动态
+
+**[NianYun念云机场](https://to.iix.im/xny01)** · 2026-12-25  
+[双旦周期8.5折、一次性9.3折至元旦](https://vpspo.net/news/20261225-nianyun-christmas-newyear-offers/)
+
+9.3折 · 一次性套餐（长情伴及专线，含重置流量）
+
+```text
+Frost2027
+```
+
+🟢 剩7天
+适用条件：限量50次，先到先得
+
+---
+
+**[NianYun念云机场](https://to.iix.im/xny01)** · 2026-12-25  
+[双旦周期8.5折、一次性9.3折至元旦](https://vpspo.net/news/20261225-nianyun-christmas-newyear-offers/)
+
+8.5折 · 普通及专线周期套餐（月付、季付）
+
+```text
+Snow2027
+```
+
+🟢 剩7天
+适用条件：不限使用次数，新购、续费均可
+
+---
+
+**[NIVA Network机场](https://to.iix.im/niva03)** · 2026-12-25  
+[双旦7.5折至元旦，MIO新增29名额](https://vpspo.net/news/20261225-niva-christmas-newyear-offer/)
+
+7.5折 · NIVA/MIO新购及续费（含一次性，不含流量重置）
+
+```text
+NIVA2027
+```
+
+🟢 剩7天
+适用条件：共500次，每账户1次，用完即止
+
+---
 
 **[DengTa灯塔加速器机场](https://to.iix.im/dt01)** · 2026-12-25  
 [圣诞跨年全场75折，优惠至1月1日](https://vpspo.net/news/20261225-dengta-christmas-newyear-offer/)
@@ -2828,7 +2882,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-25**：同步 VPSPO 正式公开数据（48 条推荐 / 36 家实机测评 / 112 条新闻）
+- **2026-12-25**：同步 VPSPO 正式公开数据（48 条推荐 / 36 家实机测评 / 114 条新闻）
 
 </details>
 
