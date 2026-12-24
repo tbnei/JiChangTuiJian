@@ -8,7 +8,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-48 条推荐 · 47 家机场 · 36 家实机测评 · 110 条新闻  
+48 条推荐 · 47 家机场 · 36 家实机测评 · 111 条新闻  
 🕒 公开内容更新：`2026-12-25`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -70,6 +70,12 @@
 
 ## 📰 最新机场新闻
 
+**[DengTa灯塔加速器机场](https://vpspo.net/introductions/dengta/)** · 2026-12-25  
+[圣诞跨年全场75折，优惠至1月1日](https://vpspo.net/news/20261225-dengta-christmas-newyear-offer/)  
+今晚平安夜，我们可能比你爸妈还盼着你有对象。 为了鼓励大家出门约会，今晚的约会经费，灯塔也给大家凑点。 🎁 灯塔加速器 · 圣诞 & 元旦跨年特惠 🏷 全场 75 折 🎫 优惠码：…
+
+---
+
 **[NIVA Network机场](https://vpspo.net/introductions/niva/)** · 2026-12-25  
 [订阅直连升级，无需代理可秒更新](https://vpspo.net/news/20261225-niva-direct-subscription-upgrade/)  
 ⚡️ NIVA 订阅直连升级 三网双程优化线路反代订阅，无需代理，直连秒更新。需前往官网重新导入。 官网暂无反代计划。 如需专属直连域名，可提交工单并提供自有服务器的临时 SSH…
@@ -124,13 +130,13 @@ Merry Christmas 圣诞快乐🎄 我们在平安夜为各位准备了优惠券�
 
 ---
 
+<details><summary>更多历史新闻（101 条）</summary>
+
 **[GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/)** · 2026-12-24  
 [双旦套餐折扣与赠流活动至1月5日](https://vpspo.net/news/20261224-guga-double-holiday-offer/)  
 🎄 咕嘎云 2026-2027 双旦限时优惠 圣诞迎新，福利加码！感谢大家一路以来的支持与陪伴，咕嘎云双旦优惠活动正式开启！ 💰 套餐折扣 • Basic 基础套餐：9 折 • P…
 
 ---
-
-<details><summary>更多历史新闻（100 条）</summary>
 
 **[SpiderVenomous毒蜘蛛机场](https://vpspo.net/introductions/duzhizhu/)** · 2026-12-23  
 [双旦三档优惠上线，月付9折至半年付8折](https://vpspo.net/news/20261223-duzhizhu-christmas-newyear-offers/)  
@@ -1431,6 +1437,19 @@ Speedtest 214 / 160 Mbps；延迟 100ms；YouTube 3840x2160@30 / 3840x2160@30；
 <a id="最新优惠码动态"></a>
 
 ## 🎟️ 最新优惠码动态
+
+**[DengTa灯塔加速器机场](https://to.iix.im/dt01)** · 2026-12-25  
+[圣诞跨年全场75折，优惠至1月1日](https://vpspo.net/news/20261225-dengta-christmas-newyear-offer/)
+
+7.5折 · 全场套餐
+
+```text
+DKSSFF7ZTUT5
+```
+
+🟢 剩8天
+
+---
 
 **[peiqianjichang赔钱机场](https://to.iix.im/pq02)** · 2026-12-24  
 [跨年全场7折，码恭喜通关2026](https://vpspo.net/news/20261224-peiqian-newyear-70-off/)
@@ -2790,7 +2809,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-25**：同步 VPSPO 正式公开数据（48 条推荐 / 36 家实机测评 / 110 条新闻）
+- **2026-12-25**：同步 VPSPO 正式公开数据（48 条推荐 / 36 家实机测评 / 111 条新闻）
 
 </details>
 
