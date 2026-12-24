@@ -6,6 +6,7 @@
 
 | 更新日期 | 机场 | 优惠码 | 优惠内容 | 有效期 |
 |---|---|---|---|---|
+| 2026-12-24 | [peiqianjichang赔钱机场](https://to.iix.im/pq02) | `恭喜通关2026` | [7.0折 全场套餐](https://vpspo.net/news/20261224-peiqian-newyear-70-off/) | 2027-01-03（🟢 剩10天） |
 | 2026-12-24 | [ChuiXueCloud吹雪云机场](https://to.iix.im/cx01) | `元旦` | [7.5折 所有套餐](https://vpspo.net/news/20261224-chuixue-newyear-coupon/) | 2027-01-03（🟢 剩10天） |
 | 2026-12-24 | [DoroCloud机场](https://to.iix.im/doro01) | `Merry Christmas lifetime` | [8.8折 不限时套餐](https://vpspo.net/news/20261224-doro-christmas-coupons/) | 2026-12-30（🟢 剩6天） |
 | 2026-12-24 | [DoroCloud机场](https://to.iix.im/doro01) | `Merry Christmas month` | [9.0折 月付套餐](https://vpspo.net/news/20261224-doro-christmas-coupons/) | 2026-12-30（🟢 剩6天） |

@@ -16,7 +16,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 - 🌐 **正式测评网站**：[https://vpspo.net/](https://vpspo.net/)
 - 🧭 **永久官方导航**：[https://vpspo.com/](https://vpspo.com/)
-- 📈 **公开数据统计**：共 **48** 条推荐记录（**47** 家独立机场）｜**36** 家实机测评｜**104** 条正式新闻｜**88** 篇机场介绍
+- 📈 **公开数据统计**：共 **48** 条推荐记录（**47** 家独立机场）｜**36** 家实机测评｜**107** 条正式新闻｜**88** 篇机场介绍
 - 🕒 **最后一次真实公开内容更新**：`2026-12-24`
 
 💬 **参与 VPSPO 社区建设**：[贡献指南](CONTRIBUTING.md) ｜ [✈️ 推荐/申测](https://github.com/tbnei/JiChangTuiJian/issues/new?template=01-airport-recommend.yml) ｜ [📢 机场新闻](https://github.com/tbnei/JiChangTuiJian/issues/new?template=02-airport-news.yml) ｜ [💰 价格/优惠码](https://github.com/tbnei/JiChangTuiJian/issues/new?template=03-price-coupon.yml) ｜ [🚨 异常/风险](https://github.com/tbnei/JiChangTuiJian/issues/new?template=04-airport-risk.yml) ｜ [📊 测评纠错](https://github.com/tbnei/JiChangTuiJian/issues/new?template=05-review-feedback.yml) ｜ [💡 网站建议](https://github.com/tbnei/JiChangTuiJian/issues/new?template=06-site-suggestion.yml)
@@ -43,6 +43,9 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-24 | [69Yun 69云机场](https://vpspo.net/introductions/69yun/) | [Emby3更新服务器，异常请重新添加账号](https://vpspo.net/news/#news-20261224-69yun-emby3-server-update)<br>温馨提示： emby3 上游更新了服务器，如果无法使用，请把账号重新添加到 Emby 软件。 |
+| 2026-12-24 | [EdNovas云机场](https://vpspo.net/introductions/ednovas/) | [新增98个国家地区5倍率广播IP节点](https://vpspo.net/news/20261224-ednovas-98-regions-nodes/)<br>新上 98 个国家和地区的节点，大部分是冷门地区，目前一共覆盖 200 多个国家和地区 需要更新订阅获取，仅限权宜/拮据及以上套餐和海外套餐有（海外套餐暂时没有塞舌尔、布基纳法索… |
+| 2026-12-24 | [peiqianjichang赔钱机场](https://vpspo.net/introductions/peiqianjichang/) | [跨年全场7折，码恭喜通关2026](https://vpspo.net/news/20261224-peiqian-newyear-70-off/)<br>【优惠活动】今年公历年也就这样要结束了，不知你这一年过得如何呢。感谢这一年有你陪伴着我们，希望我们之间的连接能够不止于网络的连接，而是在时间沉淀下变成一份持久的记忆。今年我们也同样… |
 | 2026-12-24 | [EdNovas云机场](https://vpspo.net/introductions/ednovas/) | [新增0.5倍率北美友好中国广播IP节点](https://vpspo.net/news/20261224-ednovas-cn-broadcast-node/)<br>新上 0.5X 🇨🇳 日志记录 中国 广播 可上谷歌 此节点为 Cloudflare 广播 IP 节点，可解锁腾讯、QQ音乐、爱奇艺等流媒体，并可访问 Google、YouTube… |
 | 2026-12-24 | [ChuiXueCloud吹雪云机场](https://vpspo.net/introductions/chuixuecloud/) | [双旦全场75折至1月3日](https://vpspo.net/news/20261224-chuixue-newyear-coupon/)<br>🎄 圣诞元旦 · 双旦狂欢 🎄 辞旧迎新，双旦限时优惠来袭！ 🎟 优惠券：元旦 活动内容：所有套餐七五折 ⏰ 活动时间： 2026/12/24 00:00 ~ 2027/01/03… |
 | 2026-12-24 | [DoroCloud机场](https://vpspo.net/introductions/doro/) | [平安夜双券：不限时88折、月付9折](https://vpspo.net/news/20261224-doro-christmas-coupons/)<br>Merry Christmas 圣诞快乐🎄 我们在平安夜为各位准备了优惠券。 Merry Christmas lifetime 用于不限时88折 Merry Christmas m… |
@@ -50,14 +53,14 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | 2026-12-24 | [GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/) | [双旦套餐折扣与赠流活动至1月5日](https://vpspo.net/news/20261224-guga-double-holiday-offer/)<br>🎄 咕嘎云 2026-2027 双旦限时优惠 圣诞迎新，福利加码！感谢大家一路以来的支持与陪伴，咕嘎云双旦优惠活动正式开启！ 💰 套餐折扣 • Basic 基础套餐：9 折 • P… |
 | 2026-12-23 | [SpiderVenomous毒蜘蛛机场](https://vpspo.net/introductions/duzhizhu/) | [双旦三档优惠上线，月付9折至半年付8折](https://vpspo.net/news/20261223-duzhizhu-christmas-newyear-offers/)<br>🎄 毒蜘蛛 · 2026 圣诞狂欢 & 跨年元旦双旦特惠 🎅 叮叮当，叮叮当，铃儿响叮当～ 感谢大家一直以来的支持与陪伴！双旦狂欢现已拉开帷幕，全场套餐周期专属优惠券重磅上线，无论… |
 | 2026-12-23 | [Jeeyio鸡油机场](https://vpspo.net/introductions/jeeyio/) | [节点恢复并补偿5G+1天，本周降至1倍](https://vpspo.net/news/20261223-jeeyio-nodes-restored/)<br>节点已恢复🐣 ⬜ 1.重置了流量统计 ⬜ 2.修复GM/NB入口大姨妈问题 ⬜ 3.注意检查订阅无法拉取的，需要后台或者机器人获取新的订阅地址 7*24不姨妈（更换入口，节点版本更… |
-| 2026-12-23 | [LanYun博纳斯蓝云机场](https://vpspo.net/introductions/lanyun/) | [双旦补偿：多档8折/7元券及7天礼品卡](https://vpspo.net/news/20261223-lanyun-christmas-newyear-offers/)<br>补偿发放通知｜网站通知 尊敬的用户您好！ 2026年12月6日，平台网络出现大面积攻击，造成网络波动。目前已全面升级防火墙，增加了系统稳定性。此外由于大量新用户注册使用，造成了近期… |
-| 2026-12-22 | [Taffy塔菲云机场](https://vpspo.net/introductions/taffy/) | [双诞盛典全场8折，限定套餐分批开抢](https://vpspo.net/news/20261222-taffy-christmas-newyear-sale/)<br>🎄 叮！taffy 塔菲云「双诞限定盛典」今晚 20:00 正式开启！ ✨ 活动时间：12.22 晚 — 01.01 🎟 全场 8 折优惠码：taffy双蛋盛宴（结算页可一键填入）… |
-| 2026-12-22 | [TianJiCloud天机云机场](https://vpspo.net/introductions/tianjicloud/) | [新增机场官网入口与介绍文章](https://vpspo.net/news/20261222-tianjicloud-official-directory-added/)<br>本站新增收录 TianJiCloud天机云机场官网入口及介绍文章。 官网域名：panel.tianjiyun.org 点击官网入口使用本站维护的短链。 本条为本站收录动态，日期采用… |
 
-<details><summary>展开更多历史新闻（共 94 条，或查看完整 <a href="news.md">news.md</a>）</summary>
+<details><summary>展开更多历史新闻（共 97 条，或查看完整 <a href="news.md">news.md</a>）</summary>
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-23 | [LanYun博纳斯蓝云机场](https://vpspo.net/introductions/lanyun/) | [双旦补偿：多档8折/7元券及7天礼品卡](https://vpspo.net/news/20261223-lanyun-christmas-newyear-offers/) — 补偿发放通知｜网站通知 尊敬的用户您好！ 2026年12月6日，平台网络出现大面积攻击，造成网络波动。目前已全面升级防火墙，增加了系统稳定性。此外由于大量新用户注册使用，造成了近期… |
+| 2026-12-22 | [Taffy塔菲云机场](https://vpspo.net/introductions/taffy/) | [双诞盛典全场8折，限定套餐分批开抢](https://vpspo.net/news/20261222-taffy-christmas-newyear-sale/) — 🎄 叮！taffy 塔菲云「双诞限定盛典」今晚 20:00 正式开启！ ✨ 活动时间：12.22 晚 — 01.01 🎟 全场 8 折优惠码：taffy双蛋盛宴（结算页可一键填入）… |
+| 2026-12-22 | [TianJiCloud天机云机场](https://vpspo.net/introductions/tianjicloud/) | [新增机场官网入口与介绍文章](https://vpspo.net/news/20261222-tianjicloud-official-directory-added/) — 本站新增收录 TianJiCloud天机云机场官网入口及介绍文章。 官网域名：panel.tianjiyun.org 点击官网入口使用本站维护的短链。 本条为本站收录动态，日期采用… |
 | 2026-12-22 | [SpiderVenomous毒蜘蛛机场](https://vpspo.net/introductions/duzhizhu/) | [原官网被屏蔽，新增直连备用入口](https://vpspo.net/news/20261222-duzhizhu-backup-domain/) — 之前的官网被墙内屏蔽了，我们做了新的备用入口在群介绍里面，不用梯子可以正常访问，以后我们会陆续更改备用域名，保障可以用国内局域网打开 最新备用入口：k9d.spiderapp.cc |
 | 2026-12-22 | [XingDaoMeng星岛梦机场](https://vpspo.net/introductions/xingdaomeng/) | [更新最新官网域名，保留两个有效入口](https://vpspo.net/news/20261222-xingdaomeng-official-domains-update/) — 星岛梦机场最新官网网址更新： 最新地址01：wwwshare.xingdaoaqatt.homes 最新地址02：wuyou202001.xdmvipaff.cc |
 | 2026-12-22 | [TAG专线机场](https://vpspo.net/introductions/TAG/) | [27年元旦停用1.0客户端，须升至2.0](https://vpspo.net/news/20261222-tag-client-v1-eol/) — 关于 1.0 版本客户端下线及强制更新的通知 由于 1.0 版本客户端存在部分问题，为保障用户的账户及服务稳定性，我们将于 2027 年 1 月 1 日正式开启强制更新机制，并停止… |
@@ -250,7 +253,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | [Mitce机场](https://vpspo.net/introductions/mitce/) | $0.6/月100G起 · $3/月无限流量 · 含香港家宽 | 包括常用的节点，还另外提供香港HK的家宽节点，带无限流量的套餐，有需求的可以订阅。<br>标签：周期性套餐 · 家宽 · 无限流量 | 8.0折 `3YG2TU` 🟢 剩7天 | [官网入口](https://to.iix.im/mt01) · ~~实机测评~~ · [Bot测评](https://vpspo.net/introductions/mitce/) |
 | [KittyNetwork机场](https://vpspo.net/introductions/kitty/) | 年付¥24(≈¥2/月128G) · 不限设备 · 新疆可用 | 提供中国新疆地区可用的节点，24元/1年，36元/2年。<br>标签：周期性套餐 · 新疆可用 · 不限速 · 不限设备数 | — | [官网入口](https://to.iix.im/kn01) · [实机测评](https://vpspo.net/airports/0130aa8f021620045619e9c8db2a0b9a/latest/) · [Bot测评](https://vpspo.net/introductions/kitty/) |
 | [YifenCloud一分机场](https://vpspo.net/introductions/yifen/) | ¥2/月起 · ¥6享1TB · 不限时1T仅¥19.88 | 入门性价比，便宜，对质量要求不高的可以选<br>标签：周期性套餐 | — | [官网入口](https://to.iix.im/yf01) · [实机测评](https://vpspo.net/airports/5a0c7dcb36b5362b67f6b5060962045e/latest/) · [Bot测评](https://vpspo.net/introductions/yifen/) |
-| [peiqianjichang赔钱机场](https://vpspo.net/introductions/peiqianjichang/) | ¥1.5/月起 · ¥5.99享1T · 永久1T¥18.9 | 入门性价比，便宜，对质量要求不高的可以选<br>标签：周期性套餐 | — | [官网入口](https://to.iix.im/pq02) · [实机测评](https://vpspo.net/airports/8dc71e52fc5916fe1a07d39bddab05d5/latest/) · [Bot测评](https://vpspo.net/introductions/peiqianjichang/) |
+| [peiqianjichang赔钱机场](https://vpspo.net/introductions/peiqianjichang/) | ¥1.5/月起 · ¥5.99享1T · 永久1T¥18.9 | 入门性价比，便宜，对质量要求不高的可以选<br>标签：周期性套餐 | 7.0折 `恭喜通关2026` 🟢 剩10天 | [官网入口](https://to.iix.im/pq02) · [实机测评](https://vpspo.net/airports/8dc71e52fc5916fe1a07d39bddab05d5/latest/) · [Bot测评](https://vpspo.net/introductions/peiqianjichang/) |
 
 [↑ 返回目录](#快速导航)
 
@@ -324,6 +327,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 更新日期 | 机场 | 优惠码 | 优惠内容 | 有效期 |
 |---|---|---|---|---|
+| 2026-12-24 | [peiqianjichang赔钱机场](https://to.iix.im/pq02) | `恭喜通关2026` | [7.0折 全场套餐](https://vpspo.net/news/20261224-peiqian-newyear-70-off/) | 2027-01-03（🟢 剩10天） |
 | 2026-12-24 | [ChuiXueCloud吹雪云机场](https://to.iix.im/cx01) | `元旦` | [7.5折 所有套餐](https://vpspo.net/news/20261224-chuixue-newyear-coupon/) | 2027-01-03（🟢 剩10天） |
 | 2026-12-24 | [DoroCloud机场](https://to.iix.im/doro01) | `Merry Christmas lifetime` | [8.8折 不限时套餐](https://vpspo.net/news/20261224-doro-christmas-coupons/) | 2026-12-30（🟢 剩6天） |
 | 2026-12-24 | [DoroCloud机场](https://to.iix.im/doro01) | `Merry Christmas month` | [9.0折 月付套餐](https://vpspo.net/news/20261224-doro-christmas-coupons/) | 2026-12-30（🟢 剩6天） |
@@ -503,7 +507,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 仅在真实公开内容发生变化时记录更新，完整历史同步日志见 [CHANGELOG.md](CHANGELOG.md)。
 
-- `2026-12-24`：同步 VPSPO 正式公开数据（48 条推荐 / 36 家实机测评 / 104 条新闻 / 88 篇介绍）。
+- `2026-12-24`：同步 VPSPO 正式公开数据（48 条推荐 / 36 家实机测评 / 107 条新闻 / 88 篇介绍）。
 
 [↑ 返回目录](#快速导航)
 

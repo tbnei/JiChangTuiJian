@@ -1,9 +1,12 @@
 # 机场新闻完整历史索引
 
-共 **104** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
+共 **107** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-24 | [69Yun 69云机场](https://vpspo.net/introductions/69yun/) | [Emby3更新服务器，异常请重新添加账号](https://vpspo.net/news/#news-20261224-69yun-emby3-server-update)<br>温馨提示： emby3 上游更新了服务器，如果无法使用，请把账号重新添加到 Emby 软件。 |
+| 2026-12-24 | [EdNovas云机场](https://vpspo.net/introductions/ednovas/) | [新增98个国家地区5倍率广播IP节点](https://vpspo.net/news/20261224-ednovas-98-regions-nodes/)<br>新上 98 个国家和地区的节点，大部分是冷门地区，目前一共覆盖 200 多个国家和地区 需要更新订阅获取，仅限权宜/拮据及以上套餐和海外套餐有（海外套餐暂时没有塞舌尔、布基纳法索… |
+| 2026-12-24 | [peiqianjichang赔钱机场](https://vpspo.net/introductions/peiqianjichang/) | [跨年全场7折，码恭喜通关2026](https://vpspo.net/news/20261224-peiqian-newyear-70-off/)<br>【优惠活动】今年公历年也就这样要结束了，不知你这一年过得如何呢。感谢这一年有你陪伴着我们，希望我们之间的连接能够不止于网络的连接，而是在时间沉淀下变成一份持久的记忆。今年我们也同样… |
 | 2026-12-24 | [EdNovas云机场](https://vpspo.net/introductions/ednovas/) | [新增0.5倍率北美友好中国广播IP节点](https://vpspo.net/news/20261224-ednovas-cn-broadcast-node/)<br>新上 0.5X 🇨🇳 日志记录 中国 广播 可上谷歌 此节点为 Cloudflare 广播 IP 节点，可解锁腾讯、QQ音乐、爱奇艺等流媒体，并可访问 Google、YouTube… |
 | 2026-12-24 | [ChuiXueCloud吹雪云机场](https://vpspo.net/introductions/chuixuecloud/) | [双旦全场75折至1月3日](https://vpspo.net/news/20261224-chuixue-newyear-coupon/)<br>🎄 圣诞元旦 · 双旦狂欢 🎄 辞旧迎新，双旦限时优惠来袭！ 🎟 优惠券：元旦 活动内容：所有套餐七五折 ⏰ 活动时间： 2026/12/24 00:00 ~ 2027/01/03… |
 | 2026-12-24 | [DoroCloud机场](https://vpspo.net/introductions/doro/) | [平安夜双券：不限时88折、月付9折](https://vpspo.net/news/20261224-doro-christmas-coupons/)<br>Merry Christmas 圣诞快乐🎄 我们在平安夜为各位准备了优惠券。 Merry Christmas lifetime 用于不限时88折 Merry Christmas m… |

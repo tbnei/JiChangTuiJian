@@ -8,7 +8,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-48 条推荐 · 47 家机场 · 36 家实机测评 · 104 条新闻  
+48 条推荐 · 47 家机场 · 36 家实机测评 · 107 条新闻  
 🕒 公开内容更新：`2026-12-24`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -70,6 +70,24 @@
 
 ## 📰 最新机场新闻
 
+**[69Yun 69云机场](https://vpspo.net/introductions/69yun/)** · 2026-12-24  
+[Emby3更新服务器，异常请重新添加账号](https://vpspo.net/news/#news-20261224-69yun-emby3-server-update)  
+温馨提示： emby3 上游更新了服务器，如果无法使用，请把账号重新添加到 Emby 软件。
+
+---
+
+**[EdNovas云机场](https://vpspo.net/introductions/ednovas/)** · 2026-12-24  
+[新增98个国家地区5倍率广播IP节点](https://vpspo.net/news/20261224-ednovas-98-regions-nodes/)  
+新上 98 个国家和地区的节点，大部分是冷门地区，目前一共覆盖 200 多个国家和地区 需要更新订阅获取，仅限权宜/拮据及以上套餐和海外套餐有（海外套餐暂时没有塞舌尔、布基纳法索…
+
+---
+
+**[peiqianjichang赔钱机场](https://vpspo.net/introductions/peiqianjichang/)** · 2026-12-24  
+[跨年全场7折，码恭喜通关2026](https://vpspo.net/news/20261224-peiqian-newyear-70-off/)  
+【优惠活动】今年公历年也就这样要结束了，不知你这一年过得如何呢。感谢这一年有你陪伴着我们，希望我们之间的连接能够不止于网络的连接，而是在时间沉淀下变成一份持久的记忆。今年我们也同样…
+
+---
+
 **[EdNovas云机场](https://vpspo.net/introductions/ednovas/)** · 2026-12-24  
 [新增0.5倍率北美友好中国广播IP节点](https://vpspo.net/news/20261224-ednovas-cn-broadcast-node/)  
 新上 0.5X 🇨🇳 日志记录 中国 广播 可上谷歌 此节点为 Cloudflare 广播 IP 节点，可解锁腾讯、QQ音乐、爱奇艺等流媒体，并可访问 Google、YouTube…
@@ -112,6 +130,8 @@ Merry Christmas 圣诞快乐🎄 我们在平安夜为各位准备了优惠券�
 
 ---
 
+<details><summary>更多历史新闻（97 条）</summary>
+
 **[LanYun博纳斯蓝云机场](https://vpspo.net/introductions/lanyun/)** · 2026-12-23  
 [双旦补偿：多档8折/7元券及7天礼品卡](https://vpspo.net/news/20261223-lanyun-christmas-newyear-offers/)  
 补偿发放通知｜网站通知 尊敬的用户您好！ 2026年12月6日，平台网络出现大面积攻击，造成网络波动。目前已全面升级防火墙，增加了系统稳定性。此外由于大量新用户注册使用，造成了近期…
@@ -129,8 +149,6 @@ Merry Christmas 圣诞快乐🎄 我们在平安夜为各位准备了优惠券�
 本站新增收录 TianJiCloud天机云机场官网入口及介绍文章。 官网域名：panel.tianjiyun.org 点击官网入口使用本站维护的短链。 本条为本站收录动态，日期采用…
 
 ---
-
-<details><summary>更多历史新闻（94 条）</summary>
 
 **[SpiderVenomous毒蜘蛛机场](https://vpspo.net/introductions/duzhizhu/)** · 2026-12-22  
 [原官网被屏蔽，新增直连备用入口](https://vpspo.net/news/20261222-duzhizhu-backup-domain/)  
@@ -1395,6 +1413,19 @@ Speedtest 214 / 160 Mbps；延迟 100ms；YouTube 3840x2160@30 / 3840x2160@30；
 <a id="最新优惠码动态"></a>
 
 ## 🎟️ 最新优惠码动态
+
+**[peiqianjichang赔钱机场](https://to.iix.im/pq02)** · 2026-12-24  
+[跨年全场7折，码恭喜通关2026](https://vpspo.net/news/20261224-peiqian-newyear-70-off/)
+
+7.0折 · 全场套餐
+
+```text
+恭喜通关2026
+```
+
+🟢 剩10天
+
+---
 
 **[ChuiXueCloud吹雪云机场](https://to.iix.im/cx01)** · 2026-12-24  
 [双旦全场75折至1月3日](https://vpspo.net/news/20261224-chuixue-newyear-coupon/)
@@ -2727,7 +2758,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-24**：同步 VPSPO 正式公开数据（48 条推荐 / 36 家实机测评 / 104 条新闻）
+- **2026-12-24**：同步 VPSPO 正式公开数据（48 条推荐 / 36 家实机测评 / 107 条新闻）
 
 </details>
 
