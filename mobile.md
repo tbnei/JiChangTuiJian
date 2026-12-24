@@ -8,7 +8,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-48 条推荐 · 47 家机场 · 36 家实机测评 · 111 条新闻  
+48 条推荐 · 47 家机场 · 36 家实机测评 · 112 条新闻  
 🕒 公开内容更新：`2026-12-25`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -88,6 +88,12 @@
 
 ---
 
+**[YifenCloud一分机场](https://vpspo.net/introductions/yifen/)** · 2026-12-24  
+[圣诞元旦全场8折，活动至1月5日](https://vpspo.net/news/20261224-yifen-newyear-welfare/)  
+🥳活动来啦！！！🥳 🙂 Merry Christmas & Happy New Year! & 8折🙂 🎉 优惠券（点击即可复制） ☝️☝️☝️ New Year's Day We…
+
+---
+
 **[69Yun 69云机场](https://vpspo.net/introductions/69yun/)** · 2026-12-24  
 [Emby3更新服务器，异常请重新添加账号](https://vpspo.net/news/#news-20261224-69yun-emby3-server-update)  
 温馨提示： emby3 上游更新了服务器，如果无法使用，请把账号重新添加到 Emby 软件。
@@ -124,13 +130,13 @@ Merry Christmas 圣诞快乐🎄 我们在平安夜为各位准备了优惠券�
 
 ---
 
+<details><summary>更多历史新闻（102 条）</summary>
+
 **[HuaHai花海云机场](https://vpspo.net/introductions/huahai/)** · 2026-12-24  
 [全场75折，双旦限时至1月3日](https://vpspo.net/news/20261224-huahai-christmas-75-off/)  
 各位圣诞快乐，在下给各位发个小福利。 全场75折，仅限12.24-1.3。 优惠码：TTKX
 
 ---
-
-<details><summary>更多历史新闻（101 条）</summary>
 
 **[GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/)** · 2026-12-24  
 [双旦套餐折扣与赠流活动至1月5日](https://vpspo.net/news/20261224-guga-double-holiday-offer/)  
@@ -1448,6 +1454,19 @@ DKSSFF7ZTUT5
 ```
 
 🟢 剩8天
+
+---
+
+**[YifenCloud一分机场](https://to.iix.im/yf01)** · 2026-12-24  
+[圣诞元旦全场8折，活动至1月5日](https://vpspo.net/news/20261224-yifen-newyear-welfare/)
+
+8.0折 · 全场套餐
+
+```text
+New Year's Day Welfare Shopping
+```
+
+🟢 剩12天
 
 ---
 
@@ -2809,7 +2828,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-25**：同步 VPSPO 正式公开数据（48 条推荐 / 36 家实机测评 / 111 条新闻）
+- **2026-12-25**：同步 VPSPO 正式公开数据（48 条推荐 / 36 家实机测评 / 112 条新闻）
 
 </details>
 
