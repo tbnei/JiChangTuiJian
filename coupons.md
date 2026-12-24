@@ -40,6 +40,7 @@
 | 2026-12-07 | [YangFanCloud扬帆云机场](https://to.iix.im/yang01) | `halfyear9` | [9.0折 半年付](https://vpspo.net/news/20261207-yangfancloud-double-twelve-offers/) | 2026-12-31（🟢 剩7天） |
 | 2026-12-07 | [YangFanCloud扬帆云机场](https://to.iix.im/yang01) | `yf5169` | [6.9折 年付](https://vpspo.net/news/20261207-yangfancloud-double-twelve-offers/) | 2026-12-31（🟢 剩7天） |
 | 2026-12-07 | [YangFanCloud扬帆云机场](https://to.iix.im/yang01) | `yf5165` | [6.5折 两年付](https://vpspo.net/news/20261207-yangfancloud-double-twelve-offers/) | 2026-12-31（🟢 剩7天） |
+| 2026-12-01 | [YtooVPN歪兔专线机场](https://to.iix.im/yt01) | `AQV747` | [8.5折 全场套餐（Air / Team 除外）](https://vpspo.net/news/20261201-ytoo-winter-solstice-aqv747/) | 2026-12-31（🟢 剩7天） |
 | 2026-12-01 | [FlowerCloud花云机场](https://to.iix.im/fc01) | `M7VL8SAK5R` | [8.0折 全场套餐（Air、企业套餐除外）](https://vpspo.net/news/20261201-flowercloud-christmas-offer/) | 2026-12-31（🟢 剩7天） |
 
 ## 历史已过期优惠码

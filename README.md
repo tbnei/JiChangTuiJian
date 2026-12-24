@@ -16,7 +16,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 - 🌐 **正式测评网站**：[https://vpspo.net/](https://vpspo.net/)
 - 🧭 **永久官方导航**：[https://vpspo.com/](https://vpspo.com/)
-- 📈 **公开数据统计**：共 **48** 条推荐记录（**47** 家独立机场）｜**36** 家实机测评｜**107** 条正式新闻｜**88** 篇机场介绍
+- 📈 **公开数据统计**：共 **48** 条推荐记录（**47** 家独立机场）｜**36** 家实机测评｜**108** 条正式新闻｜**88** 篇机场介绍
 - 🕒 **最后一次真实公开内容更新**：`2026-12-24`
 
 💬 **参与 VPSPO 社区建设**：[贡献指南](CONTRIBUTING.md) ｜ [✈️ 推荐/申测](https://github.com/tbnei/JiChangTuiJian/issues/new?template=01-airport-recommend.yml) ｜ [📢 机场新闻](https://github.com/tbnei/JiChangTuiJian/issues/new?template=02-airport-news.yml) ｜ [💰 价格/优惠码](https://github.com/tbnei/JiChangTuiJian/issues/new?template=03-price-coupon.yml) ｜ [🚨 异常/风险](https://github.com/tbnei/JiChangTuiJian/issues/new?template=04-airport-risk.yml) ｜ [📊 测评纠错](https://github.com/tbnei/JiChangTuiJian/issues/new?template=05-review-feedback.yml) ｜ [💡 网站建议](https://github.com/tbnei/JiChangTuiJian/issues/new?template=06-site-suggestion.yml)
@@ -54,7 +54,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | 2026-12-23 | [SpiderVenomous毒蜘蛛机场](https://vpspo.net/introductions/duzhizhu/) | [双旦三档优惠上线，月付9折至半年付8折](https://vpspo.net/news/20261223-duzhizhu-christmas-newyear-offers/)<br>🎄 毒蜘蛛 · 2026 圣诞狂欢 & 跨年元旦双旦特惠 🎅 叮叮当，叮叮当，铃儿响叮当～ 感谢大家一直以来的支持与陪伴！双旦狂欢现已拉开帷幕，全场套餐周期专属优惠券重磅上线，无论… |
 | 2026-12-23 | [Jeeyio鸡油机场](https://vpspo.net/introductions/jeeyio/) | [节点恢复并补偿5G+1天，本周降至1倍](https://vpspo.net/news/20261223-jeeyio-nodes-restored/)<br>节点已恢复🐣 ⬜ 1.重置了流量统计 ⬜ 2.修复GM/NB入口大姨妈问题 ⬜ 3.注意检查订阅无法拉取的，需要后台或者机器人获取新的订阅地址 7*24不姨妈（更换入口，节点版本更… |
 
-<details><summary>展开更多历史新闻（共 97 条，或查看完整 <a href="news.md">news.md</a>）</summary>
+<details><summary>展开更多历史新闻（共 98 条，或查看完整 <a href="news.md">news.md</a>）</summary>
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
@@ -142,6 +142,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | 2026-12-02 | [LiuLianCloud榴莲云机场](https://vpspo.net/introductions/liulian/) | [新用户注册后联系客服领取专属客户端配置](https://vpspo.net/news/20261202-liulian-new-user-guide/) — /SetWelcome 👋 欢迎来到 榴莲云 官方交流群！ 🍈 节点特色： • 高速专线接入，超低延迟与稳定保障 • 原生解锁各大主流流媒体：Netflix、Disney+、You… |
 | 2026-12-02 | [GouGouCloud狗狗加速机场](https://vpspo.net/introductions/gougou/) | [推荐使用德国16、英国17及法国23节点](https://vpspo.net/news/#news-20261202-gougou-europe-nodes) — 16德国/17英国/23法国 这几个欧洲节点网络质量非常优秀，欢迎大家使用。 狗狗加速 |
 | 2026-12-02 | [Taffy塔菲云机场](https://vpspo.net/introductions/taffy/) | [台湾实验节点恢复上架，多地扩容优化线路](https://vpspo.net/news/20261202-taffy-network-optimization/) — 已恢复上架实验性TW🇹🇼 已对🇺🇸Dmit美区增设多台机器应对负载，带宽最低冗余20gbps。 已对🇩🇪Gomami德区增设一台，带宽冗余10gbps。 已对🇭🇰HK港区做出必要改… |
+| 2026-12-01 | [YtooVPN歪兔专线机场](https://vpspo.net/introductions/ytoo/) | [冬至礼遇8.5折至12月底](https://vpspo.net/news/20261201-ytoo-winter-solstice-aqv747/) — YtooVPN歪兔优惠码放送 冬至礼遇：AQV747 2026年12月1日 00:00 开始至 2026年12月31日 23:59 结束 全场 8.5 折，不包括 Air / Te… |
 | 2026-12-01 | [9527机场](https://vpspo.net/introductions/9527/) | [邀12位付费用户送50G季付套餐，可叠加](https://vpspo.net/news/20261201-9527-invitation-rewards/) — 🎁 9527VPN 邀请好友奖励活动 邀请好友，付费订阅，免费领取流量套餐！邀请越多，奖励越多！ 🎉 邀请奖励规则 邀请 12 人：奖励 50G 季付套餐 × 1 邀请 24 人：… |
 | 2026-12-01 | [FlowerCloud花云机场](https://vpspo.net/introductions/FlowerCloud/) | [圣诞八折至月底，Air及企业套餐不参与](https://vpspo.net/news/20261201-flowercloud-christmas-offer/) — 【圣诞优惠码】 M7VL8SAK5R 2026年 12月1日 0:00 开始到 12月31日 23:59 全场 8 折，不包括 Air / 企业套餐，花云官方。 |
 | 2026-12-01 | [SpiderVenomous毒蜘蛛机场](https://vpspo.net/introductions/duzhizhu/) | [高频巡检开启，每日12点与19点全线维护](https://vpspo.net/news/#news-20261201-duzhizhu-maintenance-upgrade) — 📢 节点日常维护机制升级 为保障所有节点持续稳定运行，我们现已开启高频巡检模式，每天中午 12:00 和晚上 19:00 各进行一次全线例行维护。 毒蜘蛛官方 |
@@ -231,7 +232,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | [GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/) | 年付¥168(约¥14/月168G) · 不限速 · 不限时 | 自有机房，部分专线，cn2、cug和cmi的线路，50+节点，年付可做到14元/月<br>标签：周期性套餐 · 不限时套餐 · 专线 | — | [官网入口](https://to.iix.im/gu01) · [实机测评](https://vpspo.net/airports/26ca312dccd9826992d1587d366a84f4/latest/) · [Bot测评](https://vpspo.net/introductions/guga/) |
 | [XSUS十八线小机场](https://vpspo.net/introductions/xsus/) | ¥12/月168G起 · IEPL¥52/季 · 不限时 | 老牌机场，稳定性很好，什么套餐都有，推荐不想折腾的用户<br>标签：周期性套餐 · 不限时套餐 · 专线 | — | [官网入口](https://to.iix.im/xsus02) · [实机测评](https://vpspo.net/airports/074a1e8a5dbfa0b0c1e758a82d7f3247/latest/) · [Bot测评](https://vpspo.net/introductions/xsus/) |
 | [CTC机场](https://vpspo.net/introductions/ctc/) | ¥10/月100G起 · 半年付¥35起 · 三网优化专线 | 老牌机场了，有专线，缺点贵<br>标签：周期性套餐 · 专线 | — | [官网入口](https://to.iix.im/ctc03) · ~~实机测评~~ · [Bot测评](https://vpspo.net/introductions/ctc/) |
-| [YtooVPN歪兔专线机场](https://vpspo.net/introductions/ytoo/) | 年付¥98起 · 月付¥36/200G · 千兆IEPL专线 | 老牌机场很火，不好用能退款，应该都听说过，可以试试<br>标签：周期性套餐 · 不限时套餐 · 专线 | — | [官网入口](https://to.iix.im/yt01) · [实机测评](https://vpspo.net/airports/b89d69be5f7236b78267bd545e398c6f/latest/) · [Bot测评](https://vpspo.net/introductions/ytoo/) |
+| [YtooVPN歪兔专线机场](https://vpspo.net/introductions/ytoo/) | 年付¥98起 · 月付¥36/200G · 千兆IEPL专线 | 老牌机场很火，不好用能退款，应该都听说过，可以试试<br>标签：周期性套餐 · 不限时套餐 · 专线 | 8.5折 `AQV747` 🟢 剩7天 | [官网入口](https://to.iix.im/yt01) · [实机测评](https://vpspo.net/airports/b89d69be5f7236b78267bd545e398c6f/latest/) · [Bot测评](https://vpspo.net/introductions/ytoo/) |
 | [SSRdog机场](https://vpspo.net/introductions/ssrdog/) | ¥105/季150G起 · 年付¥368起 · IEPL专线 | 老牌机场了，有专线，缺点贵<br>标签：周期性套餐 · 专线 | — | [官网入口](https://to.iix.im/dog01) · ~~实机测评~~ · [Bot测评](https://vpspo.net/introductions/ssrdog/) |
 | [mcwy rancho牧场物语机场](https://vpspo.net/introductions/mcwy/) | ¥144/季起 · 月¥68/300G · 家宽+Emby | 老牌机场了，有专线，有家宽，缺点贵，比较稳定<br>标签：周期性套餐 · 家宽 · 专线 | — | [官网入口](https://to.iix.im/mcwy04) · ~~实机测评~~ · [Bot测评](https://vpspo.net/introductions/mcwy/) |
 
@@ -361,6 +362,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | 2026-12-07 | [YangFanCloud扬帆云机场](https://to.iix.im/yang01) | `halfyear9` | [9.0折 半年付](https://vpspo.net/news/20261207-yangfancloud-double-twelve-offers/) | 2026-12-31（🟢 剩7天） |
 | 2026-12-07 | [YangFanCloud扬帆云机场](https://to.iix.im/yang01) | `yf5169` | [6.9折 年付](https://vpspo.net/news/20261207-yangfancloud-double-twelve-offers/) | 2026-12-31（🟢 剩7天） |
 | 2026-12-07 | [YangFanCloud扬帆云机场](https://to.iix.im/yang01) | `yf5165` | [6.5折 两年付](https://vpspo.net/news/20261207-yangfancloud-double-twelve-offers/) | 2026-12-31（🟢 剩7天） |
+| 2026-12-01 | [YtooVPN歪兔专线机场](https://to.iix.im/yt01) | `AQV747` | [8.5折 全场套餐（Air / Team 除外）](https://vpspo.net/news/20261201-ytoo-winter-solstice-aqv747/) | 2026-12-31（🟢 剩7天） |
 | 2026-12-01 | [FlowerCloud花云机场](https://to.iix.im/fc01) | `M7VL8SAK5R` | [8.0折 全场套餐（Air、企业套餐除外）](https://vpspo.net/news/20261201-flowercloud-christmas-offer/) | 2026-12-31（🟢 剩7天） |
 
 <details><summary>展开历史优惠码记录（已过期 10 条，完整记录见 <a href="coupons.md">coupons.md</a>）</summary>
@@ -507,7 +509,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 仅在真实公开内容发生变化时记录更新，完整历史同步日志见 [CHANGELOG.md](CHANGELOG.md)。
 
-- `2026-12-24`：同步 VPSPO 正式公开数据（48 条推荐 / 36 家实机测评 / 107 条新闻 / 88 篇介绍）。
+- `2026-12-24`：同步 VPSPO 正式公开数据（48 条推荐 / 36 家实机测评 / 108 条新闻 / 88 篇介绍）。
 
 [↑ 返回目录](#快速导航)
 

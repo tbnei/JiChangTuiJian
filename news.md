@@ -1,6 +1,6 @@
 # 机场新闻完整历史索引
 
-共 **107** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
+共 **108** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
@@ -98,6 +98,7 @@
 | 2026-12-02 | [LiuLianCloud榴莲云机场](https://vpspo.net/introductions/liulian/) | [新用户注册后联系客服领取专属客户端配置](https://vpspo.net/news/20261202-liulian-new-user-guide/)<br>/SetWelcome 👋 欢迎来到 榴莲云 官方交流群！ 🍈 节点特色： • 高速专线接入，超低延迟与稳定保障 • 原生解锁各大主流流媒体：Netflix、Disney+、You… |
 | 2026-12-02 | [GouGouCloud狗狗加速机场](https://vpspo.net/introductions/gougou/) | [推荐使用德国16、英国17及法国23节点](https://vpspo.net/news/#news-20261202-gougou-europe-nodes)<br>16德国/17英国/23法国 这几个欧洲节点网络质量非常优秀，欢迎大家使用。 狗狗加速 |
 | 2026-12-02 | [Taffy塔菲云机场](https://vpspo.net/introductions/taffy/) | [台湾实验节点恢复上架，多地扩容优化线路](https://vpspo.net/news/20261202-taffy-network-optimization/)<br>已恢复上架实验性TW🇹🇼 已对🇺🇸Dmit美区增设多台机器应对负载，带宽最低冗余20gbps。 已对🇩🇪Gomami德区增设一台，带宽冗余10gbps。 已对🇭🇰HK港区做出必要改… |
+| 2026-12-01 | [YtooVPN歪兔专线机场](https://vpspo.net/introductions/ytoo/) | [冬至礼遇8.5折至12月底](https://vpspo.net/news/20261201-ytoo-winter-solstice-aqv747/)<br>YtooVPN歪兔优惠码放送 冬至礼遇：AQV747 2026年12月1日 00:00 开始至 2026年12月31日 23:59 结束 全场 8.5 折，不包括 Air / Te… |
 | 2026-12-01 | [9527机场](https://vpspo.net/introductions/9527/) | [邀12位付费用户送50G季付套餐，可叠加](https://vpspo.net/news/20261201-9527-invitation-rewards/)<br>🎁 9527VPN 邀请好友奖励活动 邀请好友，付费订阅，免费领取流量套餐！邀请越多，奖励越多！ 🎉 邀请奖励规则 邀请 12 人：奖励 50G 季付套餐 × 1 邀请 24 人：… |
 | 2026-12-01 | [FlowerCloud花云机场](https://vpspo.net/introductions/FlowerCloud/) | [圣诞八折至月底，Air及企业套餐不参与](https://vpspo.net/news/20261201-flowercloud-christmas-offer/)<br>【圣诞优惠码】 M7VL8SAK5R 2026年 12月1日 0:00 开始到 12月31日 23:59 全场 8 折，不包括 Air / 企业套餐，花云官方。 |
 | 2026-12-01 | [SpiderVenomous毒蜘蛛机场](https://vpspo.net/introductions/duzhizhu/) | [高频巡检开启，每日12点与19点全线维护](https://vpspo.net/news/#news-20261201-duzhizhu-maintenance-upgrade)<br>📢 节点日常维护机制升级 为保障所有节点持续稳定运行，我们现已开启高频巡检模式，每天中午 12:00 和晚上 19:00 各进行一次全线例行维护。 毒蜘蛛官方 |

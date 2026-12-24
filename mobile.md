@@ -8,7 +8,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-48 条推荐 · 47 家机场 · 36 家实机测评 · 107 条新闻  
+48 条推荐 · 47 家机场 · 36 家实机测评 · 108 条新闻  
 🕒 公开内容更新：`2026-12-24`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -130,7 +130,7 @@ Merry Christmas 圣诞快乐🎄 我们在平安夜为各位准备了优惠券�
 
 ---
 
-<details><summary>更多历史新闻（97 条）</summary>
+<details><summary>更多历史新闻（98 条）</summary>
 
 **[LanYun博纳斯蓝云机场](https://vpspo.net/introductions/lanyun/)** · 2026-12-23  
 [双旦补偿：多档8折/7元券及7天礼品卡](https://vpspo.net/news/20261223-lanyun-christmas-newyear-offers/)  
@@ -633,6 +633,12 @@ M78星云双十二特别活动！ 一、优惠码 1. 季付 8.5 折优惠码：s
 **[Taffy塔菲云机场](https://vpspo.net/introductions/taffy/)** · 2026-12-02  
 [台湾实验节点恢复上架，多地扩容优化线路](https://vpspo.net/news/20261202-taffy-network-optimization/)  
 已恢复上架实验性TW🇹🇼 已对🇺🇸Dmit美区增设多台机器应对负载，带宽最低冗余20gbps。 已对🇩🇪Gomami德区增设一台，带宽冗余10gbps。 已对🇭🇰HK港区做出必要改…
+
+---
+
+**[YtooVPN歪兔专线机场](https://vpspo.net/introductions/ytoo/)** · 2026-12-01  
+[冬至礼遇8.5折至12月底](https://vpspo.net/news/20261201-ytoo-winter-solstice-aqv747/)  
+YtooVPN歪兔优惠码放送 冬至礼遇：AQV747 2026年12月1日 00:00 开始至 2026年12月31日 23:59 结束 全场 8.5 折，不包括 Air / Te…
 
 ---
 
@@ -1861,6 +1867,20 @@ yf5165
 
 ---
 
+**[YtooVPN歪兔专线机场](https://to.iix.im/yt01)** · 2026-12-01  
+[冬至礼遇8.5折至12月底](https://vpspo.net/news/20261201-ytoo-winter-solstice-aqv747/)
+
+8.5折 · 全场套餐（Air / Team 除外）
+
+```text
+AQV747
+```
+
+🟢 剩7天
+适用条件：Air / Team 套餐不参与
+
+---
+
 **[FlowerCloud花云机场](https://to.iix.im/fc01)** · 2026-12-01  
 [圣诞八折至月底，Air及企业套餐不参与](https://vpspo.net/news/20261201-flowercloud-christmas-offer/)
 
@@ -2758,7 +2778,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-24**：同步 VPSPO 正式公开数据（48 条推荐 / 36 家实机测评 / 107 条新闻）
+- **2026-12-24**：同步 VPSPO 正式公开数据（48 条推荐 / 36 家实机测评 / 108 条新闻）
 
 </details>
 
