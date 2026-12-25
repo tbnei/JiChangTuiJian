@@ -9,7 +9,7 @@
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
 48 条推荐 · 47 家机场 · 37 家实机测评 · 120 条新闻  
-🕒 公开内容更新：`2026-12-25`  
+🕒 公开内容更新：`2026-12-26`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
 💬 **参与 VPSPO 社区建设**：[贡献指南](CONTRIBUTING.md) ｜ [✈️ 推荐/申测](https://github.com/tbnei/JiChangTuiJian/issues/new?template=01-airport-recommend.yml) ｜ [📢 机场新闻](https://github.com/tbnei/JiChangTuiJian/issues/new?template=02-airport-news.yml) ｜ [💰 价格/优惠码](https://github.com/tbnei/JiChangTuiJian/issues/new?template=03-price-coupon.yml) ｜ [🚨 异常/风险](https://github.com/tbnei/JiChangTuiJian/issues/new?template=04-airport-risk.yml) ｜ [📊 测评纠错](https://github.com/tbnei/JiChangTuiJian/issues/new?template=05-review-feedback.yml) ｜ [💡 网站建议](https://github.com/tbnei/JiChangTuiJian/issues/new?template=06-site-suggestion.yml)
@@ -1508,7 +1508,7 @@ Speedtest 214 / 160 Mbps；延迟 100ms；YouTube 3840x2160@30 / 3840x2160@30；
 JOY10
 ```
 
-🟢 剩13天
+🟢 剩12天
 
 ---
 
@@ -1521,7 +1521,7 @@ JOY10
 元旦LXY
 ```
 
-🟢 剩8天
+🟢 剩7天
 
 ---
 
@@ -1534,7 +1534,7 @@ JOY10
 Frost2027
 ```
 
-🟢 剩7天
+🟢 剩6天
 适用条件：限量50次，先到先得
 
 ---
@@ -1548,7 +1548,7 @@ Frost2027
 Snow2027
 ```
 
-🟢 剩7天
+🟢 剩6天
 适用条件：不限使用次数，新购、续费均可
 
 ---
@@ -1562,7 +1562,7 @@ Snow2027
 NIVA2027
 ```
 
-🟢 剩7天
+🟢 剩6天
 适用条件：共500次，每账户1次，用完即止
 
 ---
@@ -1576,7 +1576,7 @@ NIVA2027
 DKSSFF7ZTUT5
 ```
 
-🟢 剩7天
+🟢 剩6天
 
 ---
 
@@ -1589,7 +1589,7 @@ DKSSFF7ZTUT5
 New Year's Day Welfare Shopping
 ```
 
-🟢 剩11天
+🟢 剩10天
 
 ---
 
@@ -1602,7 +1602,7 @@ New Year's Day Welfare Shopping
 恭喜通关2026
 ```
 
-🟢 剩9天
+🟢 剩8天
 
 ---
 
@@ -1615,7 +1615,7 @@ New Year's Day Welfare Shopping
 元旦
 ```
 
-🟢 剩9天
+🟢 剩8天
 
 ---
 
@@ -1628,7 +1628,7 @@ New Year's Day Welfare Shopping
 Merry Christmas lifetime
 ```
 
-🟢 剩5天
+🟢 剩4天
 
 ---
 
@@ -1641,7 +1641,7 @@ Merry Christmas lifetime
 Merry Christmas month
 ```
 
-🟢 剩5天
+🟢 剩4天
 
 ---
 
@@ -1654,7 +1654,7 @@ Merry Christmas month
 TTKX
 ```
 
-🟢 剩9天
+🟢 剩8天
 
 ---
 
@@ -1667,7 +1667,7 @@ TTKX
 无需优惠码
 ```
 
-🟢 剩11天
+🟢 剩10天
 适用条件：新老用户每人限享一次；升级订单不参与流量赠送；权益以结算页为准
 
 ---
@@ -1681,7 +1681,7 @@ TTKX
 55AA22
 ```
 
-🟢 剩9天
+🟢 剩8天
 适用条件：续费/新购可用
 
 ---
@@ -1695,7 +1695,7 @@ TTKX
 55YY22
 ```
 
-🟢 剩9天
+🟢 剩8天
 
 ---
 
@@ -1708,7 +1708,7 @@ TTKX
 55KK22
 ```
 
-🟢 剩9天
+🟢 剩8天
 
 ---
 
@@ -1721,7 +1721,7 @@ TTKX
 lanyun2026
 ```
 
-🟢 剩11天
+🟢 剩10天
 
 ---
 
@@ -1734,7 +1734,7 @@ lanyun2026
 lanyun777
 ```
 
-🟢 剩11天
+🟢 剩10天
 
 ---
 
@@ -1747,7 +1747,7 @@ lanyun777
 Christmas
 ```
 
-🟢 剩11天
+🟢 剩10天
 
 ---
 
@@ -1773,7 +1773,7 @@ lanyun2027
 taffy双蛋盛宴
 ```
 
-🟢 剩7天
+🟢 剩6天
 适用条件：双诞限定盛典（2026.12.22 20:00 — 2027.01.01），结算页可一键填入
 
 ---
@@ -1800,7 +1800,7 @@ Muess
 3YG2TU
 ```
 
-🟢 剩6天
+🟢 剩5天
 
 ---
 
@@ -1852,7 +1852,7 @@ Muess
 happynewyear
 ```
 
-🟢 剩10天
+🟢 剩9天
 适用条件：每用户仅限使用1次；按加拿大东部时间(UTC-5)2027年1月3日23:59折合北京时间2027年1月4日12:59
 
 ---
@@ -1918,21 +1918,7 @@ taffy不烧心
 YY90
 ```
 
-🟢 剩65天
-
----
-
-**[NianYun念云机场](https://to.iix.im/xny01)** · 2026-12-11  
-[双12月付季付8.6折至25日晚](https://vpspo.net/news/20261211-nianyun-double12-discount/)
-
-8.6折 · 小而美、恰到好、大满足、大满足Pro：月付和季付
-
-```text
-1212
-```
-
-🟢 剩0天
-适用条件：下单时填写优惠码；付款后不补优惠。公告截止表述为12月25号晚上，未提供具体时刻。
+🟢 剩64天
 
 ---
 
@@ -1945,7 +1931,7 @@ YY90
 66F88
 ```
 
-🟢 剩6天
+🟢 剩5天
 
 ---
 
@@ -1958,7 +1944,7 @@ YY90
 stepfly
 ```
 
-🟢 剩6天
+🟢 剩5天
 
 ---
 
@@ -1971,7 +1957,7 @@ stepfly
 halfyear9
 ```
 
-🟢 剩6天
+🟢 剩5天
 
 ---
 
@@ -1984,7 +1970,7 @@ halfyear9
 jf5169
 ```
 
-🟢 剩6天
+🟢 剩5天
 
 ---
 
@@ -1997,7 +1983,7 @@ jf5169
 jff5165
 ```
 
-🟢 剩6天
+🟢 剩5天
 
 ---
 
@@ -2010,7 +1996,7 @@ jff5165
 halfyear9
 ```
 
-🟢 剩6天
+🟢 剩5天
 
 ---
 
@@ -2023,7 +2009,7 @@ halfyear9
 yf5169
 ```
 
-🟢 剩6天
+🟢 剩5天
 
 ---
 
@@ -2036,7 +2022,7 @@ yf5169
 yf5165
 ```
 
-🟢 剩6天
+🟢 剩5天
 
 ---
 
@@ -2049,7 +2035,7 @@ yf5165
 AQV747
 ```
 
-🟢 剩6天
+🟢 剩5天
 适用条件：Air / Team 套餐不参与
 
 ---
@@ -2063,12 +2049,12 @@ AQV747
 M7VL8SAK5R
 ```
 
-🟢 剩6天
+🟢 剩5天
 适用条件：不包括 Air / 企业套餐；依据已收录的花云官方公告
 
 ---
 
-<details><summary>历史优惠码（已过期 10 条）</summary>
+<details><summary>历史优惠码（已过期 11 条）</summary>
 
 **[DengTa灯塔加速器机场](https://to.iix.im/dt01)** · 2026-12-11  
 [双十二四档限量优惠，最低7.5折至12日](https://vpspo.net/news/20261211-dengta-double12-offers/)
@@ -2123,6 +2109,20 @@ E364E28AMZ5D
 
 已过期（2026-12-12）
 适用条件：限量100份，用完即止，12月12日24点准时停用
+
+---
+
+**[NianYun念云机场](https://to.iix.im/xny01)** · 2026-12-11  
+[双12月付季付8.6折至25日晚](https://vpspo.net/news/20261211-nianyun-double12-discount/)
+
+8.6折 · 小而美、恰到好、大满足、大满足Pro：月付和季付
+
+```text
+1212
+```
+
+已过期（2026-12-25）
+适用条件：下单时填写优惠码；付款后不补优惠。公告截止表述为12月25号晚上，未提供具体时刻。
 
 ---
 
@@ -2954,11 +2954,11 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 ## 🗓️ 历史更新记录
 
-当前正式公开版本内容日期：`2026-12-25`。完整历史见 [CHANGELOG.md](CHANGELOG.md)。
+当前正式公开版本内容日期：`2026-12-26`。完整历史见 [CHANGELOG.md](CHANGELOG.md)。
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-25**：同步 VPSPO 正式公开数据（48 条推荐 / 37 家实机测评 / 120 条新闻）
+- **2026-12-26**：同步 VPSPO 正式公开数据（48 条推荐 / 37 家实机测评 / 120 条新闻）
 
 </details>
 
