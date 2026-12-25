@@ -8,7 +8,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-48 条推荐 · 47 家机场 · 37 家实机测评 · 119 条新闻  
+48 条推荐 · 47 家机场 · 37 家实机测评 · 120 条新闻  
 🕒 公开内容更新：`2026-12-25`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -70,6 +70,12 @@
 
 ## 📰 最新机场新闻
 
+**[CTC机场](https://vpspo.net/introductions/ctc/)** · 2026-12-25  
+[维护完成，全套餐节点协议换为AnyTLS](https://vpspo.net/news/20261225-ctc-anytls-migration/)  
+节点维护完成通知 目前所有套餐节点协议均更换为了anytls，请检查软件及软件版本是否支持，和是否在订阅链接后缀添加了&vless过滤了。
+
+---
+
 **[YifenCloud一分机场](https://vpspo.net/introductions/yifen/)** · 2026-12-25  
 [新增AWS新加坡节点，AI可用须更新订阅](https://vpspo.net/news/20261225-yifen-aws-sg-nodes/)  
 🥰节点新增公告 1、新增AWS新加坡节点 2、AWS新加坡适合联通和电信用户 3、这几个节点Gemini、Muse、GPT等AI可用 🤘注意：此次新增需要更新订阅后才会生效，请务必…
@@ -124,13 +130,13 @@
 
 ---
 
+<details><summary>更多历史新闻（110 条）</summary>
+
 **[FlowerCloud花云机场](https://vpspo.net/introductions/FlowerCloud/)** · 2026-12-25  
 [南部入口计算资源升级，凌晨多次短时中断](https://vpspo.net/news/20261225-flowercloud-south-entry-upgrade/)  
 尊敬的 FlowerCloud 用户： 我们将于北京时间 2026/12/25 01:30～2026/12/25 04:30 对南部入口进行计算资源升级，期间将会有多次 5~10…
 
 ---
-
-<details><summary>更多历史新闻（109 条）</summary>
 
 **[YifenCloud一分机场](https://vpspo.net/introductions/yifen/)** · 2026-12-24  
 [圣诞元旦全场8折，活动至1月5日](https://vpspo.net/news/20261224-yifen-newyear-welfare/)  
@@ -2952,7 +2958,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-25**：同步 VPSPO 正式公开数据（48 条推荐 / 37 家实机测评 / 119 条新闻）
+- **2026-12-25**：同步 VPSPO 正式公开数据（48 条推荐 / 37 家实机测评 / 120 条新闻）
 
 </details>
 

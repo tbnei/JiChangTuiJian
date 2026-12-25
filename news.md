@@ -1,9 +1,10 @@
 # 机场新闻完整历史索引
 
-共 **119** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
+共 **120** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-25 | [CTC机场](https://vpspo.net/introductions/ctc/) | [维护完成，全套餐节点协议换为AnyTLS](https://vpspo.net/news/20261225-ctc-anytls-migration/)<br>节点维护完成通知 目前所有套餐节点协议均更换为了anytls，请检查软件及软件版本是否支持，和是否在订阅链接后缀添加了&vless过滤了。 |
 | 2026-12-25 | [YifenCloud一分机场](https://vpspo.net/introductions/yifen/) | [新增AWS新加坡节点，AI可用须更新订阅](https://vpspo.net/news/20261225-yifen-aws-sg-nodes/)<br>🥰节点新增公告 1、新增AWS新加坡节点 2、AWS新加坡适合联通和电信用户 3、这几个节点Gemini、Muse、GPT等AI可用 🤘注意：此次新增需要更新订阅后才会生效，请务必… |
 | 2026-12-25 | [KenDeJi肯の机机场](https://vpspo.net/introductions/kendeji/) | [25日14-15点多区域底层安全维护](https://vpspo.net/news/20261225-kendeji-security-maintenance/)<br>【重要通知】底层安全维护及服务短暂中断公告 尊敬的用户： 您好！ 为保障服务的安全性与稳定性，及时消除底层虚拟化组件存在的高危安全隐患，我们的上游基础设施服务商将于今日进行紧急安全… |
 | 2026-12-25 | [QiHao七号星球机场](https://vpspo.net/introductions/qihao/) | [新增机场官网入口与介绍文章](https://vpspo.net/news/20261225-qihao-official-directory-added/)<br>本站新增收录 QiHao七号星球机场的两个官网入口及介绍文章。 最新地址：qhxq.bid 官网地址：7p-p.com 介绍文章收录了套餐信息、三网测速、AI 与流媒体解锁报告及落… |
