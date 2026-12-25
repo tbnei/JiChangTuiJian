@@ -8,7 +8,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-48 条推荐 · 47 家机场 · 36 家实机测评 · 115 条新闻  
+48 条推荐 · 47 家机场 · 37 家实机测评 · 116 条新闻  
 🕒 公开内容更新：`2026-12-25`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -70,6 +70,12 @@
 
 ## 📰 最新机场新闻
 
+**[KenDeJi肯の机机场](https://vpspo.net/introductions/kendeji/)** · 2026-12-25  
+[双节9折优惠码JOY10，至1月7日](https://vpspo.net/news/20261225-kendeji-christmas-newyear-coupon/)  
+🎄 圣诞遇元旦，双节惊喜接着来！ 把圣诞的快乐，延续到新的一年。✨ 专属优惠码 JOY10，为你的新年心愿加点福利。 🎁 结账时输入 JOY10，即可享受双节 9 折优惠。 截止日…
+
+---
+
 **[LiangXin良心云机场](https://vpspo.net/introductions/liangxin/)** · 2026-12-25  
 [元旦7折优惠及新加坡节点降至0.5x起](https://vpspo.net/news/20261225-liangxin-newyear-sg-multiplier/)  
 🎆 🎇 🎆 🎇 🎆 良心云 · 2027元旦礼遇 岁启新章，畅连世界。 值此2027年元旦来临之际，为感谢广大用户一直以来的信任与支持，良心云特别推出元旦限时优惠活动。 以诚意回馈…
@@ -124,13 +130,13 @@
 
 ---
 
+<details><summary>更多历史新闻（106 条）</summary>
+
 **[peiqianjichang赔钱机场](https://vpspo.net/introductions/peiqianjichang/)** · 2026-12-24  
 [跨年全场7折，码恭喜通关2026](https://vpspo.net/news/20261224-peiqian-newyear-70-off/)  
 【优惠活动】今年公历年也就这样要结束了，不知你这一年过得如何呢。感谢这一年有你陪伴着我们，希望我们之间的连接能够不止于网络的连接，而是在时间沉淀下变成一份持久的记忆。今年我们也同样…
 
 ---
-
-<details><summary>更多历史新闻（105 条）</summary>
 
 **[EdNovas云机场](https://vpspo.net/introductions/ednovas/)** · 2026-12-24  
 [新增0.5倍率北美友好中国广播IP节点](https://vpspo.net/news/20261224-ednovas-cn-broadcast-node/)  
@@ -770,6 +776,13 @@ GFW持续干扰，会标记用户的出口国内 IP 进行反向墙，造成服�
 
 ## 📊 最新机场实机测评
 
+**[LanYun博纳斯蓝云](https://to.iix.im/lan02)**  
+2026-12-24 · 首次  
+Speedtest 未取得 / 未取得 Mbps；延迟 102ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 12.7s；IPPure 64%  
+[实机测评](https://vpspo.net/airports/84162f17a94f21e547317cba066d8d31/latest/) · [历史测评](https://vpspo.net/airports/84162f17a94f21e547317cba066d8d31/history/)
+
+---
+
 **[TianJiCloud天机云](https://to.iix.im/tj01)**  
 2026-12-22 · 首次  
 Speedtest 201 / 148 Mbps；延迟 128ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 22.1s；IPPure 10%  
@@ -847,14 +860,14 @@ Speedtest 343 / 112 Mbps；延迟 64ms；YouTube 3840x2160@30 / 3840x2160@30；C
 
 ---
 
+<details><summary>更多历史实机测评（25 家）</summary>
+
 **[YangFanCloud扬帆云](https://to.iix.im/yang01)**  
 2026-12-08 · 首次  
 Speedtest 12.58 / 38.51 Mbps；延迟 62ms；YouTube 失败；ChatGPT 未完成；IPPure 88%  
 [实机测评](https://vpspo.net/airports/5b117427bbc7024c2a9a5fc922a2de0c/latest/) · [历史测评](https://vpspo.net/airports/5b117427bbc7024c2a9a5fc922a2de0c/history/)
 
 ---
-
-<details><summary>更多历史实机测评（24 家）</summary>
 
 **[SpiderVenomous毒蜘蛛](https://to.iix.im/yh01)**  
 2026-12-07 · 首次  
@@ -1233,7 +1246,7 @@ Speedtest 214 / 160 Mbps；延迟 100ms；YouTube 3840x2160@30 / 3840x2160@30；
 ---
 
 **LanYun博纳斯蓝云机场**  
-[官网入口](https://to.iix.im/lan01) · ~~实机测评~~ · [Bot测评](https://vpspo.net/introductions/lanyun/)  
+[官网入口](https://to.iix.im/lan01) · [实机测评](https://vpspo.net/airports/84162f17a94f21e547317cba066d8d31/latest/) · [Bot测评](https://vpspo.net/introductions/lanyun/)  
 **💰 套餐：** 年付¥168起 · ¥35/512G · 永久240G¥88  
 **📝 简介：** 优先客户端，订阅只支持小火箭，带部分家宽，以前做企业端，走金融专线，校园网友好专线机场，价格较贵  
 **🏷️ 标签：** 周期性套餐 · 家宽 · 专线
@@ -1461,6 +1474,19 @@ Speedtest 214 / 160 Mbps；延迟 100ms；YouTube 3840x2160@30 / 3840x2160@30；
 <a id="最新优惠码动态"></a>
 
 ## 🎟️ 最新优惠码动态
+
+**[KenDeJi肯の机机场](https://to.iix.im/kdj01)** · 2026-12-25  
+[双节9折优惠码JOY10，至1月7日](https://vpspo.net/news/20261225-kendeji-christmas-newyear-coupon/)
+
+9.0折 · 通用套餐
+
+```text
+JOY10
+```
+
+🟢 剩13天
+
+---
 
 **[LiangXin良心云机场](https://to.iix.im/lx01)** · 2026-12-25  
 [元旦7折优惠及新加坡节点降至0.5x起](https://vpspo.net/news/20261225-liangxin-newyear-sg-multiplier/)
@@ -2430,7 +2456,7 @@ MESL Cloud 是一家创立于2022年的网络加速服务商，主打 BGP、IPLC
 
 **[LanYun博纳斯蓝云机场](https://vpspo.net/introductions/lanyun/)**  
 LanYun博纳斯蓝云是一家网络加速服务商，主打企业级专线与多地区节点，面向跨境办公、外贸访问、影音娱乐及日常网络加速等场景。支持Windows、macOS、Android和iOS等设备，并提供专属客户端，整体定位偏向…  
-
+[实机测评](https://vpspo.net/airports/84162f17a94f21e547317cba066d8d31/latest/)
 专线系列
 
 ---
@@ -2901,7 +2927,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-25**：同步 VPSPO 正式公开数据（48 条推荐 / 36 家实机测评 / 115 条新闻）
+- **2026-12-25**：同步 VPSPO 正式公开数据（48 条推荐 / 37 家实机测评 / 116 条新闻）
 
 </details>
 

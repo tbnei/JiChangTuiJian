@@ -16,7 +16,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 - 🌐 **正式测评网站**：[https://vpspo.net/](https://vpspo.net/)
 - 🧭 **永久官方导航**：[https://vpspo.com/](https://vpspo.com/)
-- 📈 **公开数据统计**：共 **48** 条推荐记录（**47** 家独立机场）｜**36** 家实机测评｜**115** 条正式新闻｜**88** 篇机场介绍
+- 📈 **公开数据统计**：共 **48** 条推荐记录（**47** 家独立机场）｜**37** 家实机测评｜**116** 条正式新闻｜**88** 篇机场介绍
 - 🕒 **最后一次真实公开内容更新**：`2026-12-25`
 
 💬 **参与 VPSPO 社区建设**：[贡献指南](CONTRIBUTING.md) ｜ [✈️ 推荐/申测](https://github.com/tbnei/JiChangTuiJian/issues/new?template=01-airport-recommend.yml) ｜ [📢 机场新闻](https://github.com/tbnei/JiChangTuiJian/issues/new?template=02-airport-news.yml) ｜ [💰 价格/优惠码](https://github.com/tbnei/JiChangTuiJian/issues/new?template=03-price-coupon.yml) ｜ [🚨 异常/风险](https://github.com/tbnei/JiChangTuiJian/issues/new?template=04-airport-risk.yml) ｜ [📊 测评纠错](https://github.com/tbnei/JiChangTuiJian/issues/new?template=05-review-feedback.yml) ｜ [💡 网站建议](https://github.com/tbnei/JiChangTuiJian/issues/new?template=06-site-suggestion.yml)
@@ -43,6 +43,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-25 | [KenDeJi肯の机机场](https://vpspo.net/introductions/kendeji/) | [双节9折优惠码JOY10，至1月7日](https://vpspo.net/news/20261225-kendeji-christmas-newyear-coupon/)<br>🎄 圣诞遇元旦，双节惊喜接着来！ 把圣诞的快乐，延续到新的一年。✨ 专属优惠码 JOY10，为你的新年心愿加点福利。 🎁 结账时输入 JOY10，即可享受双节 9 折优惠。 截止日… |
 | 2026-12-25 | [LiangXin良心云机场](https://vpspo.net/introductions/liangxin/) | [元旦7折优惠及新加坡节点降至0.5x起](https://vpspo.net/news/20261225-liangxin-newyear-sg-multiplier/)<br>🎆 🎇 🎆 🎇 🎆 良心云 · 2027元旦礼遇 岁启新章，畅连世界。 值此2027年元旦来临之际，为感谢广大用户一直以来的信任与支持，良心云特别推出元旦限时优惠活动。 以诚意回馈… |
 | 2026-12-25 | [NianYun念云机场](https://vpspo.net/introductions/nianyun/) | [双旦周期8.5折、一次性9.3折至元旦](https://vpspo.net/news/20261225-nianyun-christmas-newyear-offers/)<br>🎄 念云 · 圣诞有礼，元旦同欢 🎆 叮叮当，叮叮当，圣诞的铃声已经响起，新年的钟声也即将到来！ 在 2026 年的最后一段旅程里，小念为大家准备了两份冬日限定礼物，让这份跨越岁末… |
 | 2026-12-25 | [NIVA Network机场](https://vpspo.net/introductions/niva/) | [双旦7.5折至元旦，MIO新增29名额](https://vpspo.net/news/20261225-niva-christmas-newyear-offer/)<br>圣诞 × 元旦 · 套餐 7.5 折 结算时输入 NIVA2027，立享 7.5 折。 NIVA 和 MIO 新购、续费均可用。 含一次性套餐，不含流量重置。 共 500 次，每账… |
@@ -52,12 +53,12 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | 2026-12-24 | [YifenCloud一分机场](https://vpspo.net/introductions/yifen/) | [圣诞元旦全场8折，活动至1月5日](https://vpspo.net/news/20261224-yifen-newyear-welfare/)<br>🥳活动来啦！！！🥳 🙂 Merry Christmas & Happy New Year! & 8折🙂 🎉 优惠券（点击即可复制） ☝️☝️☝️ New Year's Day We… |
 | 2026-12-24 | [69Yun 69云机场](https://vpspo.net/introductions/69yun/) | [Emby3更新服务器，异常请重新添加账号](https://vpspo.net/news/#news-20261224-69yun-emby3-server-update)<br>温馨提示： emby3 上游更新了服务器，如果无法使用，请把账号重新添加到 Emby 软件。 |
 | 2026-12-24 | [EdNovas云机场](https://vpspo.net/introductions/ednovas/) | [新增98个国家地区5倍率广播IP节点](https://vpspo.net/news/20261224-ednovas-98-regions-nodes/)<br>新上 98 个国家和地区的节点，大部分是冷门地区，目前一共覆盖 200 多个国家和地区 需要更新订阅获取，仅限权宜/拮据及以上套餐和海外套餐有（海外套餐暂时没有塞舌尔、布基纳法索… |
-| 2026-12-24 | [peiqianjichang赔钱机场](https://vpspo.net/introductions/peiqianjichang/) | [跨年全场7折，码恭喜通关2026](https://vpspo.net/news/20261224-peiqian-newyear-70-off/)<br>【优惠活动】今年公历年也就这样要结束了，不知你这一年过得如何呢。感谢这一年有你陪伴着我们，希望我们之间的连接能够不止于网络的连接，而是在时间沉淀下变成一份持久的记忆。今年我们也同样… |
 
-<details><summary>展开更多历史新闻（共 105 条，或查看完整 <a href="news.md">news.md</a>）</summary>
+<details><summary>展开更多历史新闻（共 106 条，或查看完整 <a href="news.md">news.md</a>）</summary>
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-24 | [peiqianjichang赔钱机场](https://vpspo.net/introductions/peiqianjichang/) | [跨年全场7折，码恭喜通关2026](https://vpspo.net/news/20261224-peiqian-newyear-70-off/) — 【优惠活动】今年公历年也就这样要结束了，不知你这一年过得如何呢。感谢这一年有你陪伴着我们，希望我们之间的连接能够不止于网络的连接，而是在时间沉淀下变成一份持久的记忆。今年我们也同样… |
 | 2026-12-24 | [EdNovas云机场](https://vpspo.net/introductions/ednovas/) | [新增0.5倍率北美友好中国广播IP节点](https://vpspo.net/news/20261224-ednovas-cn-broadcast-node/) — 新上 0.5X 🇨🇳 日志记录 中国 广播 可上谷歌 此节点为 Cloudflare 广播 IP 节点，可解锁腾讯、QQ音乐、爱奇艺等流媒体，并可访问 Google、YouTube… |
 | 2026-12-24 | [ChuiXueCloud吹雪云机场](https://vpspo.net/introductions/chuixuecloud/) | [双旦全场75折至1月3日](https://vpspo.net/news/20261224-chuixue-newyear-coupon/) — 🎄 圣诞元旦 · 双旦狂欢 🎄 辞旧迎新，双旦限时优惠来袭！ 🎟 优惠券：元旦 活动内容：所有套餐七五折 ⏰ 活动时间： 2026/12/24 00:00 ~ 2027/01/03… |
 | 2026-12-24 | [DoroCloud机场](https://vpspo.net/introductions/doro/) | [平安夜双券：不限时88折、月付9折](https://vpspo.net/news/20261224-doro-christmas-coupons/) — Merry Christmas 圣诞快乐🎄 我们在平安夜为各位准备了优惠券。 Merry Christmas lifetime 用于不限时88折 Merry Christmas m… |
@@ -174,6 +175,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 机场 | 测评日期 | 核心测评摘要 | 完整报告 |
 |---|---|---|---|
+| [LanYun博纳斯蓝云](https://to.iix.im/lan02) | 2026-12-24（首次） | Speedtest 未取得 / 未取得 Mbps；延迟 102ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 12.7s；IPPure 64% | [查看报告](https://vpspo.net/airports/84162f17a94f21e547317cba066d8d31/latest/) |
 | [TianJiCloud天机云](https://to.iix.im/tj01) | 2026-12-22（首次） | Speedtest 201 / 148 Mbps；延迟 128ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 22.1s；IPPure 10% | [查看报告](https://vpspo.net/airports/94e072c94f46a27ea17ac990e07b4980/latest/) |
 | [OKyun(OK云)](https://to.iix.im/ok01) | 2026-12-21（复测） | Speedtest 194 / 290 Mbps；延迟 101ms；YouTube 3840x2160@30；ChatGPT 未完成；IPPure 46% | [查看报告](https://vpspo.net/airports/59d0216d1ac761fa58eedc0749c96ddd/latest/) |
 | [ShenXing神行加速](https://to.iix.im/sx01) | 2026-12-18（首次） | Speedtest 161 / 184 Mbps；延迟 —；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 27.3s；IPPure 6% | [查看报告](https://vpspo.net/airports/9a50508e9b71a7ed3d6a908ce130122b/latest/) |
@@ -185,12 +187,12 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | [GugaCloud咕嘎云(奈云)](https://to.iix.im/gu01) | 2026-12-12（复测） | Speedtest 310 / 115 Mbps；延迟 102ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 10.9s；IPPure 45% | [查看报告](https://vpspo.net/airports/26ca312dccd9826992d1587d366a84f4/latest/) |
 | [KenDeJi肯の机](https://to.iix.im/kdj01) | 2026-12-12（复测） | Speedtest 173 / 23.2 Mbps；延迟 107ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 14.7s；IPPure 77% | [查看报告](https://vpspo.net/airports/552e7d406ce6f9b58ea2a70e24c434c4/latest/) |
 | [FlyRoute航线网络](https://to.iix.im/fr01) | 2026-12-12（复测） | Speedtest 343 / 112 Mbps；延迟 64ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 12.4s；IPPure 39% | [查看报告](https://vpspo.net/airports/5aecdb4ee245677c59c0a8ec5b9c09c4/latest/) |
-| [YangFanCloud扬帆云](https://to.iix.im/yang01) | 2026-12-08（首次） | Speedtest 12.58 / 38.51 Mbps；延迟 62ms；YouTube 失败；ChatGPT 未完成；IPPure 88% | [查看报告](https://vpspo.net/airports/5b117427bbc7024c2a9a5fc922a2de0c/latest/) |
 
-<details><summary>展开更多历史实机测评（共 24 家，或查看完整 <a href="reviews.md">reviews.md</a>）</summary>
+<details><summary>展开更多历史实机测评（共 25 家，或查看完整 <a href="reviews.md">reviews.md</a>）</summary>
 
 | 机场 | 测评日期 | 核心测评摘要 | 完整报告 |
 |---|---|---|---|
+| [YangFanCloud扬帆云](https://to.iix.im/yang01) | 2026-12-08（首次） | Speedtest 12.58 / 38.51 Mbps；延迟 62ms；YouTube 失败；ChatGPT 未完成；IPPure 88% | [查看报告](https://vpspo.net/airports/5b117427bbc7024c2a9a5fc922a2de0c/latest/) |
 | [SpiderVenomous毒蜘蛛](https://to.iix.im/yh01) | 2026-12-07（首次） | Speedtest 26.4 / 36.3 Mbps；延迟 131ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 36% | [查看报告](https://vpspo.net/airports/ea2f6d3d6df71371facbddedff7abae7/latest/) |
 | [JFCloud疾风云](https://to.iix.im/jf01) | 2026-12-07（首次） | Speedtest 76.6 / 90.3 Mbps；延迟 63ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 89% | [查看报告](https://vpspo.net/airports/1d06a3c01f9fbc176b0873c795cfc368/latest/) |
 | [StepFly阶跃云](https://to.iix.im/sf01) | 2026-12-07（首次） | Speedtest 1.45 / 31.9 Mbps；延迟 270ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 未完成；IPPure 93% | [查看报告](https://vpspo.net/airports/95d02b462c4f6c4df68a437a600eb399/latest/) |
@@ -276,9 +278,9 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | [bygcloud白月光专线机场](https://vpspo.net/introductions/bygcloud/) | ¥99/季100G起 · 76+国105节点 · IEPL | 用的人少，比花云便宜，老牌机场，稳定<br>标签：周期性套餐 · 专线 | — | [官网入口](https://to.iix.im/byg02) · [实机测评](https://vpspo.net/airports/51ea2a9edd5623e565e12f962b36326f/latest/) · [Bot测评](https://vpspo.net/introductions/bygcloud/) |
 | [WgetCloud专线机场](https://vpspo.net/introductions/WgetCloud/) | ¥69/月120G+起 · 原生IP全专线 · 企业级SLA | 老牌有专线的机场，缺点贵，优点稳定<br>标签：周期性套餐 · 专线 | — | [官网入口](https://to.iix.im/wc02) · ~~实机测评~~ · [Bot测评](https://vpspo.net/introductions/WgetCloud/) |
 | [TAG专线机场](https://vpspo.net/introductions/TAG/) | 年付¥162起 · 季¥185/250G · 10设备 | 有专线，有冷门节点，部分地区家宽,不喜欢花云奶昔的plan B<br>标签：周期性套餐 · 家宽 · 专线 | — | [官网入口](https://to.iix.im/tag03) · ~~实机测评~~ · [Bot测评](https://vpspo.net/introductions/TAG/) |
-| [KenDeJi肯の机机场](https://vpspo.net/introductions/kendeji/) | ¥60/2月起 · ¥40/月100G · 三网精品不限设备 | 已稳定半年的新专线机场，价格适中，真专线<br>标签：周期性套餐 · 专线 | — | [官网入口](https://to.iix.im/kdj01) · [实机测评](https://vpspo.net/airports/552e7d406ce6f9b58ea2a70e24c434c4/latest/) · [Bot测评](https://vpspo.net/introductions/kendeji/) |
+| [KenDeJi肯の机机场](https://vpspo.net/introductions/kendeji/) | ¥60/2月起 · ¥40/月100G · 三网精品不限设备 | 已稳定半年的新专线机场，价格适中，真专线<br>标签：周期性套餐 · 专线 | 9.0折 `JOY10` 🟢 剩13天 | [官网入口](https://to.iix.im/kdj01) · [实机测评](https://vpspo.net/airports/552e7d406ce6f9b58ea2a70e24c434c4/latest/) · [Bot测评](https://vpspo.net/introductions/kendeji/) |
 | [Mesl专线机场](https://vpspo.net/introductions/mesl/) | 年付¥155(约¥13/月) · 170+节点 · 含家宽 | 老牌专线机场，稳定，年付可到¥12.92/月，50G流量AI用合适<br>标签：周期性套餐 · 家宽 · 专线 | — | [官网入口](https://to.iix.im/mesl03) · [实机测评](https://vpspo.net/airports/ed5fe3b26fbeeccb22d66eb7dd3da17e/latest/) · [Bot测评](https://vpspo.net/introductions/mesl/) |
-| [LanYun博纳斯蓝云机场](https://vpspo.net/introductions/lanyun/) | 年付¥168起 · ¥35/512G · 永久240G¥88 | 优先客户端，订阅只支持小火箭，带部分家宽，以前做企业端，走金融专线，校园网友好专线机场，价格较贵<br>标签：周期性套餐 · 家宽 · 专线 | 8.0折 `Christmas` 🟢 剩11天<br>7.0元 `lanyun777` 🟢 剩11天<br>9.0折 `lanyun2026` 🟢 剩11天 | [官网入口](https://to.iix.im/lan01) · ~~实机测评~~ · [Bot测评](https://vpspo.net/introductions/lanyun/) |
+| [LanYun博纳斯蓝云机场](https://vpspo.net/introductions/lanyun/) | 年付¥168起 · ¥35/512G · 永久240G¥88 | 优先客户端，订阅只支持小火箭，带部分家宽，以前做企业端，走金融专线，校园网友好专线机场，价格较贵<br>标签：周期性套餐 · 家宽 · 专线 | 8.0折 `Christmas` 🟢 剩11天<br>7.0元 `lanyun777` 🟢 剩11天<br>9.0折 `lanyun2026` 🟢 剩11天 | [官网入口](https://to.iix.im/lan01) · [实机测评](https://vpspo.net/airports/84162f17a94f21e547317cba066d8d31/latest/) · [Bot测评](https://vpspo.net/introductions/lanyun/) |
 | [69Yun 69云机场](https://vpspo.net/introductions/69yun/) | ¥13.36/月起 · ¥19.18/400G · Emby | 老牌的专线机场，价格便宜，带多地住宅代理<br>标签：周期性套餐 · 家宽 · 专线 | — | [官网入口](https://to.iix.im/6903) · ~~实机测评~~ · [Bot测评](https://vpspo.net/introductions/69yun/) |
 | [LinkCube绿叶机场](https://vpspo.net/introductions/linkcube/) | ¥15/月100G起 · 半年¥160 · IPLC专线 | 用稍微便宜的价格，体验专线，三个套餐清晰无套路<br>标签：周期性套餐 · 家宽 · 专线 | — | [官网入口](https://to.iix.im/ly02) · ~~实机测评~~ · [Bot测评](https://vpspo.net/introductions/linkcube/) |
 | [FlowerCloud花云机场](https://vpspo.net/introductions/FlowerCloud/) | 年付¥128起 · ¥39/月150G · 0.2倍低倍率 | 老牌专线，和奶昔一样，技术强，不跑路,不差钱直接上<br>标签：周期性套餐 · 专线 | 8.0折 `M7VL8SAK5R` 🟢 剩6天 | [官网入口](https://to.iix.im/fc01) · [实机测评](https://vpspo.net/airports/5f2507c92a92ad74a3066884a9c29623/latest/) · [Bot测评](https://vpspo.net/introductions/FlowerCloud/) |
@@ -335,6 +337,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 更新日期 | 机场 | 优惠码 | 优惠内容 | 有效期 |
 |---|---|---|---|---|
+| 2026-12-25 | [KenDeJi肯の机机场](https://to.iix.im/kdj01) | `JOY10` | [9.0折 通用套餐](https://vpspo.net/news/20261225-kendeji-christmas-newyear-coupon/) | 2027-01-07（🟢 剩13天） |
 | 2026-12-25 | [LiangXin良心云机场](https://to.iix.im/lx01) | `元旦LXY` | [7.0折 以订单结算页面为准](https://vpspo.net/news/20261225-liangxin-newyear-sg-multiplier/) | 2027-01-02（🟢 剩8天） |
 | 2026-12-25 | [NianYun念云机场](https://to.iix.im/xny01) | `Frost2027` | [9.3折 一次性套餐（长情伴及专线，含重置流量）](https://vpspo.net/news/20261225-nianyun-christmas-newyear-offers/) | 2027-01-01（🟢 剩7天） |
 | 2026-12-25 | [NianYun念云机场](https://to.iix.im/xny01) | `Snow2027` | [8.5折 普通及专线周期套餐（月付、季付）](https://vpspo.net/news/20261225-nianyun-christmas-newyear-offers/) | 2027-01-01（🟢 剩7天） |
@@ -522,7 +525,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 仅在真实公开内容发生变化时记录更新，完整历史同步日志见 [CHANGELOG.md](CHANGELOG.md)。
 
-- `2026-12-25`：同步 VPSPO 正式公开数据（48 条推荐 / 36 家实机测评 / 115 条新闻 / 88 篇介绍）。
+- `2026-12-25`：同步 VPSPO 正式公开数据（48 条推荐 / 37 家实机测评 / 116 条新闻 / 88 篇介绍）。
 
 [↑ 返回目录](#快速导航)
 
