@@ -71,7 +71,7 @@
 ## 📰 最新机场新闻
 
 **[LiangXin良心云机场](https://vpspo.net/introductions/liangxin/)** · 2026-12-25  
-[元旦优惠码及新加坡节点下调至0.5x起](https://vpspo.net/news/20261225-liangxin-newyear-sg-multiplier/)  
+[元旦7折优惠及新加坡节点降至0.5x起](https://vpspo.net/news/20261225-liangxin-newyear-sg-multiplier/)  
 🎆 🎇 🎆 🎇 🎆 良心云 · 2027元旦礼遇 岁启新章，畅连世界。 值此2027年元旦来临之际，为感谢广大用户一直以来的信任与支持，良心云特别推出元旦限时优惠活动。 以诚意回馈…
 
 ---
@@ -1462,6 +1462,19 @@ Speedtest 214 / 160 Mbps；延迟 100ms；YouTube 3840x2160@30 / 3840x2160@30；
 
 ## 🎟️ 最新优惠码动态
 
+**[LiangXin良心云机场](https://to.iix.im/lx01)** · 2026-12-25  
+[元旦7折优惠及新加坡节点降至0.5x起](https://vpspo.net/news/20261225-liangxin-newyear-sg-multiplier/)
+
+7.0折 · 以订单结算页面为准
+
+```text
+元旦LXY
+```
+
+🟢 剩8天
+
+---
+
 **[NianYun念云机场](https://to.iix.im/xny01)** · 2026-12-25  
 [双旦周期8.5折、一次性9.3折至元旦](https://vpspo.net/news/20261225-nianyun-christmas-newyear-offers/)
 
@@ -2005,20 +2018,7 @@ M7VL8SAK5R
 
 ---
 
-<details><summary>历史优惠码（已过期 11 条）</summary>
-
-**[LiangXin良心云机场](https://to.iix.im/lx01)** · 2026-12-25  
-[元旦优惠码及新加坡节点下调至0.5x起](https://vpspo.net/news/20261225-liangxin-newyear-sg-multiplier/)
-
-以订单结算页面为准
-
-```text
-元旦LXY
-```
-
-已过期（2027-01-02）
-
----
+<details><summary>历史优惠码（已过期 10 条）</summary>
 
 **[DengTa灯塔加速器机场](https://to.iix.im/dt01)** · 2026-12-11  
 [双十二四档限量优惠，最低7.5折至12日](https://vpspo.net/news/20261211-dengta-double12-offers/)

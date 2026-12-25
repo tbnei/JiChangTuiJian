@@ -43,7 +43,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
-| 2026-12-25 | [LiangXin良心云机场](https://vpspo.net/introductions/liangxin/) | [元旦优惠码及新加坡节点下调至0.5x起](https://vpspo.net/news/20261225-liangxin-newyear-sg-multiplier/)<br>🎆 🎇 🎆 🎇 🎆 良心云 · 2027元旦礼遇 岁启新章，畅连世界。 值此2027年元旦来临之际，为感谢广大用户一直以来的信任与支持，良心云特别推出元旦限时优惠活动。 以诚意回馈… |
+| 2026-12-25 | [LiangXin良心云机场](https://vpspo.net/introductions/liangxin/) | [元旦7折优惠及新加坡节点降至0.5x起](https://vpspo.net/news/20261225-liangxin-newyear-sg-multiplier/)<br>🎆 🎇 🎆 🎇 🎆 良心云 · 2027元旦礼遇 岁启新章，畅连世界。 值此2027年元旦来临之际，为感谢广大用户一直以来的信任与支持，良心云特别推出元旦限时优惠活动。 以诚意回馈… |
 | 2026-12-25 | [NianYun念云机场](https://vpspo.net/introductions/nianyun/) | [双旦周期8.5折、一次性9.3折至元旦](https://vpspo.net/news/20261225-nianyun-christmas-newyear-offers/)<br>🎄 念云 · 圣诞有礼，元旦同欢 🎆 叮叮当，叮叮当，圣诞的铃声已经响起，新年的钟声也即将到来！ 在 2026 年的最后一段旅程里，小念为大家准备了两份冬日限定礼物，让这份跨越岁末… |
 | 2026-12-25 | [NIVA Network机场](https://vpspo.net/introductions/niva/) | [双旦7.5折至元旦，MIO新增29名额](https://vpspo.net/news/20261225-niva-christmas-newyear-offer/)<br>圣诞 × 元旦 · 套餐 7.5 折 结算时输入 NIVA2027，立享 7.5 折。 NIVA 和 MIO 新购、续费均可用。 含一次性套餐，不含流量重置。 共 500 次，每账… |
 | 2026-12-25 | [DengTa灯塔加速器机场](https://vpspo.net/introductions/dengta/) | [圣诞跨年全场75折，优惠至1月1日](https://vpspo.net/news/20261225-dengta-christmas-newyear-offer/)<br>今晚平安夜，我们可能比你爸妈还盼着你有对象。 为了鼓励大家出门约会，今晚的约会经费，灯塔也给大家凑点。 🎁 灯塔加速器 · 圣诞 & 元旦跨年特惠 🏷 全场 75 折 🎫 优惠码：… |
@@ -255,7 +255,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 |---|---|---|---|---|
 | [mojie魔戒机场](https://vpspo.net/introductions/mojie/) | ¥1体验2G · ¥14.9/130G永久 · 不限速人数 | 提供不限时套餐，可1元购买。备用机场之王。支持软路由Openwrt。<br>标签：不限时套餐 | — | [官网入口](https://to.iix.im/mj06) · [实机测评](https://vpspo.net/airports/0bc9372795ad89f0c74a557172699871/latest/) · [Bot测评](https://vpspo.net/introductions/mojie/) |
 | [bajie八戒机场](https://vpspo.net/introductions/bajie/) | ¥1试用全节点 · ¥12.9/月起 · 不限设备不限时 | 可1元购买，备用机场，和魔戒对标，还提供周期性套餐。<br>标签：周期性套餐 · 不限时套餐 | — | [官网入口](https://to.iix.im/bj01) · [实机测评](https://vpspo.net/airports/c8e4689b72143d624449e8b9fbeb7462/latest/) · [Bot测评](https://vpspo.net/introductions/bajie/) |
-| [LiangXin良心云机场](https://vpspo.net/introductions/liangxin/) | ¥2/月100G起 · ¥6享1TB · 永久1TB仅¥21 | 最近GFW封的厉害，他家很强，提供0.01倍长期下载专属节点<br>标签：周期性套餐 · 不限时套餐 | — | [官网入口](https://to.iix.im/lx01) · [实机测评](https://vpspo.net/airports/32e9f00b63d9c7dac42a8592fa3b6e1b/latest/) · [Bot测评](https://vpspo.net/introductions/liangxin/) |
+| [LiangXin良心云机场](https://vpspo.net/introductions/liangxin/) | ¥2/月100G起 · ¥6享1TB · 永久1TB仅¥21 | 最近GFW封的厉害，他家很强，提供0.01倍长期下载专属节点<br>标签：周期性套餐 · 不限时套餐 | 7.0折 `元旦LXY` 🟢 剩8天 | [官网入口](https://to.iix.im/lx01) · [实机测评](https://vpspo.net/airports/32e9f00b63d9c7dac42a8592fa3b6e1b/latest/) · [Bot测评](https://vpspo.net/introductions/liangxin/) |
 | [ChuiXueCloud吹雪云机场](https://vpspo.net/introductions/chuixuecloud/) | ¥2/月起 · ¥6享1TB · 永久888G仅¥18.8 | 良心云的竞争对手，主打便宜大碗，月付不怕跑路<br>标签：周期性套餐 · 不限时套餐 | 7.5折 `元旦` 🟢 剩9天 | [官网入口](https://to.iix.im/cx01) · [实机测评](https://vpspo.net/airports/31e2e637f01f1b465d023e476cb94c45/latest/) · [Bot测评](https://vpspo.net/introductions/chuixuecloud/) |
 | [StepFly阶跃云机场](https://vpspo.net/introductions/stepfly/) | ¥2.88/月起 · ¥5.88享1TB · 2G带宽含家宽 | 多个国家的住宅代理，贵套餐有专线，可根据需要自己设置转发，5.8元/月/1T。<br>标签：周期性套餐 · 家宽 | 7.0折 `stepfly` 🟢 剩6天 | [官网入口](https://to.iix.im/sf01) · [实机测评](https://vpspo.net/airports/95d02b462c4f6c4df68a437a600eb399/latest/) · [Bot测评](https://vpspo.net/introductions/stepfly/) |
 | [Mitce机场](https://vpspo.net/introductions/mitce/) | $0.6/月100G起 · $3/月无限流量 · 含香港家宽 | 包括常用的节点，还另外提供香港HK的家宽节点，带无限流量的套餐，有需求的可以订阅。<br>标签：周期性套餐 · 家宽 · 无限流量 | 8.0折 `3YG2TU` 🟢 剩6天 | [官网入口](https://to.iix.im/mt01) · ~~实机测评~~ · [Bot测评](https://vpspo.net/introductions/mitce/) |
@@ -335,6 +335,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 更新日期 | 机场 | 优惠码 | 优惠内容 | 有效期 |
 |---|---|---|---|---|
+| 2026-12-25 | [LiangXin良心云机场](https://to.iix.im/lx01) | `元旦LXY` | [7.0折 以订单结算页面为准](https://vpspo.net/news/20261225-liangxin-newyear-sg-multiplier/) | 2027-01-02（🟢 剩8天） |
 | 2026-12-25 | [NianYun念云机场](https://to.iix.im/xny01) | `Frost2027` | [9.3折 一次性套餐（长情伴及专线，含重置流量）](https://vpspo.net/news/20261225-nianyun-christmas-newyear-offers/) | 2027-01-01（🟢 剩7天） |
 | 2026-12-25 | [NianYun念云机场](https://to.iix.im/xny01) | `Snow2027` | [8.5折 普通及专线周期套餐（月付、季付）](https://vpspo.net/news/20261225-nianyun-christmas-newyear-offers/) | 2027-01-01（🟢 剩7天） |
 | 2026-12-25 | [NIVA Network机场](https://to.iix.im/niva03) | `NIVA2027` | [7.5折 NIVA/MIO新购及续费（含一次性，不含流量重置）](https://vpspo.net/news/20261225-niva-christmas-newyear-offer/) | 2027-01-01（🟢 剩7天） |
@@ -377,11 +378,10 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | 2026-12-01 | [YtooVPN歪兔专线机场](https://to.iix.im/yt01) | `AQV747` | [8.5折 全场套餐（Air / Team 除外）](https://vpspo.net/news/20261201-ytoo-winter-solstice-aqv747/) | 2026-12-31（🟢 剩6天） |
 | 2026-12-01 | [FlowerCloud花云机场](https://to.iix.im/fc01) | `M7VL8SAK5R` | [8.0折 全场套餐（Air、企业套餐除外）](https://vpspo.net/news/20261201-flowercloud-christmas-offer/) | 2026-12-31（🟢 剩6天） |
 
-<details><summary>展开历史优惠码记录（已过期 11 条，完整记录见 <a href="coupons.md">coupons.md</a>）</summary>
+<details><summary>展开历史优惠码记录（已过期 10 条，完整记录见 <a href="coupons.md">coupons.md</a>）</summary>
 
 | 更新日期 | 机场 | 优惠码 | 优惠内容 | 状态 |
 |---|---|---|---|---|
-| 2026-12-25 | [LiangXin良心云机场](https://to.iix.im/lx01) | ~~`元旦LXY`~~ | [以订单结算页面为准](https://vpspo.net/news/20261225-liangxin-newyear-sg-multiplier/) | 已过期（2027-01-02） |
 | 2026-12-11 | [DengTa灯塔加速器机场](https://to.iix.im/dt01) | ~~`ZK8MCA9HUQAW`~~ | [8.0折 入门套餐](https://vpspo.net/news/20261211-dengta-double12-offers/) | 已过期（2026-12-12） |
 | 2026-12-11 | [DengTa灯塔加速器机场](https://to.iix.im/dt01) | ~~`M7EGFNXA3DBD`~~ | [8.0折 轻量套餐](https://vpspo.net/news/20261211-dengta-double12-offers/) | 已过期（2026-12-12） |
 | 2026-12-11 | [DengTa灯塔加速器机场](https://to.iix.im/dt01) | ~~`DU6BFAFEXXH7`~~ | [7.5折 VIP套餐](https://vpspo.net/news/20261211-dengta-double12-offers/) | 已过期（2026-12-12） |

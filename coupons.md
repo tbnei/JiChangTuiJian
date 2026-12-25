@@ -6,6 +6,7 @@
 
 | 更新日期 | 机场 | 优惠码 | 优惠内容 | 有效期 |
 |---|---|---|---|---|
+| 2026-12-25 | [LiangXin良心云机场](https://to.iix.im/lx01) | `元旦LXY` | [7.0折 以订单结算页面为准](https://vpspo.net/news/20261225-liangxin-newyear-sg-multiplier/) | 2027-01-02（🟢 剩8天） |
 | 2026-12-25 | [NianYun念云机场](https://to.iix.im/xny01) | `Frost2027` | [9.3折 一次性套餐（长情伴及专线，含重置流量）](https://vpspo.net/news/20261225-nianyun-christmas-newyear-offers/) | 2027-01-01（🟢 剩7天） |
 | 2026-12-25 | [NianYun念云机场](https://to.iix.im/xny01) | `Snow2027` | [8.5折 普通及专线周期套餐（月付、季付）](https://vpspo.net/news/20261225-nianyun-christmas-newyear-offers/) | 2027-01-01（🟢 剩7天） |
 | 2026-12-25 | [NIVA Network机场](https://to.iix.im/niva03) | `NIVA2027` | [7.5折 NIVA/MIO新购及续费（含一次性，不含流量重置）](https://vpspo.net/news/20261225-niva-christmas-newyear-offer/) | 2027-01-01（🟢 剩7天） |
@@ -52,7 +53,6 @@
 
 | 更新日期 | 机场 | 优惠码 | 优惠内容 | 状态 |
 |---|---|---|---|---|
-| 2026-12-25 | [LiangXin良心云机场](https://to.iix.im/lx01) | ~~`元旦LXY`~~ | [以订单结算页面为准](https://vpspo.net/news/20261225-liangxin-newyear-sg-multiplier/) | 已过期（2027-01-02） |
 | 2026-12-11 | [DengTa灯塔加速器机场](https://to.iix.im/dt01) | ~~`ZK8MCA9HUQAW`~~ | [8.0折 入门套餐](https://vpspo.net/news/20261211-dengta-double12-offers/) | 已过期（2026-12-12） |
 | 2026-12-11 | [DengTa灯塔加速器机场](https://to.iix.im/dt01) | ~~`M7EGFNXA3DBD`~~ | [8.0折 轻量套餐](https://vpspo.net/news/20261211-dengta-double12-offers/) | 已过期（2026-12-12） |
 | 2026-12-11 | [DengTa灯塔加速器机场](https://to.iix.im/dt01) | ~~`DU6BFAFEXXH7`~~ | [7.5折 VIP套餐](https://vpspo.net/news/20261211-dengta-double12-offers/) | 已过期（2026-12-12） |
