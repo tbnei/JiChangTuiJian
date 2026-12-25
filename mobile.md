@@ -8,7 +8,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-48 条推荐 · 47 家机场 · 37 家实机测评 · 117 条新闻  
+48 条推荐 · 47 家机场 · 37 家实机测评 · 118 条新闻  
 🕒 公开内容更新：`2026-12-25`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -70,6 +70,12 @@
 
 ## 📰 最新机场新闻
 
+**[KenDeJi肯の机机场](https://vpspo.net/introductions/kendeji/)** · 2026-12-25  
+[25日14-15点多区域底层安全维护](https://vpspo.net/news/20261225-kendeji-security-maintenance/)  
+【重要通知】底层安全维护及服务短暂中断公告 尊敬的用户： 您好！ 为保障服务的安全性与稳定性，及时消除底层虚拟化组件存在的高危安全隐患，我们的上游基础设施服务商将于今日进行紧急安全…
+
+---
+
 **[QiHao七号星球机场](https://vpspo.net/introductions/qihao/)** · 2026-12-25  
 [新增机场官网入口与介绍文章](https://vpspo.net/news/20261225-qihao-official-directory-added/)  
 本站新增收录 QiHao七号星球机场的两个官网入口及介绍文章。 最新地址：qhxq.bid 官网地址：7p-p.com 介绍文章收录了套餐信息、三网测速、AI 与流媒体解锁报告及落…
@@ -124,13 +130,13 @@
 
 ---
 
+<details><summary>更多历史新闻（108 条）</summary>
+
 **[69Yun 69云机场](https://vpspo.net/introductions/69yun/)** · 2026-12-24  
 [Emby3更新服务器，异常请重新添加账号](https://vpspo.net/news/#news-20261224-69yun-emby3-server-update)  
 温馨提示： emby3 上游更新了服务器，如果无法使用，请把账号重新添加到 Emby 软件。
 
 ---
-
-<details><summary>更多历史新闻（107 条）</summary>
 
 **[EdNovas云机场](https://vpspo.net/introductions/ednovas/)** · 2026-12-24  
 [新增98个国家地区5倍率广播IP节点](https://vpspo.net/news/20261224-ednovas-98-regions-nodes/)  
@@ -2940,7 +2946,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-25**：同步 VPSPO 正式公开数据（48 条推荐 / 37 家实机测评 / 117 条新闻）
+- **2026-12-25**：同步 VPSPO 正式公开数据（48 条推荐 / 37 家实机测评 / 118 条新闻）
 
 </details>
 

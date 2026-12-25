@@ -1,9 +1,10 @@
 # 机场新闻完整历史索引
 
-共 **117** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
+共 **118** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-25 | [KenDeJi肯の机机场](https://vpspo.net/introductions/kendeji/) | [25日14-15点多区域底层安全维护](https://vpspo.net/news/20261225-kendeji-security-maintenance/)<br>【重要通知】底层安全维护及服务短暂中断公告 尊敬的用户： 您好！ 为保障服务的安全性与稳定性，及时消除底层虚拟化组件存在的高危安全隐患，我们的上游基础设施服务商将于今日进行紧急安全… |
 | 2026-12-25 | [QiHao七号星球机场](https://vpspo.net/introductions/qihao/) | [新增机场官网入口与介绍文章](https://vpspo.net/news/20261225-qihao-official-directory-added/)<br>本站新增收录 QiHao七号星球机场的两个官网入口及介绍文章。 最新地址：qhxq.bid 官网地址：7p-p.com 介绍文章收录了套餐信息、三网测速、AI 与流媒体解锁报告及落… |
 | 2026-12-25 | [KenDeJi肯の机机场](https://vpspo.net/introductions/kendeji/) | [双节9折优惠码JOY10，至1月7日](https://vpspo.net/news/20261225-kendeji-christmas-newyear-coupon/)<br>🎄 圣诞遇元旦，双节惊喜接着来！ 把圣诞的快乐，延续到新的一年。✨ 专属优惠码 JOY10，为你的新年心愿加点福利。 🎁 结账时输入 JOY10，即可享受双节 9 折优惠。 截止日… |
 | 2026-12-25 | [LiangXin良心云机场](https://vpspo.net/introductions/liangxin/) | [元旦7折优惠及新加坡节点降至0.5x起](https://vpspo.net/news/20261225-liangxin-newyear-sg-multiplier/)<br>🎆 🎇 🎆 🎇 🎆 良心云 · 2027元旦礼遇 岁启新章，畅连世界。 值此2027年元旦来临之际，为感谢广大用户一直以来的信任与支持，良心云特别推出元旦限时优惠活动。 以诚意回馈… |
