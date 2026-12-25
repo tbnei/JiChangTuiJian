@@ -8,7 +8,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-48 条推荐 · 47 家机场 · 36 家实机测评 · 114 条新闻  
+48 条推荐 · 47 家机场 · 36 家实机测评 · 115 条新闻  
 🕒 公开内容更新：`2026-12-25`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -70,6 +70,12 @@
 
 ## 📰 最新机场新闻
 
+**[LiangXin良心云机场](https://vpspo.net/introductions/liangxin/)** · 2026-12-25  
+[元旦优惠码及新加坡节点下调至0.5x起](https://vpspo.net/news/20261225-liangxin-newyear-sg-multiplier/)  
+🎆 🎇 🎆 🎇 🎆 良心云 · 2027元旦礼遇 岁启新章，畅连世界。 值此2027年元旦来临之际，为感谢广大用户一直以来的信任与支持，良心云特别推出元旦限时优惠活动。 以诚意回馈…
+
+---
+
 **[NianYun念云机场](https://vpspo.net/introductions/nianyun/)** · 2026-12-25  
 [双旦周期8.5折、一次性9.3折至元旦](https://vpspo.net/news/20261225-nianyun-christmas-newyear-offers/)  
 🎄 念云 · 圣诞有礼，元旦同欢 🎆 叮叮当，叮叮当，圣诞的铃声已经响起，新年的钟声也即将到来！ 在 2026 年的最后一段旅程里，小念为大家准备了两份冬日限定礼物，让这份跨越岁末…
@@ -124,13 +130,13 @@
 
 ---
 
+<details><summary>更多历史新闻（105 条）</summary>
+
 **[EdNovas云机场](https://vpspo.net/introductions/ednovas/)** · 2026-12-24  
 [新增0.5倍率北美友好中国广播IP节点](https://vpspo.net/news/20261224-ednovas-cn-broadcast-node/)  
 新上 0.5X 🇨🇳 日志记录 中国 广播 可上谷歌 此节点为 Cloudflare 广播 IP 节点，可解锁腾讯、QQ音乐、爱奇艺等流媒体，并可访问 Google、YouTube…
 
 ---
-
-<details><summary>更多历史新闻（104 条）</summary>
 
 **[ChuiXueCloud吹雪云机场](https://vpspo.net/introductions/chuixuecloud/)** · 2026-12-24  
 [双旦全场75折至1月3日](https://vpspo.net/news/20261224-chuixue-newyear-coupon/)  
@@ -1999,7 +2005,20 @@ M7VL8SAK5R
 
 ---
 
-<details><summary>历史优惠码（已过期 10 条）</summary>
+<details><summary>历史优惠码（已过期 11 条）</summary>
+
+**[LiangXin良心云机场](https://to.iix.im/lx01)** · 2026-12-25  
+[元旦优惠码及新加坡节点下调至0.5x起](https://vpspo.net/news/20261225-liangxin-newyear-sg-multiplier/)
+
+以订单结算页面为准
+
+```text
+元旦LXY
+```
+
+已过期（2027-01-02）
+
+---
 
 **[DengTa灯塔加速器机场](https://to.iix.im/dt01)** · 2026-12-11  
 [双十二四档限量优惠，最低7.5折至12日](https://vpspo.net/news/20261211-dengta-double12-offers/)
@@ -2882,7 +2901,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-25**：同步 VPSPO 正式公开数据（48 条推荐 / 36 家实机测评 / 114 条新闻）
+- **2026-12-25**：同步 VPSPO 正式公开数据（48 条推荐 / 36 家实机测评 / 115 条新闻）
 
 </details>
 

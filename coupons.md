@@ -52,6 +52,7 @@
 
 | 更新日期 | 机场 | 优惠码 | 优惠内容 | 状态 |
 |---|---|---|---|---|
+| 2026-12-25 | [LiangXin良心云机场](https://to.iix.im/lx01) | ~~`元旦LXY`~~ | [以订单结算页面为准](https://vpspo.net/news/20261225-liangxin-newyear-sg-multiplier/) | 已过期（2027-01-02） |
 | 2026-12-11 | [DengTa灯塔加速器机场](https://to.iix.im/dt01) | ~~`ZK8MCA9HUQAW`~~ | [8.0折 入门套餐](https://vpspo.net/news/20261211-dengta-double12-offers/) | 已过期（2026-12-12） |
 | 2026-12-11 | [DengTa灯塔加速器机场](https://to.iix.im/dt01) | ~~`M7EGFNXA3DBD`~~ | [8.0折 轻量套餐](https://vpspo.net/news/20261211-dengta-double12-offers/) | 已过期（2026-12-12） |
 | 2026-12-11 | [DengTa灯塔加速器机场](https://to.iix.im/dt01) | ~~`DU6BFAFEXXH7`~~ | [7.5折 VIP套餐](https://vpspo.net/news/20261211-dengta-double12-offers/) | 已过期（2026-12-12） |
