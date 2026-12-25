@@ -8,7 +8,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-48 条推荐 · 47 家机场 · 37 家实机测评 · 116 条新闻  
+48 条推荐 · 47 家机场 · 37 家实机测评 · 117 条新闻  
 🕒 公开内容更新：`2026-12-25`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -70,6 +70,12 @@
 
 ## 📰 最新机场新闻
 
+**[QiHao七号星球机场](https://vpspo.net/introductions/qihao/)** · 2026-12-25  
+[新增机场官网入口与介绍文章](https://vpspo.net/news/20261225-qihao-official-directory-added/)  
+本站新增收录 QiHao七号星球机场的两个官网入口及介绍文章。 最新地址：qhxq.bid 官网地址：7p-p.com 介绍文章收录了套餐信息、三网测速、AI 与流媒体解锁报告及落…
+
+---
+
 **[KenDeJi肯の机机场](https://vpspo.net/introductions/kendeji/)** · 2026-12-25  
 [双节9折优惠码JOY10，至1月7日](https://vpspo.net/news/20261225-kendeji-christmas-newyear-coupon/)  
 🎄 圣诞遇元旦，双节惊喜接着来！ 把圣诞的快乐，延续到新的一年。✨ 专属优惠码 JOY10，为你的新年心愿加点福利。 🎁 结账时输入 JOY10，即可享受双节 9 折优惠。 截止日…
@@ -124,13 +130,13 @@
 
 ---
 
+<details><summary>更多历史新闻（107 条）</summary>
+
 **[EdNovas云机场](https://vpspo.net/introductions/ednovas/)** · 2026-12-24  
 [新增98个国家地区5倍率广播IP节点](https://vpspo.net/news/20261224-ednovas-98-regions-nodes/)  
 新上 98 个国家和地区的节点，大部分是冷门地区，目前一共覆盖 200 多个国家和地区 需要更新订阅获取，仅限权宜/拮据及以上套餐和海外套餐有（海外套餐暂时没有塞舌尔、布基纳法索…
 
 ---
-
-<details><summary>更多历史新闻（106 条）</summary>
 
 **[peiqianjichang赔钱机场](https://vpspo.net/introductions/peiqianjichang/)** · 2026-12-24  
 [跨年全场7折，码恭喜通关2026](https://vpspo.net/news/20261224-peiqian-newyear-70-off/)  
@@ -2192,10 +2198,20 @@ year80
 
 ## 📚 机场介绍索引
 
-共 **88** 篇正式发布的机场介绍。
+共 **89** 篇正式发布的机场介绍。
 
 
 来源：[主站机场官网动态](https://vpspo.net/officials/)。官网入口沿用主站维护的短链。
+
+**QiHao七号星球机场** · 2026-12-25
+
+新增机场官网入口与介绍文章
+
+当前展示网址：qhxq.bid
+
+[qhxq.bid](https://to.iix.im/7p01) · [原始公告](https://vpspo.net/news/#news-20261225-qihao-official-directory-added)
+
+---
 
 **XingDaoMeng星岛梦机场** · 2026-12-22
 
@@ -2287,18 +2303,8 @@ QCloud接手运营，换新官网不限时翻倍
 
 ---
 
-**Taffy塔菲云机场** · 2026-12-05
 
-新增国内直连官网，订阅需重新获取
-
-当前展示网址：taffy.wanwan.eu.cc
-
-[taffy.wanwan.eu.cc](https://to.iix.im/vanq02) · [原始公告](https://vpspo.net/news/#news-20261205-taffy-direct-official-site)
-
----
-
-
-<details><summary>展开全部机场介绍（88 篇）</summary>
+<details><summary>展开全部机场介绍（89 篇）</summary>
 
 **[NiceCloud耐思云机场](https://vpspo.net/introductions/nicecloud/)**  
 NiceCloud是一款专注于高速网络连接与全球节点优化的云VPN加速服务，为用户提供稳定、便捷的网络访问体验。通过多地区节点布局与智能线路优化，帮助用户提升访问速度，减少网络延迟，支持多平台设备连接，满足日常浏览、影…  
@@ -2916,6 +2922,13 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 ---
 
+**[QiHao七号星球机场](https://vpspo.net/introductions/qihao/)**  
+七号星球是一家2026年上线的网络加速服务商，主打海外直连与优化中转线路，采用VLESS、Hysteria2等协议。提供30多个节点，覆盖香港、台湾、日本、新加坡、美国及欧洲等地区。套餐包含月付及不限时流量包，适合日常…  
+
+
+
+---
+
 </details>
 
 [↑ 返回目录](#快速导航)
@@ -2927,7 +2940,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-25**：同步 VPSPO 正式公开数据（48 条推荐 / 37 家实机测评 / 116 条新闻）
+- **2026-12-25**：同步 VPSPO 正式公开数据（48 条推荐 / 37 家实机测评 / 117 条新闻）
 
 </details>
 
