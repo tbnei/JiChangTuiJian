@@ -16,7 +16,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 - 🌐 **正式测评网站**：[https://vpspo.net/](https://vpspo.net/)
 - 🧭 **永久官方导航**：[https://vpspo.com/](https://vpspo.com/)
-- 📈 **公开数据统计**：共 **48** 条推荐记录（**47** 家独立机场）｜**37** 家实机测评｜**121** 条正式新闻｜**89** 篇机场介绍
+- 📈 **公开数据统计**：共 **48** 条推荐记录（**47** 家独立机场）｜**37** 家实机测评｜**122** 条正式新闻｜**89** 篇机场介绍
 - 🕒 **最后一次真实公开内容更新**：`2026-12-26`
 
 💬 **参与 VPSPO 社区建设**：[贡献指南](CONTRIBUTING.md) ｜ [✈️ 推荐/申测](https://github.com/tbnei/JiChangTuiJian/issues/new?template=01-airport-recommend.yml) ｜ [📢 机场新闻](https://github.com/tbnei/JiChangTuiJian/issues/new?template=02-airport-news.yml) ｜ [💰 价格/优惠码](https://github.com/tbnei/JiChangTuiJian/issues/new?template=03-price-coupon.yml) ｜ [🚨 异常/风险](https://github.com/tbnei/JiChangTuiJian/issues/new?template=04-airport-risk.yml) ｜ [📊 测评纠错](https://github.com/tbnei/JiChangTuiJian/issues/new?template=05-review-feedback.yml) ｜ [💡 网站建议](https://github.com/tbnei/JiChangTuiJian/issues/new?template=06-site-suggestion.yml)
@@ -43,6 +43,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-26 | [LinkCube绿叶机场](https://vpspo.net/introductions/linkcube/) | [停用CFW等旧客户端，小火箭改托管模式](https://vpspo.net/news/20261226-linkcube-client-guide/)<br>关于客户端使用与配置导入的最新指引 客户端使用与配置导入最新说明 一、软件使用重要调整 Shadowrocket (小火箭) 与 Quantumult X: 以往的导入方式已不适用… |
 | 2026-12-26 | [TianJiCloud天机云机场](https://vpspo.net/introductions/tianjicloud/) | [公开分享订阅将自动重置，屡次违规停用](https://vpspo.net/news/20261226-tianjicloud-subscription-sharing/)<br>📢 关于订阅链接分享的说明 各位用户好： 订阅链接相当于账号的钥匙，仅供本人设备使用。 近期我们发现有订阅链接被发到公开群组、网站等地方，被大量陌生人使用，影响线路稳定，也连累了正… |
 | 2026-12-25 | [CTC机场](https://vpspo.net/introductions/ctc/) | [维护完成，全套餐节点协议换为AnyTLS](https://vpspo.net/news/20261225-ctc-anytls-migration/)<br>节点维护完成通知 目前所有套餐节点协议均更换为了anytls，请检查软件及软件版本是否支持，和是否在订阅链接后缀添加了&vless过滤了。 |
 | 2026-12-25 | [YifenCloud一分机场](https://vpspo.net/introductions/yifen/) | [新增AWS新加坡节点，AI可用须更新订阅](https://vpspo.net/news/20261225-yifen-aws-sg-nodes/)<br>🥰节点新增公告 1、新增AWS新加坡节点 2、AWS新加坡适合联通和电信用户 3、这几个节点Gemini、Muse、GPT等AI可用 🤘注意：此次新增需要更新订阅后才会生效，请务必… |
@@ -52,12 +53,12 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | 2026-12-25 | [LiangXin良心云机场](https://vpspo.net/introductions/liangxin/) | [元旦7折优惠及新加坡节点降至0.5x起](https://vpspo.net/news/20261225-liangxin-newyear-sg-multiplier/)<br>🎆 🎇 🎆 🎇 🎆 良心云 · 2027元旦礼遇 岁启新章，畅连世界。 值此2027年元旦来临之际，为感谢广大用户一直以来的信任与支持，良心云特别推出元旦限时优惠活动。 以诚意回馈… |
 | 2026-12-25 | [NianYun念云机场](https://vpspo.net/introductions/nianyun/) | [双旦周期8.5折、一次性9.3折至元旦](https://vpspo.net/news/20261225-nianyun-christmas-newyear-offers/)<br>🎄 念云 · 圣诞有礼，元旦同欢 🎆 叮叮当，叮叮当，圣诞的铃声已经响起，新年的钟声也即将到来！ 在 2026 年的最后一段旅程里，小念为大家准备了两份冬日限定礼物，让这份跨越岁末… |
 | 2026-12-25 | [NIVA Network机场](https://vpspo.net/introductions/niva/) | [双旦7.5折至元旦，MIO新增29名额](https://vpspo.net/news/20261225-niva-christmas-newyear-offer/)<br>圣诞 × 元旦 · 套餐 7.5 折 结算时输入 NIVA2027，立享 7.5 折。 NIVA 和 MIO 新购、续费均可用。 含一次性套餐，不含流量重置。 共 500 次，每账… |
-| 2026-12-25 | [DengTa灯塔加速器机场](https://vpspo.net/introductions/dengta/) | [圣诞跨年全场75折，优惠至1月1日](https://vpspo.net/news/20261225-dengta-christmas-newyear-offer/)<br>今晚平安夜，我们可能比你爸妈还盼着你有对象。 为了鼓励大家出门约会，今晚的约会经费，灯塔也给大家凑点。 🎁 灯塔加速器 · 圣诞 & 元旦跨年特惠 🏷 全场 75 折 🎫 优惠码：… |
 
-<details><summary>展开更多历史新闻（共 111 条，或查看完整 <a href="news.md">news.md</a>）</summary>
+<details><summary>展开更多历史新闻（共 112 条，或查看完整 <a href="news.md">news.md</a>）</summary>
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-25 | [DengTa灯塔加速器机场](https://vpspo.net/introductions/dengta/) | [圣诞跨年全场75折，优惠至1月1日](https://vpspo.net/news/20261225-dengta-christmas-newyear-offer/) — 今晚平安夜，我们可能比你爸妈还盼着你有对象。 为了鼓励大家出门约会，今晚的约会经费，灯塔也给大家凑点。 🎁 灯塔加速器 · 圣诞 & 元旦跨年特惠 🏷 全场 75 折 🎫 优惠码：… |
 | 2026-12-25 | [NIVA Network机场](https://vpspo.net/introductions/niva/) | [订阅直连升级，无需代理可秒更新](https://vpspo.net/news/20261225-niva-direct-subscription-upgrade/) — ⚡️ NIVA 订阅直连升级 三网双程优化线路反代订阅，无需代理，直连秒更新。需前往官网重新导入。 官网暂无反代计划。 如需专属直连域名，可提交工单并提供自有服务器的临时 SSH… |
 | 2026-12-25 | [FlowerCloud花云机场](https://vpspo.net/introductions/FlowerCloud/) | [南部入口计算资源升级，凌晨多次短时中断](https://vpspo.net/news/20261225-flowercloud-south-entry-upgrade/) — 尊敬的 FlowerCloud 用户： 我们将于北京时间 2026/12/25 01:30～2026/12/25 04:30 对南部入口进行计算资源升级，期间将会有多次 5~10… |
 | 2026-12-24 | [YifenCloud一分机场](https://vpspo.net/introductions/yifen/) | [圣诞元旦全场8折，活动至1月5日](https://vpspo.net/news/20261224-yifen-newyear-welfare/) — 🥳活动来啦！！！🥳 🙂 Merry Christmas & Happy New Year! & 8折🙂 🎉 优惠券（点击即可复制） ☝️☝️☝️ New Year's Day We… |
@@ -531,7 +532,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 仅在真实公开内容发生变化时记录更新，完整历史同步日志见 [CHANGELOG.md](CHANGELOG.md)。
 
-- `2026-12-26`：同步 VPSPO 正式公开数据（48 条推荐 / 37 家实机测评 / 121 条新闻 / 89 篇介绍）。
+- `2026-12-26`：同步 VPSPO 正式公开数据（48 条推荐 / 37 家实机测评 / 122 条新闻 / 89 篇介绍）。
 
 [↑ 返回目录](#快速导航)
 

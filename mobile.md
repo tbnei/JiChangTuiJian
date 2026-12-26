@@ -8,7 +8,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-48 条推荐 · 47 家机场 · 37 家实机测评 · 121 条新闻  
+48 条推荐 · 47 家机场 · 37 家实机测评 · 122 条新闻  
 🕒 公开内容更新：`2026-12-26`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -70,6 +70,12 @@
 
 ## 📰 最新机场新闻
 
+**[LinkCube绿叶机场](https://vpspo.net/introductions/linkcube/)** · 2026-12-26  
+[停用CFW等旧客户端，小火箭改托管模式](https://vpspo.net/news/20261226-linkcube-client-guide/)  
+关于客户端使用与配置导入的最新指引 客户端使用与配置导入最新说明 一、软件使用重要调整 Shadowrocket (小火箭) 与 Quantumult X: 以往的导入方式已不适用…
+
+---
+
 **[TianJiCloud天机云机场](https://vpspo.net/introductions/tianjicloud/)** · 2026-12-26  
 [公开分享订阅将自动重置，屡次违规停用](https://vpspo.net/news/20261226-tianjicloud-subscription-sharing/)  
 📢 关于订阅链接分享的说明 各位用户好： 订阅链接相当于账号的钥匙，仅供本人设备使用。 近期我们发现有订阅链接被发到公开群组、网站等地方，被大量陌生人使用，影响线路稳定，也连累了正…
@@ -124,13 +130,13 @@
 
 ---
 
+<details><summary>更多历史新闻（112 条）</summary>
+
 **[DengTa灯塔加速器机场](https://vpspo.net/introductions/dengta/)** · 2026-12-25  
 [圣诞跨年全场75折，优惠至1月1日](https://vpspo.net/news/20261225-dengta-christmas-newyear-offer/)  
 今晚平安夜，我们可能比你爸妈还盼着你有对象。 为了鼓励大家出门约会，今晚的约会经费，灯塔也给大家凑点。 🎁 灯塔加速器 · 圣诞 & 元旦跨年特惠 🏷 全场 75 折 🎫 优惠码：…
 
 ---
-
-<details><summary>更多历史新闻（111 条）</summary>
 
 **[NIVA Network机场](https://vpspo.net/introductions/niva/)** · 2026-12-25  
 [订阅直连升级，无需代理可秒更新](https://vpspo.net/news/20261225-niva-direct-subscription-upgrade/)  
@@ -2964,7 +2970,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-26**：同步 VPSPO 正式公开数据（48 条推荐 / 37 家实机测评 / 121 条新闻）
+- **2026-12-26**：同步 VPSPO 正式公开数据（48 条推荐 / 37 家实机测评 / 122 条新闻）
 
 </details>
 
