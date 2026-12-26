@@ -8,7 +8,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-48 条推荐 · 47 家机场 · 37 家实机测评 · 122 条新闻  
+48 条推荐 · 47 家机场 · 37 家实机测评 · 123 条新闻  
 🕒 公开内容更新：`2026-12-26`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -70,6 +70,12 @@
 
 ## 📰 最新机场新闻
 
+**[StepFly阶跃云机场](https://vpspo.net/introductions/stepfly/)** · 2026-12-26  
+[元旦全场6.5折至1月3日，每人限2次](https://vpspo.net/news/20261226-stepfly-newyear-65off/)  
+🎉 StepFly 元旦特惠开启 🎉 跨年福利来了，全场套餐 65 折！ 🏷 优惠码：stepfly65 💰 下单输入立减 35% 👤 每人限用 2 次 📅 活动截止：2027 年…
+
+---
+
 **[LinkCube绿叶机场](https://vpspo.net/introductions/linkcube/)** · 2026-12-26  
 [停用CFW等旧客户端，小火箭改托管模式](https://vpspo.net/news/20261226-linkcube-client-guide/)  
 关于客户端使用与配置导入的最新指引 客户端使用与配置导入最新说明 一、软件使用重要调整 Shadowrocket (小火箭) 与 Quantumult X: 以往的导入方式已不适用…
@@ -124,13 +130,13 @@
 
 ---
 
+<details><summary>更多历史新闻（113 条）</summary>
+
 **[NIVA Network机场](https://vpspo.net/introductions/niva/)** · 2026-12-25  
 [双旦7.5折至元旦，MIO新增29名额](https://vpspo.net/news/20261225-niva-christmas-newyear-offer/)  
 圣诞 × 元旦 · 套餐 7.5 折 结算时输入 NIVA2027，立享 7.5 折。 NIVA 和 MIO 新购、续费均可用。 含一次性套餐，不含流量重置。 共 500 次，每账…
 
 ---
-
-<details><summary>更多历史新闻（112 条）</summary>
 
 **[DengTa灯塔加速器机场](https://vpspo.net/introductions/dengta/)** · 2026-12-25  
 [圣诞跨年全场75折，优惠至1月1日](https://vpspo.net/news/20261225-dengta-christmas-newyear-offer/)  
@@ -1510,6 +1516,20 @@ Speedtest 214 / 160 Mbps；延迟 100ms；YouTube 3840x2160@30 / 3840x2160@30；
 <a id="最新优惠码动态"></a>
 
 ## 🎟️ 最新优惠码动态
+
+**[StepFly阶跃云机场](https://to.iix.im/sf01)** · 2026-12-26  
+[元旦全场6.5折至1月3日，每人限2次](https://vpspo.net/news/20261226-stepfly-newyear-65off/)
+
+6.5折 · 全场套餐
+
+```text
+stepfly65
+```
+
+🟢 剩8天
+适用条件：每人限用2次
+
+---
 
 **[KenDeJi肯の机机场](https://to.iix.im/kdj01)** · 2026-12-25  
 [双节9折优惠码JOY10，至1月7日](https://vpspo.net/news/20261225-kendeji-christmas-newyear-coupon/)
@@ -2970,7 +2990,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-26**：同步 VPSPO 正式公开数据（48 条推荐 / 37 家实机测评 / 122 条新闻）
+- **2026-12-26**：同步 VPSPO 正式公开数据（48 条推荐 / 37 家实机测评 / 123 条新闻）
 
 </details>
 

@@ -6,6 +6,7 @@
 
 | 更新日期 | 机场 | 优惠码 | 优惠内容 | 有效期 |
 |---|---|---|---|---|
+| 2026-12-26 | [StepFly阶跃云机场](https://to.iix.im/sf01) | `stepfly65` | [6.5折 全场套餐](https://vpspo.net/news/20261226-stepfly-newyear-65off/) | 2027-01-03（🟢 剩8天） |
 | 2026-12-25 | [KenDeJi肯の机机场](https://to.iix.im/kdj01) | `JOY10` | [9.0折 通用套餐](https://vpspo.net/news/20261225-kendeji-christmas-newyear-coupon/) | 2027-01-07（🟢 剩12天） |
 | 2026-12-25 | [LiangXin良心云机场](https://to.iix.im/lx01) | `元旦LXY` | [7.0折 以订单结算页面为准](https://vpspo.net/news/20261225-liangxin-newyear-sg-multiplier/) | 2027-01-02（🟢 剩7天） |
 | 2026-12-25 | [NianYun念云机场](https://to.iix.im/xny01) | `Frost2027` | [9.3折 一次性套餐（长情伴及专线，含重置流量）](https://vpspo.net/news/20261225-nianyun-christmas-newyear-offers/) | 2027-01-01（🟢 剩6天） |
