@@ -8,7 +8,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-48 条推荐 · 47 家机场 · 37 家实机测评 · 120 条新闻  
+48 条推荐 · 47 家机场 · 37 家实机测评 · 121 条新闻  
 🕒 公开内容更新：`2026-12-26`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -70,6 +70,12 @@
 
 ## 📰 最新机场新闻
 
+**[TianJiCloud天机云机场](https://vpspo.net/introductions/tianjicloud/)** · 2026-12-26  
+[公开分享订阅将自动重置，屡次违规停用](https://vpspo.net/news/20261226-tianjicloud-subscription-sharing/)  
+📢 关于订阅链接分享的说明 各位用户好： 订阅链接相当于账号的钥匙，仅供本人设备使用。 近期我们发现有订阅链接被发到公开群组、网站等地方，被大量陌生人使用，影响线路稳定，也连累了正…
+
+---
+
 **[CTC机场](https://vpspo.net/introductions/ctc/)** · 2026-12-25  
 [维护完成，全套餐节点协议换为AnyTLS](https://vpspo.net/news/20261225-ctc-anytls-migration/)  
 节点维护完成通知 目前所有套餐节点协议均更换为了anytls，请检查软件及软件版本是否支持，和是否在订阅链接后缀添加了&vless过滤了。
@@ -124,13 +130,13 @@
 
 ---
 
+<details><summary>更多历史新闻（111 条）</summary>
+
 **[NIVA Network机场](https://vpspo.net/introductions/niva/)** · 2026-12-25  
 [订阅直连升级，无需代理可秒更新](https://vpspo.net/news/20261225-niva-direct-subscription-upgrade/)  
 ⚡️ NIVA 订阅直连升级 三网双程优化线路反代订阅，无需代理，直连秒更新。需前往官网重新导入。 官网暂无反代计划。 如需专属直连域名，可提交工单并提供自有服务器的临时 SSH…
 
 ---
-
-<details><summary>更多历史新闻（110 条）</summary>
 
 **[FlowerCloud花云机场](https://vpspo.net/introductions/FlowerCloud/)** · 2026-12-25  
 [南部入口计算资源升级，凌晨多次短时中断](https://vpspo.net/news/20261225-flowercloud-south-entry-upgrade/)  
@@ -2958,7 +2964,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-26**：同步 VPSPO 正式公开数据（48 条推荐 / 37 家实机测评 / 120 条新闻）
+- **2026-12-26**：同步 VPSPO 正式公开数据（48 条推荐 / 37 家实机测评 / 121 条新闻）
 
 </details>
 
