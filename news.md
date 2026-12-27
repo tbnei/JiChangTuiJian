@@ -1,9 +1,10 @@
 # 机场新闻完整历史索引
 
-共 **123** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
+共 **124** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-27 | [KenDeJi肯の机机场](https://vpspo.net/introductions/kendeji/) | [高峰参数优化提升长连接稳定性，无需更新](https://vpspo.net/news/#news-20261227-kendeji-peak-optimization)<br>进一步通过多次高峰采样调整参数优化，拉高延迟的稳定性和长连接的稳定性，无需更新 |
 | 2026-12-26 | [StepFly阶跃云机场](https://vpspo.net/introductions/stepfly/) | [元旦全场6.5折至1月3日，每人限2次](https://vpspo.net/news/20261226-stepfly-newyear-65off/)<br>🎉 StepFly 元旦特惠开启 🎉 跨年福利来了，全场套餐 65 折！ 🏷 优惠码：stepfly65 💰 下单输入立减 35% 👤 每人限用 2 次 📅 活动截止：2027 年… |
 | 2026-12-26 | [LinkCube绿叶机场](https://vpspo.net/introductions/linkcube/) | [停用CFW等旧客户端，小火箭改托管模式](https://vpspo.net/news/20261226-linkcube-client-guide/)<br>关于客户端使用与配置导入的最新指引 客户端使用与配置导入最新说明 一、软件使用重要调整 Shadowrocket (小火箭) 与 Quantumult X: 以往的导入方式已不适用… |
 | 2026-12-26 | [TianJiCloud天机云机场](https://vpspo.net/introductions/tianjicloud/) | [公开分享订阅将自动重置，屡次违规停用](https://vpspo.net/news/20261226-tianjicloud-subscription-sharing/)<br>📢 关于订阅链接分享的说明 各位用户好： 订阅链接相当于账号的钥匙，仅供本人设备使用。 近期我们发现有订阅链接被发到公开群组、网站等地方，被大量陌生人使用，影响线路稳定，也连累了正… |

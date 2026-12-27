@@ -8,8 +8,8 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-48 条推荐 · 47 家机场 · 37 家实机测评 · 123 条新闻  
-🕒 公开内容更新：`2026-12-26`  
+48 条推荐 · 47 家机场 · 37 家实机测评 · 124 条新闻  
+🕒 公开内容更新：`2026-12-27`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
 💬 **参与 VPSPO 社区建设**：[贡献指南](CONTRIBUTING.md) ｜ [✈️ 推荐/申测](https://github.com/tbnei/JiChangTuiJian/issues/new?template=01-airport-recommend.yml) ｜ [📢 机场新闻](https://github.com/tbnei/JiChangTuiJian/issues/new?template=02-airport-news.yml) ｜ [💰 价格/优惠码](https://github.com/tbnei/JiChangTuiJian/issues/new?template=03-price-coupon.yml) ｜ [🚨 异常/风险](https://github.com/tbnei/JiChangTuiJian/issues/new?template=04-airport-risk.yml) ｜ [📊 测评纠错](https://github.com/tbnei/JiChangTuiJian/issues/new?template=05-review-feedback.yml) ｜ [💡 网站建议](https://github.com/tbnei/JiChangTuiJian/issues/new?template=06-site-suggestion.yml)
@@ -70,6 +70,12 @@
 
 ## 📰 最新机场新闻
 
+**[KenDeJi肯の机机场](https://vpspo.net/introductions/kendeji/)** · 2026-12-27  
+[高峰参数优化提升长连接稳定性，无需更新](https://vpspo.net/news/#news-20261227-kendeji-peak-optimization)  
+进一步通过多次高峰采样调整参数优化，拉高延迟的稳定性和长连接的稳定性，无需更新
+
+---
+
 **[StepFly阶跃云机场](https://vpspo.net/introductions/stepfly/)** · 2026-12-26  
 [元旦全场6.5折至1月3日，每人限2次](https://vpspo.net/news/20261226-stepfly-newyear-65off/)  
 🎉 StepFly 元旦特惠开启 🎉 跨年福利来了，全场套餐 65 折！ 🏷 优惠码：stepfly65 💰 下单输入立减 35% 👤 每人限用 2 次 📅 活动截止：2027 年…
@@ -124,13 +130,13 @@
 
 ---
 
+<details><summary>更多历史新闻（114 条）</summary>
+
 **[NianYun念云机场](https://vpspo.net/introductions/nianyun/)** · 2026-12-25  
 [双旦周期8.5折、一次性9.3折至元旦](https://vpspo.net/news/20261225-nianyun-christmas-newyear-offers/)  
 🎄 念云 · 圣诞有礼，元旦同欢 🎆 叮叮当，叮叮当，圣诞的铃声已经响起，新年的钟声也即将到来！ 在 2026 年的最后一段旅程里，小念为大家准备了两份冬日限定礼物，让这份跨越岁末…
 
 ---
-
-<details><summary>更多历史新闻（113 条）</summary>
 
 **[NIVA Network机场](https://vpspo.net/introductions/niva/)** · 2026-12-25  
 [双旦7.5折至元旦，MIO新增29名额](https://vpspo.net/news/20261225-niva-christmas-newyear-offer/)  
@@ -2986,11 +2992,11 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 ## 🗓️ 历史更新记录
 
-当前正式公开版本内容日期：`2026-12-26`。完整历史见 [CHANGELOG.md](CHANGELOG.md)。
+当前正式公开版本内容日期：`2026-12-27`。完整历史见 [CHANGELOG.md](CHANGELOG.md)。
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-26**：同步 VPSPO 正式公开数据（48 条推荐 / 37 家实机测评 / 123 条新闻）
+- **2026-12-27**：同步 VPSPO 正式公开数据（48 条推荐 / 37 家实机测评 / 124 条新闻）
 
 </details>
 
