@@ -8,7 +8,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-48 条推荐 · 47 家机场 · 37 家实机测评 · 126 条新闻  
+48 条推荐 · 47 家机场 · 37 家实机测评 · 127 条新闻  
 🕒 公开内容更新：`2026-12-27`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -130,7 +130,7 @@
 
 ---
 
-<details><summary>更多历史新闻（116 条）</summary>
+<details><summary>更多历史新闻（117 条）</summary>
 
 **[KenDeJi肯の机机场](https://vpspo.net/introductions/kendeji/)** · 2026-12-25  
 [双节9折优惠码JOY10，至1月7日](https://vpspo.net/news/20261225-kendeji-christmas-newyear-coupon/)  
@@ -507,6 +507,12 @@ Ping Network 运营交接及不限时套餐更新公告 尊敬的用户，您好
 **[GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/)** · 2026-12-13  
 [联通国际骨干故障已通过路由调整恢复](https://vpspo.net/news/20261213-guga-cug-recovery/)  
 【咕嘎云 GUGA Cloud】网络故障恢复公告 尊敬的用户： 针对 12 月 12 日发生的网络异常事件，中国联通（CUG）已正式确认，本次故障由其国际骨干网络中断引起，导致相关…
+
+---
+
+**[mcwy rancho牧场物语机场](https://vpspo.net/introductions/mcwy/)** · 2026-12-12  
+[线路故障统一补偿2天，请更新订阅](https://vpspo.net/news/#news-20261212-mcwy-outage-compensation)  
+2026/12/12 对于昨日到今日线路故障晚上统一补偿2天，需要重新更新订阅使用！
 
 ---
 
@@ -3008,7 +3014,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-27**：同步 VPSPO 正式公开数据（48 条推荐 / 37 家实机测评 / 126 条新闻）
+- **2026-12-27**：同步 VPSPO 正式公开数据（48 条推荐 / 37 家实机测评 / 127 条新闻）
 
 </details>
 

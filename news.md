@@ -1,6 +1,6 @@
 # 机场新闻完整历史索引
 
-共 **126** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
+共 **127** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
@@ -77,6 +77,7 @@
 | 2026-12-13 | [Qcloud(Ping)机场](https://vpspo.net/introductions/qcloud/) | [QCloud接手运营，换新官网不限时翻倍](https://vpspo.net/news/20261213-qcloud-handover-unlimited-update/)<br>Ping Network 运营交接及不限时套餐更新公告 尊敬的用户，您好： Ping Network 现已由 Q Cloud 团队接手运营。Q Cloud 运营团队全员均常驻马来亚… |
 | 2026-12-13 | [NianYun念云机场](https://vpspo.net/introductions/nianyun/) | [港台日新美五区扩容，香港4暂缓上线](https://vpspo.net/news/20261213-nianyun-node-expansion/)<br>正在扩容： 🇭🇰香港 状态：✅ 🇹🇼台湾 状态：✅ 🇯🇵日本 状态：✅ 🇸🇬新加坡 状态：✅ 🇺🇸美国 状态：✅ 预计扩充节点与尝试优化部分连接 GPT 6.3 ASTRAS 更新… |
 | 2026-12-13 | [GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/) | [联通国际骨干故障已通过路由调整恢复](https://vpspo.net/news/20261213-guga-cug-recovery/)<br>【咕嘎云 GUGA Cloud】网络故障恢复公告 尊敬的用户： 针对 12 月 12 日发生的网络异常事件，中国联通（CUG）已正式确认，本次故障由其国际骨干网络中断引起，导致相关… |
+| 2026-12-12 | [mcwy rancho牧场物语机场](https://vpspo.net/introductions/mcwy/) | [线路故障统一补偿2天，请更新订阅](https://vpspo.net/news/#news-20261212-mcwy-outage-compensation)<br>2026/12/12 对于昨日到今日线路故障晚上统一补偿2天，需要重新更新订阅使用！ |
 | 2026-12-12 | [XingDaoMeng星岛梦机场](https://vpspo.net/introductions/xingdaomeng/) | [机房起火抢修后，节点和登录基本恢复](https://vpspo.net/news/20261212-xingdaomeng-datacenter-recovery/)<br>因为机房管理人员的疏忽导致机房燃烧，目前正在重启和恢复机器，实在抱歉各位带来的困扰，我们会尽快抢修恢复 节点和登录基本上恢复了，有问题的都反馈给客服 |
 | 2026-12-12 | [GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/) | [联通主线路故障，受影响流量已切至备用线路](https://vpspo.net/news/20261212-guga-cug-failover/)<br>尊敬的用户： 接上游运营商中国联通（CUG）通知，由于部分网络设备出现异常，与网管系统失去连接，导致主线路服务受到影响。目前联通工程师正在联合总部进行紧急处理及路由调整。 为尽可能… |
 | 2026-12-12 | [Mitce机场](https://vpspo.net/introductions/mitce/) | [2.0版本进入最后收尾，即将正式发布](https://vpspo.net/news/20261212-mitce-v2-coming-soon/)<br>朋友们，大家好： 非常抱歉，这段时间给大家带来了不好的使用体验。因为遇到了一些客观的不可抗力因素，我们被迫经历了一段艰难的调整期。 好在最艰难的时刻马上就要过去了。目前我们的 2.… |
