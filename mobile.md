@@ -8,7 +8,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-48 条推荐 · 47 家机场 · 37 家实机测评 · 124 条新闻  
+48 条推荐 · 47 家机场 · 37 家实机测评 · 125 条新闻  
 🕒 公开内容更新：`2026-12-27`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -70,6 +70,12 @@
 
 ## 📰 最新机场新闻
 
+**[9527机场](https://vpspo.net/introductions/9527/)** · 2026-12-27  
+[新增13条线路支持5种协议，请刷新订阅](https://vpspo.net/news/20261227-9527-new-13-routes/)  
+📢 线路更新通知 新增 13 条线路，支持 5 种协议。 专线、中转、透传、直连 多种传输方式。 请刷新订阅，或重新官网手动获取订阅，即可查看并使用新增线路。 🌐防丢失导航页: 9…
+
+---
+
 **[KenDeJi肯の机机场](https://vpspo.net/introductions/kendeji/)** · 2026-12-27  
 [高峰参数优化提升长连接稳定性，无需更新](https://vpspo.net/news/#news-20261227-kendeji-peak-optimization)  
 进一步通过多次高峰采样调整参数优化，拉高延迟的稳定性和长连接的稳定性，无需更新
@@ -124,13 +130,13 @@
 
 ---
 
+<details><summary>更多历史新闻（115 条）</summary>
+
 **[LiangXin良心云机场](https://vpspo.net/introductions/liangxin/)** · 2026-12-25  
 [元旦7折优惠及新加坡节点降至0.5x起](https://vpspo.net/news/20261225-liangxin-newyear-sg-multiplier/)  
 🎆 🎇 🎆 🎇 🎆 良心云 · 2027元旦礼遇 岁启新章，畅连世界。 值此2027年元旦来临之际，为感谢广大用户一直以来的信任与支持，良心云特别推出元旦限时优惠活动。 以诚意回馈…
 
 ---
-
-<details><summary>更多历史新闻（114 条）</summary>
 
 **[NianYun念云机场](https://vpspo.net/introductions/nianyun/)** · 2026-12-25  
 [双旦周期8.5折、一次性9.3折至元旦](https://vpspo.net/news/20261225-nianyun-christmas-newyear-offers/)  
@@ -2996,7 +3002,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-27**：同步 VPSPO 正式公开数据（48 条推荐 / 37 家实机测评 / 124 条新闻）
+- **2026-12-27**：同步 VPSPO 正式公开数据（48 条推荐 / 37 家实机测评 / 125 条新闻）
 
 </details>
 
