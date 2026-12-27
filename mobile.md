@@ -8,7 +8,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-48 条推荐 · 47 家机场 · 37 家实机测评 · 125 条新闻  
+48 条推荐 · 47 家机场 · 37 家实机测评 · 126 条新闻  
 🕒 公开内容更新：`2026-12-27`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -70,6 +70,12 @@
 
 ## 📰 最新机场新闻
 
+**[Taffy塔菲云机场](https://vpspo.net/introductions/taffy/)** · 2026-12-27  
+[元旦活动改至31日，8折码31日截止](https://vpspo.net/news/20261227-taffy-newyear-schedule-update/)  
+🧭元旦活动时间更改为31日 跨年夜19.00—1月1日23.00 ➕元旦活动将不会发售独立套餐，我们计划增加小部分名额至圣诞限定，圣诞全品类限定即将返场。 😢八折折扣31号截止。
+
+---
+
 **[9527机场](https://vpspo.net/introductions/9527/)** · 2026-12-27  
 [新增13条线路支持5种协议，请刷新订阅](https://vpspo.net/news/20261227-9527-new-13-routes/)  
 📢 线路更新通知 新增 13 条线路，支持 5 种协议。 专线、中转、透传、直连 多种传输方式。 请刷新订阅，或重新官网手动获取订阅，即可查看并使用新增线路。 🌐防丢失导航页: 9…
@@ -124,13 +130,13 @@
 
 ---
 
+<details><summary>更多历史新闻（116 条）</summary>
+
 **[KenDeJi肯の机机场](https://vpspo.net/introductions/kendeji/)** · 2026-12-25  
 [双节9折优惠码JOY10，至1月7日](https://vpspo.net/news/20261225-kendeji-christmas-newyear-coupon/)  
 🎄 圣诞遇元旦，双节惊喜接着来！ 把圣诞的快乐，延续到新的一年。✨ 专属优惠码 JOY10，为你的新年心愿加点福利。 🎁 结账时输入 JOY10，即可享受双节 9 折优惠。 截止日…
 
 ---
-
-<details><summary>更多历史新闻（115 条）</summary>
 
 **[LiangXin良心云机场](https://vpspo.net/introductions/liangxin/)** · 2026-12-25  
 [元旦7折优惠及新加坡节点降至0.5x起](https://vpspo.net/news/20261225-liangxin-newyear-sg-multiplier/)  
@@ -1817,7 +1823,7 @@ lanyun2027
 taffy双蛋盛宴
 ```
 
-🟢 剩5天
+🟢 剩4天
 适用条件：双诞限定盛典（2026.12.22 20:00 — 2027.01.01），结算页可一键填入
 
 ---
@@ -3002,7 +3008,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-27**：同步 VPSPO 正式公开数据（48 条推荐 / 37 家实机测评 / 125 条新闻）
+- **2026-12-27**：同步 VPSPO 正式公开数据（48 条推荐 / 37 家实机测评 / 126 条新闻）
 
 </details>
 

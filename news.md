@@ -1,9 +1,10 @@
 # 机场新闻完整历史索引
 
-共 **125** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
+共 **126** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-27 | [Taffy塔菲云机场](https://vpspo.net/introductions/taffy/) | [元旦活动改至31日，8折码31日截止](https://vpspo.net/news/20261227-taffy-newyear-schedule-update/)<br>🧭元旦活动时间更改为31日 跨年夜19.00—1月1日23.00 ➕元旦活动将不会发售独立套餐，我们计划增加小部分名额至圣诞限定，圣诞全品类限定即将返场。 😢八折折扣31号截止。 |
 | 2026-12-27 | [9527机场](https://vpspo.net/introductions/9527/) | [新增13条线路支持5种协议，请刷新订阅](https://vpspo.net/news/20261227-9527-new-13-routes/)<br>📢 线路更新通知 新增 13 条线路，支持 5 种协议。 专线、中转、透传、直连 多种传输方式。 请刷新订阅，或重新官网手动获取订阅，即可查看并使用新增线路。 🌐防丢失导航页: 9… |
 | 2026-12-27 | [KenDeJi肯の机机场](https://vpspo.net/introductions/kendeji/) | [高峰参数优化提升长连接稳定性，无需更新](https://vpspo.net/news/#news-20261227-kendeji-peak-optimization)<br>进一步通过多次高峰采样调整参数优化，拉高延迟的稳定性和长连接的稳定性，无需更新 |
 | 2026-12-26 | [StepFly阶跃云机场](https://vpspo.net/introductions/stepfly/) | [元旦全场6.5折至1月3日，每人限2次](https://vpspo.net/news/20261226-stepfly-newyear-65off/)<br>🎉 StepFly 元旦特惠开启 🎉 跨年福利来了，全场套餐 65 折！ 🏷 优惠码：stepfly65 💰 下单输入立减 35% 👤 每人限用 2 次 📅 活动截止：2027 年… |
