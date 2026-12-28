@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 440" width="1120" height="440" fill="none">
+  <rect width="1120" height="440" rx="20" fill="#F8FAFC"/>
+  <rect x="0.75" y="0.75" width="1118.5" height="438.5" rx="19.25" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="40" y="28" width="6" height="48" rx="3" fill="#EA580C"/>
+  <text x="58" y="50" font-size="19" font-weight="700" fill="#0F172A" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">小米澎湃 OS（HyperOS）应用安装权限核查流程示意图</text>
+  <text x="58" y="75" font-size="14" fill="#64748B" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">基于小米官方通用设置逻辑整理；具体菜单层级与云端校验行为因机型/版本/地区而异</text>
+  <rect x="856" y="31" width="224" height="28" rx="15" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="968" y="49" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1D4ED8" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">VPSPO 原创流程示意图（非实机截图）</text>
+  <g>
+    <rect x="40" y="118" width="242" height="240" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="58" y="136" width="54" height="26" rx="13" fill="#EA580C" fill-opacity="0.14"/>
+    <text x="85" y="154" text-anchor="middle" font-size="12.5" font-weight="700" fill="#EA580C" font-family="system-ui,-apple-system,sans-serif">STEP 1</text>
+    <text x="58" y="188" font-size="17" font-weight="700" fill="#0F172A" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">先核对包来源</text>
+    <line x1="58" y1="198" x2="264" y2="198" stroke="#F1F5F9" stroke-width="1.5"/>
+    <circle cx="62" cy="209" r="3" fill="#EA580C"/><text x="74" y="214" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">从官方发布页下载安装包</text><circle cx="62" cy="241" r="3" fill="#EA580C"/><text x="74" y="246" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">核对发布者与 SHA-256 值</text><circle cx="62" cy="273" r="3" fill="#EA580C"/><text x="74" y="278" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">切勿安装来路不明 APK</text><circle cx="62" cy="305" r="3" fill="#EA580C"/><text x="74" y="310" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">防篡改永远优先于跳过提示</text>
+  </g>
+  <path d="M286 238h12m-4-5 5 5-5 5" stroke="#EA580C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g>
+    <rect x="306" y="118" width="242" height="240" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="324" y="136" width="54" height="26" rx="13" fill="#EA580C" fill-opacity="0.14"/>
+    <text x="351" y="154" text-anchor="middle" font-size="12.5" font-weight="700" fill="#EA580C" font-family="system-ui,-apple-system,sans-serif">STEP 2</text>
+    <text x="324" y="188" font-size="17" font-weight="700" fill="#0F172A" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">授予安装权限</text>
+    <line x1="324" y1="198" x2="530" y2="198" stroke="#F1F5F9" stroke-width="1.5"/>
+    <circle cx="328" cy="209" r="3" fill="#EA580C"/><text x="340" y="214" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">打开「设置 → 应用设置」</text><circle cx="328" cy="241" r="3" fill="#EA580C"/><text x="340" y="246" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">或「隐私与安全 → 特殊权限」</text><circle cx="328" cy="273" r="3" fill="#EA580C"/><text x="340" y="278" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">找到「安装未知应用」</text><circle cx="328" cy="305" r="3" fill="#EA580C"/><text x="340" y="310" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">仅对浏览器/文件管理授权</text>
+  </g>
+  <path d="M552 238h12m-4-5 5 5-5 5" stroke="#EA580C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g>
+    <rect x="572" y="118" width="242" height="240" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="590" y="136" width="54" height="26" rx="13" fill="#EA580C" fill-opacity="0.14"/>
+    <text x="617" y="154" text-anchor="middle" font-size="12.5" font-weight="700" fill="#EA580C" font-family="system-ui,-apple-system,sans-serif">STEP 3</text>
+    <text x="590" y="188" font-size="17" font-weight="700" fill="#0F172A" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">核查系统提示</text>
+    <line x1="590" y1="198" x2="796" y2="198" stroke="#F1F5F9" stroke-width="1.5"/>
+    <circle cx="594" cy="209" r="3" fill="#EA580C"/><text x="606" y="214" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">留意纯净模式/安全守护提示</text><circle cx="594" cy="241" r="3" fill="#EA580C"/><text x="606" y="246" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">不同 HyperOS 版本菜单不同</text><circle cx="594" cy="273" r="3" fill="#EA580C"/><text x="606" y="278" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">国行与国际版校验策略不同</text><circle cx="594" cy="305" r="3" fill="#EA580C"/><text x="606" y="310" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">按屏幕实显项谨慎确认</text>
+  </g>
+  <path d="M818 238h12m-4-5 5 5-5 5" stroke="#EA580C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g>
+    <rect x="838" y="118" width="242" height="240" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="856" y="136" width="54" height="26" rx="13" fill="#EA580C" fill-opacity="0.14"/>
+    <text x="883" y="154" text-anchor="middle" font-size="12.5" font-weight="700" fill="#EA580C" font-family="system-ui,-apple-system,sans-serif">STEP 4</text>
+    <text x="856" y="188" font-size="17" font-weight="700" fill="#0F172A" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">完成与复原</text>
+    <line x1="856" y1="198" x2="1062" y2="198" stroke="#F1F5F9" stroke-width="1.5"/>
+    <circle cx="860" cy="209" r="3" fill="#EA580C"/><text x="872" y="214" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">安装完成后立即测试启动</text><circle cx="860" cy="241" r="3" fill="#EA580C"/><text x="872" y="246" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">建议关闭临时未知来源权限</text><circle cx="860" cy="273" r="3" fill="#EA580C"/><text x="872" y="278" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">如遇系统拦截勿强行绕过</text><circle cx="860" cy="305" r="3" fill="#EA580C"/><text x="872" y="310" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">先复核文件完整性与签名</text>
+  </g>
+  
+  <rect x="40" y="380" width="1040" height="38" rx="10" fill="#F1F5F9"/>
+  <text x="56" y="404" font-size="13" fill="#475569" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">提示：不同 HyperOS 版本的安全校验机制持续更新，不保证断网即可跳过云端安全检测。</text>
+</svg>

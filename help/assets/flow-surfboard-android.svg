@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 440" width="1120" height="440" fill="none">
+  <rect width="1120" height="440" rx="20" fill="#F8FAFC"/>
+  <rect x="0.75" y="0.75" width="1118.5" height="438.5" rx="19.25" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="40" y="28" width="6" height="48" rx="3" fill="#0D9488"/>
+  <text x="58" y="50" font-size="19" font-weight="700" fill="#0F172A" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">Surfboard Android 配置导入与连接流程示意图（mobile-2.38.0）</text>
+  <text x="58" y="75" font-size="14" fill="#64748B" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">支持通用 URL 托管配置导入及部分 Surge 规则语法兼容</text>
+  <rect x="856" y="31" width="224" height="28" rx="15" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="968" y="49" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1D4ED8" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">VPSPO 原创流程示意图（非实机截图）</text>
+  <g>
+    <rect x="40" y="118" width="242" height="240" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="58" y="136" width="54" height="26" rx="13" fill="#0D9488" fill-opacity="0.14"/>
+    <text x="85" y="154" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0D9488" font-family="system-ui,-apple-system,sans-serif">STEP 1</text>
+    <text x="58" y="188" font-size="17" font-weight="700" fill="#0F172A" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">安装官方 APK</text>
+    <line x1="58" y1="198" x2="264" y2="198" stroke="#F1F5F9" stroke-width="1.5"/>
+    <circle cx="62" cy="209" r="3" fill="#0D9488"/><text x="74" y="214" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">前往 getsurfboard Releases</text><circle cx="62" cy="241" r="3" fill="#0D9488"/><text x="74" y="246" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">按架构选 arm64-v8a APK</text><circle cx="62" cy="273" r="3" fill="#0D9488"/><text x="74" y="278" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">授予安装未知应用权限</text><circle cx="62" cy="305" r="3" fill="#0D9488"/><text x="74" y="310" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">完成安装并打开应用</text>
+  </g>
+  <path d="M286 238h12m-4-5 5 5-5 5" stroke="#0D9488" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g>
+    <rect x="306" y="118" width="242" height="240" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="324" y="136" width="54" height="26" rx="13" fill="#0D9488" fill-opacity="0.14"/>
+    <text x="351" y="154" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0D9488" font-family="system-ui,-apple-system,sans-serif">STEP 2</text>
+    <text x="324" y="188" font-size="17" font-weight="700" fill="#0F172A" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">导入 URL 配置</text>
+    <line x1="324" y1="198" x2="530" y2="198" stroke="#F1F5F9" stroke-width="1.5"/>
+    <circle cx="328" cy="209" r="3" fill="#0D9488"/><text x="340" y="214" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">复制机场提供的托管链接</text><circle cx="328" cy="241" r="3" fill="#0D9488"/><text x="340" y="246" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">切换底部「配置」标签</text><circle cx="328" cy="273" r="3" fill="#0D9488"/><text x="340" y="278" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">点击「+」→「从 URL 导入」</text><circle cx="328" cy="305" r="3" fill="#0D9488"/><text x="340" y="310" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">粘贴链接等待下载完成</text>
+  </g>
+  <path d="M552 238h12m-4-5 5 5-5 5" stroke="#0D9488" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g>
+    <rect x="572" y="118" width="242" height="240" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="590" y="136" width="54" height="26" rx="13" fill="#0D9488" fill-opacity="0.14"/>
+    <text x="617" y="154" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0D9488" font-family="system-ui,-apple-system,sans-serif">STEP 3</text>
+    <text x="590" y="188" font-size="17" font-weight="700" fill="#0F172A" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">激活并选节点</text>
+    <line x1="590" y1="198" x2="796" y2="198" stroke="#F1F5F9" stroke-width="1.5"/>
+    <circle cx="594" cy="209" r="3" fill="#0D9488"/><text x="606" y="214" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">点选刚导入的配置文件</text><circle cx="594" cy="241" r="3" fill="#0D9488"/><text x="606" y="246" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">进入「代理」页查看分组</text><circle cx="594" cy="273" r="3" fill="#0D9488"/><text x="606" y="278" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">点击测速按钮测试延迟</text><circle cx="594" cy="305" r="3" fill="#0D9488"/><text x="606" y="310" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">选择可用节点或自动组</text>
+  </g>
+  <path d="M818 238h12m-4-5 5 5-5 5" stroke="#0D9488" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g>
+    <rect x="838" y="118" width="242" height="240" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="856" y="136" width="54" height="26" rx="13" fill="#0D9488" fill-opacity="0.14"/>
+    <text x="883" y="154" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0D9488" font-family="system-ui,-apple-system,sans-serif">STEP 4</text>
+    <text x="856" y="188" font-size="17" font-weight="700" fill="#0F172A" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">启动 VPN 连接</text>
+    <line x1="856" y1="198" x2="1062" y2="198" stroke="#F1F5F9" stroke-width="1.5"/>
+    <circle cx="860" cy="209" r="3" fill="#0D9488"/><text x="872" y="214" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">切回「仪表盘」主页</text><circle cx="860" cy="241" r="3" fill="#0D9488"/><text x="872" y="246" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">点击右下角启动按钮</text><circle cx="860" cy="273" r="3" fill="#0D9488"/><text x="872" y="278" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">首次需同意系统 VPN 授权</text><circle cx="860" cy="305" r="3" fill="#0D9488"/><text x="872" y="310" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">浏览器实测访问验证连通</text>
+  </g>
+  
+  <rect x="40" y="380" width="1040" height="38" rx="10" fill="#F1F5F9"/>
+  <text x="56" y="404" font-size="13" fill="#475569" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">提示：Surfboard 为独立客户端，不同机场订阅格式兼容性以服务商说明及 getsurfboard.com 官方手册为准。</text>
+</svg>

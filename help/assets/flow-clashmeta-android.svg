@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 440" width="1120" height="440" fill="none">
+  <rect width="1120" height="440" rx="20" fill="#F8FAFC"/>
+  <rect x="0.75" y="0.75" width="1118.5" height="438.5" rx="19.25" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="40" y="28" width="6" height="48" rx="3" fill="#2563EB"/>
+  <text x="58" y="50" font-size="19" font-weight="700" fill="#0F172A" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">Clash Meta for Android 配置与连接流程示意图（v2.11.39）</text>
+  <text x="58" y="75" font-size="14" fill="#64748B" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">基于 Mihomo 内核；官方最低支持 Android 5.0（推荐 Android 7.0+）</text>
+  <rect x="856" y="31" width="224" height="28" rx="15" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="968" y="49" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1D4ED8" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">VPSPO 原创流程示意图（非实机截图）</text>
+  <g>
+    <rect x="40" y="118" width="242" height="240" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="58" y="136" width="54" height="26" rx="13" fill="#2563EB" fill-opacity="0.14"/>
+    <text x="85" y="154" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2563EB" font-family="system-ui,-apple-system,sans-serif">STEP 1</text>
+    <text x="58" y="188" font-size="17" font-weight="700" fill="#0F172A" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">按架构安装</text>
+    <line x1="58" y1="198" x2="264" y2="198" stroke="#F1F5F9" stroke-width="1.5"/>
+    <circle cx="62" cy="209" r="3" fill="#2563EB"/><text x="74" y="214" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">前往 MetaCubeX Releases</text><circle cx="62" cy="241" r="3" fill="#2563EB"/><text x="74" y="246" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">选 arm64-v8a-release.apk</text><circle cx="62" cy="273" r="3" fill="#2563EB"/><text x="74" y="278" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">老机型选 armeabi-v7a</text><circle cx="62" cy="305" r="3" fill="#2563EB"/><text x="74" y="310" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">完成安装并打开应用</text>
+  </g>
+  <path d="M286 238h12m-4-5 5 5-5 5" stroke="#2563EB" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g>
+    <rect x="306" y="118" width="242" height="240" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="324" y="136" width="54" height="26" rx="13" fill="#2563EB" fill-opacity="0.14"/>
+    <text x="351" y="154" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2563EB" font-family="system-ui,-apple-system,sans-serif">STEP 2</text>
+    <text x="324" y="188" font-size="17" font-weight="700" fill="#0F172A" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">新建 URL 配置</text>
+    <line x1="324" y1="198" x2="530" y2="198" stroke="#F1F5F9" stroke-width="1.5"/>
+    <circle cx="328" cy="209" r="3" fill="#2563EB"/><text x="340" y="214" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">主页点击「配置」入口</text><circle cx="328" cy="241" r="3" fill="#2563EB"/><text x="340" y="246" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">右上角「+」→「从 URL 导入」</text><circle cx="328" cy="273" r="3" fill="#2563EB"/><text x="340" y="278" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">填入名称与订阅 URL</text><circle cx="328" cy="305" r="3" fill="#2563EB"/><text x="340" y="310" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">点击右上角保存并拉取</text>
+  </g>
+  <path d="M552 238h12m-4-5 5 5-5 5" stroke="#2563EB" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g>
+    <rect x="572" y="118" width="242" height="240" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="590" y="136" width="54" height="26" rx="13" fill="#2563EB" fill-opacity="0.14"/>
+    <text x="617" y="154" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2563EB" font-family="system-ui,-apple-system,sans-serif">STEP 3</text>
+    <text x="590" y="188" font-size="17" font-weight="700" fill="#0F172A" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">单选激活配置</text>
+    <line x1="590" y1="198" x2="796" y2="198" stroke="#F1F5F9" stroke-width="1.5"/>
+    <circle cx="594" cy="209" r="3" fill="#2563EB"/><text x="606" y="214" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">返回「配置」列表页</text><circle cx="594" cy="241" r="3" fill="#2563EB"/><text x="606" y="246" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">点选新配置左侧单选圆点</text><circle cx="594" cy="273" r="3" fill="#2563EB"/><text x="606" y="278" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">确认列表显示已选中状态</text><circle cx="594" cy="305" r="3" fill="#2563EB"/><text x="606" y="310" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">返回主界面准备启动</text>
+  </g>
+  <path d="M818 238h12m-4-5 5 5-5 5" stroke="#2563EB" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g>
+    <rect x="838" y="118" width="242" height="240" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="856" y="136" width="54" height="26" rx="13" fill="#2563EB" fill-opacity="0.14"/>
+    <text x="883" y="154" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2563EB" font-family="system-ui,-apple-system,sans-serif">STEP 4</text>
+    <text x="856" y="188" font-size="17" font-weight="700" fill="#0F172A" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">启动并选节点</text>
+    <line x1="856" y1="198" x2="1062" y2="198" stroke="#F1F5F9" stroke-width="1.5"/>
+    <circle cx="860" cy="209" r="3" fill="#2563EB"/><text x="872" y="214" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">点击顶部「已停止」卡片</text><circle cx="860" cy="241" r="3" fill="#2563EB"/><text x="872" y="246" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">首次授权系统 VPN 连接</text><circle cx="860" cy="273" r="3" fill="#2563EB"/><text x="872" y="278" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">进入「代理」选节点测速</text><circle cx="860" cy="305" r="3" fill="#2563EB"/><text x="872" y="310" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">通过网页访问验证连通</text>
+  </g>
+  
+  <rect x="40" y="380" width="1040" height="38" rx="10" fill="#F1F5F9"/>
+  <text x="56" y="404" font-size="13" fill="#475569" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">提示：未点选配置单选框直接启动会提示配置为空；若导入报格式错误请先确认机场提供的是 Clash 订阅。</text>
+</svg>

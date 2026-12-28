@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 440" width="1120" height="440" fill="none">
+  <rect width="1120" height="440" rx="20" fill="#F8FAFC"/>
+  <rect x="0.75" y="0.75" width="1118.5" height="438.5" rx="19.25" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="40" y="28" width="6" height="48" rx="3" fill="#0F766E"/>
+  <text x="58" y="50" font-size="19" font-weight="700" fill="#0F172A" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">OpenWrt 路由器 OpenClash 安装与配置流程示意图（v0.48.002）</text>
+  <text x="58" y="75" font-size="14" fill="#64748B" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">官方 Release 同时提供传统 opkg（.ipk）与新版 OpenWrt apk（.apk）安装包</text>
+  <rect x="856" y="31" width="224" height="28" rx="15" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="968" y="49" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1D4ED8" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">VPSPO 原创流程示意图（非实机截图）</text>
+  <g>
+    <rect x="40" y="118" width="242" height="240" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="58" y="136" width="54" height="26" rx="13" fill="#0F766E" fill-opacity="0.14"/>
+    <text x="85" y="154" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0F766E" font-family="system-ui,-apple-system,sans-serif">STEP 1</text>
+    <text x="58" y="188" font-size="17" font-weight="700" fill="#0F172A" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">确认包管理器</text>
+    <line x1="58" y1="198" x2="264" y2="198" stroke="#F1F5F9" stroke-width="1.5"/>
+    <circle cx="62" cy="209" r="3" fill="#0F766E"/><text x="74" y="214" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">登录 OpenWrt / SSH 终端</text><circle cx="62" cy="241" r="3" fill="#0F766E"/><text x="74" y="246" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">传统版本使用 opkg（.ipk）</text><circle cx="62" cy="273" r="3" fill="#0F766E"/><text x="74" y="278" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">使用 apk 的固件选 .apk</text><circle cx="62" cy="305" r="3" fill="#0F766E"/><text x="74" y="310" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">从项目发布页下载安装包</text>
+  </g>
+  <path d="M286 238h12m-4-5 5 5-5 5" stroke="#0F766E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g>
+    <rect x="306" y="118" width="242" height="240" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="324" y="136" width="54" height="26" rx="13" fill="#0F766E" fill-opacity="0.14"/>
+    <text x="351" y="154" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0F766E" font-family="system-ui,-apple-system,sans-serif">STEP 2</text>
+    <text x="324" y="188" font-size="17" font-weight="700" fill="#0F172A" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">先装依赖再装插件</text>
+    <line x1="324" y1="198" x2="530" y2="198" stroke="#F1F5F9" stroke-width="1.5"/>
+    <circle cx="328" cy="209" r="3" fill="#0F766E"/><text x="340" y="214" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">核对空间和防火墙版本</text><circle cx="328" cy="241" r="3" fill="#0F766E"/><text x="340" y="246" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">按项目说明安装依赖</text><circle cx="328" cy="273" r="3" fill="#0F766E"/><text x="340" y="278" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">再安装 .ipk 或 .apk 插件</text><circle cx="328" cy="305" r="3" fill="#0F766E"/><text x="340" y="310" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">按架构安装 Mihomo 内核</text>
+  </g>
+  <path d="M552 238h12m-4-5 5 5-5 5" stroke="#0F766E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g>
+    <rect x="572" y="118" width="242" height="240" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="590" y="136" width="54" height="26" rx="13" fill="#0F766E" fill-opacity="0.14"/>
+    <text x="617" y="154" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0F766E" font-family="system-ui,-apple-system,sans-serif">STEP 3</text>
+    <text x="590" y="188" font-size="17" font-weight="700" fill="#0F172A" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">导入订阅配置</text>
+    <line x1="590" y1="198" x2="796" y2="198" stroke="#F1F5F9" stroke-width="1.5"/>
+    <circle cx="594" cy="209" r="3" fill="#0F766E"/><text x="606" y="214" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">进入「服务 → OpenClash」</text><circle cx="594" cy="241" r="3" fill="#0F766E"/><text x="606" y="246" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">配置订阅添加机场 URL</text><circle cx="594" cy="273" r="3" fill="#0F766E"/><text x="606" y="278" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">慎用不受信任在线转换站</text><circle cx="594" cy="305" r="3" fill="#0F766E"/><text x="606" y="310" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">避免泄露明文订阅凭证</text>
+  </g>
+  <path d="M818 238h12m-4-5 5 5-5 5" stroke="#0F766E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g>
+    <rect x="838" y="118" width="242" height="240" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="856" y="136" width="54" height="26" rx="13" fill="#0F766E" fill-opacity="0.14"/>
+    <text x="883" y="154" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0F766E" font-family="system-ui,-apple-system,sans-serif">STEP 4</text>
+    <text x="856" y="188" font-size="17" font-weight="700" fill="#0F172A" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">模式选择与验证</text>
+    <line x1="856" y1="198" x2="1062" y2="198" stroke="#F1F5F9" stroke-width="1.5"/>
+    <circle cx="860" cy="209" r="3" fill="#0F766E"/><text x="872" y="214" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">按固件选 Fake-IP / Redir</text><circle cx="860" cy="241" r="3" fill="#0F766E"/><text x="872" y="246" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">保存配置并点击启动</text><circle cx="860" cy="273" r="3" fill="#0F766E"/><text x="872" y="278" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">打开控制面板测速选节点</text><circle cx="860" cy="305" r="3" fill="#0F766E"/><text x="872" y="310" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">局域网终端实测连通与 DNS</text>
+  </g>
+  
+  <rect x="40" y="380" width="1040" height="38" rx="10" fill="#F1F5F9"/>
+  <text x="56" y="404" font-size="13" fill="#475569" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">提示：OpenWrt 固件分支与硬件架构众多，依赖包与防火墙（fw3/fw4）配置请以 OpenClash 官方 Wiki 为准。</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 440" width="1120" height="440" fill="none">
+  <rect width="1120" height="440" rx="20" fill="#F8FAFC"/>
+  <rect x="0.75" y="0.75" width="1118.5" height="438.5" rx="19.25" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="40" y="28" width="6" height="48" rx="3" fill="#1D4ED8"/>
+  <text x="58" y="50" font-size="19" font-weight="700" fill="#0F172A" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">Surge for Mac 配置导入、代理模式与诊断流程示意图</text>
+  <text x="58" y="75" font-size="14" fill="#64748B" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">基于 Surge 官方手册整理；支持系统代理、增强模式（Enhanced Mode）与请求诊断</text>
+  <rect x="856" y="31" width="224" height="28" rx="15" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="968" y="49" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1D4ED8" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">VPSPO 原创流程示意图（非实机截图）</text>
+  <g>
+    <rect x="40" y="118" width="242" height="240" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="58" y="136" width="54" height="26" rx="13" fill="#1D4ED8" fill-opacity="0.14"/>
+    <text x="85" y="154" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1D4ED8" font-family="system-ui,-apple-system,sans-serif">STEP 1</text>
+    <text x="58" y="188" font-size="17" font-weight="700" fill="#0F172A" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">官网下载激活</text>
+    <line x1="58" y1="198" x2="264" y2="198" stroke="#F1F5F9" stroke-width="1.5"/>
+    <circle cx="62" cy="209" r="3" fill="#1D4ED8"/><text x="74" y="214" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">前往 nssurge.com 获取</text><circle cx="62" cy="241" r="3" fill="#1D4ED8"/><text x="74" y="246" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">检查对应 macOS 版本要求</text><circle cx="62" cy="273" r="3" fill="#1D4ED8"/><text x="74" y="278" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">拖入 Applications 安装</text><circle cx="62" cy="305" r="3" fill="#1D4ED8"/><text x="74" y="310" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">按官方指引完成授权激活</text>
+  </g>
+  <path d="M286 238h12m-4-5 5 5-5 5" stroke="#1D4ED8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g>
+    <rect x="306" y="118" width="242" height="240" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="324" y="136" width="54" height="26" rx="13" fill="#1D4ED8" fill-opacity="0.14"/>
+    <text x="351" y="154" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1D4ED8" font-family="system-ui,-apple-system,sans-serif">STEP 2</text>
+    <text x="324" y="188" font-size="17" font-weight="700" fill="#0F172A" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">导入托管配置</text>
+    <line x1="324" y1="198" x2="530" y2="198" stroke="#F1F5F9" stroke-width="1.5"/>
+    <circle cx="328" cy="209" r="3" fill="#1D4ED8"/><text x="340" y="214" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">复制机场 Surge 托管链接</text><circle cx="328" cy="241" r="3" fill="#1D4ED8"/><text x="340" y="246" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">菜单栏点击配置管理入口</text><circle cx="328" cy="273" r="3" fill="#1D4ED8"/><text x="340" y="278" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">选「从 URL 安装配置」</text><circle cx="328" cy="305" r="3" fill="#1D4ED8"/><text x="340" y="310" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">下载完成后切换为当前配置</text>
+  </g>
+  <path d="M552 238h12m-4-5 5 5-5 5" stroke="#1D4ED8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g>
+    <rect x="572" y="118" width="242" height="240" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="590" y="136" width="54" height="26" rx="13" fill="#1D4ED8" fill-opacity="0.14"/>
+    <text x="617" y="154" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1D4ED8" font-family="system-ui,-apple-system,sans-serif">STEP 3</text>
+    <text x="590" y="188" font-size="17" font-weight="700" fill="#0F172A" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">模式与策略组</text>
+    <line x1="590" y1="198" x2="796" y2="198" stroke="#F1F5F9" stroke-width="1.5"/>
+    <circle cx="594" cy="209" r="3" fill="#1D4ED8"/><text x="606" y="214" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">切换为「规则模式」分流</text><circle cx="594" cy="241" r="3" fill="#1D4ED8"/><text x="606" y="246" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">按需开启「设为系统代理」</text><circle cx="594" cy="273" r="3" fill="#1D4ED8"/><text x="606" y="278" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">需接管非系统代理时开增强</text><circle cx="594" cy="305" r="3" fill="#1D4ED8"/><text x="606" y="310" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">在策略组中测速选择节点</text>
+  </g>
+  <path d="M818 238h12m-4-5 5 5-5 5" stroke="#1D4ED8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g>
+    <rect x="838" y="118" width="242" height="240" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="856" y="136" width="54" height="26" rx="13" fill="#1D4ED8" fill-opacity="0.14"/>
+    <text x="883" y="154" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1D4ED8" font-family="system-ui,-apple-system,sans-serif">STEP 4</text>
+    <text x="856" y="188" font-size="17" font-weight="700" fill="#0F172A" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">状态与请求排查</text>
+    <line x1="856" y1="198" x2="1062" y2="198" stroke="#F1F5F9" stroke-width="1.5"/>
+    <circle cx="860" cy="209" r="3" fill="#1D4ED8"/><text x="872" y="214" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">首页概览查看吞吐与状态</text><circle cx="860" cy="241" r="3" fill="#1D4ED8"/><text x="872" y="246" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">打开「活动/请求」列表</text><circle cx="860" cy="273" r="3" fill="#1D4ED8"/><text x="872" y="278" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">核对目标域名命中的策略</text><circle cx="860" cy="305" r="3" fill="#1D4ED8"/><text x="872" y="310" font-size="14" fill="#334155" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">依日志定位规则或节点问题</text>
+  </g>
+  
+  <rect x="40" y="380" width="1040" height="38" rx="10" fill="#F1F5F9"/>
+  <text x="56" y="404" font-size="13" fill="#475569" font-family="system-ui,-apple-system,PingFang SC,Microsoft YaHei,sans-serif">提示：增强模式会接管更底层路由，请确认未与其他虚拟网卡/TUN 客户端同时开启以免冲突。</text>
+</svg>
