@@ -8,8 +8,8 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-48 条推荐 · 47 家机场 · 37 家实机测评 · 128 条新闻  
-🕒 公开内容更新：`2026-12-27`  
+48 条推荐 · 47 家机场 · 37 家实机测评 · 131 条新闻  
+🕒 公开内容更新：`2026-12-28`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
 📖 **新手指南**：[进入完整图文教程（85 篇）](help/README.md) ｜ [📱 客户端教程](help/clients/README.md) ｜ [❓ 常见问题](help/faq/README.md)
@@ -72,6 +72,24 @@
 
 ## 📰 最新机场新闻
 
+**[HuaHai花海云机场](https://vpspo.net/introductions/huahai/)** · 2026-12-28  
+[更新订阅请关闭梯子，勿挂代理更新](https://vpspo.net/news/#news-20261228-huahai-update-sub-without-proxy)  
+不要挂梯子更新订阅，关闭梯子更新
+
+---
+
+**[Jeeyio鸡油机场](https://vpspo.net/introductions/jeeyio/)** · 2026-12-28  
+[GM/NB线路节点已恢复正常倍率](https://vpspo.net/news/#news-20261228-jeeyio-gm-nb-rate-restored)  
+GM/NB线路节点已恢复正常倍率，刷新订阅后正常显示
+
+---
+
+**[CrushCloud云机场](https://vpspo.net/introductions/crush/)** · 2026-12-28  
+[EMBY上游暂时联系不上，需等待恢复](https://vpspo.net/news/#news-20261228-crushcloud-emby-upstream-unavailable)  
+EMBY上游暂时联系不上 只能等
+
+---
+
 **[Taffy塔菲云机场](https://vpspo.net/introductions/taffy/)** · 2026-12-27  
 [元旦活动改至31日，8折码31日截止](https://vpspo.net/news/20261227-taffy-newyear-schedule-update/)  
 🧭元旦活动时间更改为31日 跨年夜19.00—1月1日23.00 ➕元旦活动将不会发售独立套餐，我们计划增加小部分名额至圣诞限定，圣诞全品类限定即将返场。 😢八折折扣31号截止。
@@ -114,6 +132,8 @@
 
 ---
 
+<details><summary>更多历史新闻（121 条）</summary>
+
 **[YifenCloud一分机场](https://vpspo.net/introductions/yifen/)** · 2026-12-25  
 [新增AWS新加坡节点，AI可用须更新订阅](https://vpspo.net/news/20261225-yifen-aws-sg-nodes/)  
 🥰节点新增公告 1、新增AWS新加坡节点 2、AWS新加坡适合联通和电信用户 3、这几个节点Gemini、Muse、GPT等AI可用 🤘注意：此次新增需要更新订阅后才会生效，请务必…
@@ -131,8 +151,6 @@
 本站新增收录 QiHao七号星球机场的两个官网入口及介绍文章。 最新地址：qhxq.bid 官网地址：7p-p.com 介绍文章收录了套餐信息、三网测速、AI 与流媒体解锁报告及落…
 
 ---
-
-<details><summary>更多历史新闻（118 条）</summary>
 
 **[KenDeJi肯の机机场](https://vpspo.net/introductions/kendeji/)** · 2026-12-25  
 [双节9折优惠码JOY10，至1月7日](https://vpspo.net/news/20261225-kendeji-christmas-newyear-coupon/)  
@@ -3032,11 +3050,11 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 ## 🗓️ 历史更新记录
 
-当前正式公开版本内容日期：`2026-12-27`。完整历史见 [CHANGELOG.md](CHANGELOG.md)。
+当前正式公开版本内容日期：`2026-12-28`。完整历史见 [CHANGELOG.md](CHANGELOG.md)。
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-27**：同步 VPSPO 正式公开数据（48 条推荐 / 37 家实机测评 / 128 条新闻）
+- **2026-12-28**：同步 VPSPO 正式公开数据（48 条推荐 / 37 家实机测评 / 131 条新闻）
 
 </details>
 
