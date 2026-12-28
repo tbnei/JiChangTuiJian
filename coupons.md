@@ -13,6 +13,7 @@
 | 2026-12-25 | [NianYun念云机场](https://to.iix.im/xny01) | `Snow2027` | [8.5折 普通及专线周期套餐（月付、季付）](https://vpspo.net/news/20261225-nianyun-christmas-newyear-offers/) | 2027-01-01（🟢 剩4天） |
 | 2026-12-25 | [NIVA Network机场](https://to.iix.im/niva03) | `NIVA2027` | [7.5折 NIVA/MIO新购及续费（含一次性，不含流量重置）](https://vpspo.net/news/20261225-niva-christmas-newyear-offer/) | 2027-01-01（🟢 剩4天） |
 | 2026-12-25 | [DengTa灯塔加速器机场](https://to.iix.im/dt01) | `DKSSFF7ZTUT5` | [7.5折 全场套餐](https://vpspo.net/news/20261225-dengta-christmas-newyear-offer/) | 2027-01-01（🟢 剩4天） |
+| 2026-12-24 | QiHao七号星球机场 | `YDKLN` | [7.0折 年付套餐](https://vpspo.net/news/20261224-qihao-newyear-sale/) | 2027-01-02（🟢 剩5天） |
 | 2026-12-24 | [YifenCloud一分机场](https://to.iix.im/yf01) | `New Year's Day Welfare Shopping` | [8.0折 全场套餐](https://vpspo.net/news/20261224-yifen-newyear-welfare/) | 2027-01-05（🟢 剩8天） |
 | 2026-12-24 | [peiqianjichang赔钱机场](https://to.iix.im/pq02) | `恭喜通关2026` | [7.0折 全场套餐](https://vpspo.net/news/20261224-peiqian-newyear-70-off/) | 2027-01-03（🟢 剩6天） |
 | 2026-12-24 | [ChuiXueCloud吹雪云机场](https://to.iix.im/cx01) | `元旦` | [7.5折 所有套餐](https://vpspo.net/news/20261224-chuixue-newyear-coupon/) | 2027-01-03（🟢 剩6天） |

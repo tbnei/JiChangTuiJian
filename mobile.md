@@ -8,7 +8,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-48 条推荐 · 47 家机场 · 37 家实机测评 · 127 条新闻  
+48 条推荐 · 47 家机场 · 37 家实机测评 · 128 条新闻  
 🕒 公开内容更新：`2026-12-27`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -130,7 +130,7 @@
 
 ---
 
-<details><summary>更多历史新闻（117 条）</summary>
+<details><summary>更多历史新闻（118 条）</summary>
 
 **[KenDeJi肯の机机场](https://vpspo.net/introductions/kendeji/)** · 2026-12-25  
 [双节9折优惠码JOY10，至1月7日](https://vpspo.net/news/20261225-kendeji-christmas-newyear-coupon/)  
@@ -171,6 +171,12 @@
 **[FlowerCloud花云机场](https://vpspo.net/introductions/FlowerCloud/)** · 2026-12-25  
 [南部入口计算资源升级，凌晨多次短时中断](https://vpspo.net/news/20261225-flowercloud-south-entry-upgrade/)  
 尊敬的 FlowerCloud 用户： 我们将于北京时间 2026/12/25 01:30～2026/12/25 04:30 对南部入口进行计算资源升级，期间将会有多次 5~10…
+
+---
+
+**[QiHao七号星球机场](https://vpspo.net/introductions/qihao/)** · 2026-12-24  
+[双旦跨年7折起，官方客户端上线](https://vpspo.net/news/20261224-qihao-newyear-sale/)  
+🚀 七号星球 · 双旦跨年狂欢（2026.12.24 — 2027.01.02）年度冰点 7 折起，官方客户端同步首发！ 1️⃣ 限时特惠 · 抄底锁价 月付 9 折（通用）：YD…
 
 ---
 
@@ -1636,6 +1642,20 @@ DKSSFF7ZTUT5
 
 ---
 
+**QiHao七号星球机场** · 2026-12-24  
+[双旦跨年7折起，官方客户端上线](https://vpspo.net/news/20261224-qihao-newyear-sale/)
+
+7.0折 · 年付套餐
+
+```text
+YDKLN
+```
+
+🟢 剩5天
+适用条件：双旦跨年狂欢（2026.12.24 — 2027.01.02）；另提供季付8折 YDKLJ、月付通用9折 YDKL
+
+---
+
 **[YifenCloud一分机场](https://to.iix.im/yf01)** · 2026-12-24  
 [圣诞元旦全场8折，活动至1月5日](https://vpspo.net/news/20261224-yifen-newyear-welfare/)
 
@@ -3014,7 +3034,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-27**：同步 VPSPO 正式公开数据（48 条推荐 / 37 家实机测评 / 127 条新闻）
+- **2026-12-27**：同步 VPSPO 正式公开数据（48 条推荐 / 37 家实机测评 / 128 条新闻）
 
 </details>
 

@@ -16,7 +16,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 - 🌐 **正式测评网站**：[https://vpspo.net/](https://vpspo.net/)
 - 🧭 **永久官方导航**：[https://vpspo.com/](https://vpspo.com/)
-- 📈 **公开数据统计**：共 **48** 条推荐记录（**47** 家独立机场）｜**37** 家实机测评｜**127** 条正式新闻｜**89** 篇机场介绍
+- 📈 **公开数据统计**：共 **48** 条推荐记录（**47** 家独立机场）｜**37** 家实机测评｜**128** 条正式新闻｜**89** 篇机场介绍
 - 🕒 **最后一次真实公开内容更新**：`2026-12-27`
 
 💬 **参与 VPSPO 社区建设**：[贡献指南](CONTRIBUTING.md) ｜ [✈️ 推荐/申测](https://github.com/tbnei/JiChangTuiJian/issues/new?template=01-airport-recommend.yml) ｜ [📢 机场新闻](https://github.com/tbnei/JiChangTuiJian/issues/new?template=02-airport-news.yml) ｜ [💰 价格/优惠码](https://github.com/tbnei/JiChangTuiJian/issues/new?template=03-price-coupon.yml) ｜ [🚨 异常/风险](https://github.com/tbnei/JiChangTuiJian/issues/new?template=04-airport-risk.yml) ｜ [📊 测评纠错](https://github.com/tbnei/JiChangTuiJian/issues/new?template=05-review-feedback.yml) ｜ [💡 网站建议](https://github.com/tbnei/JiChangTuiJian/issues/new?template=06-site-suggestion.yml)
@@ -54,7 +54,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | 2026-12-25 | [KenDeJi肯の机机场](https://vpspo.net/introductions/kendeji/) | [25日14-15点多区域底层安全维护](https://vpspo.net/news/20261225-kendeji-security-maintenance/)<br>【重要通知】底层安全维护及服务短暂中断公告 尊敬的用户： 您好！ 为保障服务的安全性与稳定性，及时消除底层虚拟化组件存在的高危安全隐患，我们的上游基础设施服务商将于今日进行紧急安全… |
 | 2026-12-25 | [QiHao七号星球机场](https://vpspo.net/introductions/qihao/) | [新增机场官网入口与介绍文章](https://vpspo.net/news/20261225-qihao-official-directory-added/)<br>本站新增收录 QiHao七号星球机场的两个官网入口及介绍文章。 最新地址：qhxq.bid 官网地址：7p-p.com 介绍文章收录了套餐信息、三网测速、AI 与流媒体解锁报告及落… |
 
-<details><summary>展开更多历史新闻（共 117 条，或查看完整 <a href="news.md">news.md</a>）</summary>
+<details><summary>展开更多历史新闻（共 118 条，或查看完整 <a href="news.md">news.md</a>）</summary>
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
@@ -65,6 +65,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | 2026-12-25 | [DengTa灯塔加速器机场](https://vpspo.net/introductions/dengta/) | [圣诞跨年全场75折，优惠至1月1日](https://vpspo.net/news/20261225-dengta-christmas-newyear-offer/) — 今晚平安夜，我们可能比你爸妈还盼着你有对象。 为了鼓励大家出门约会，今晚的约会经费，灯塔也给大家凑点。 🎁 灯塔加速器 · 圣诞 & 元旦跨年特惠 🏷 全场 75 折 🎫 优惠码：… |
 | 2026-12-25 | [NIVA Network机场](https://vpspo.net/introductions/niva/) | [订阅直连升级，无需代理可秒更新](https://vpspo.net/news/20261225-niva-direct-subscription-upgrade/) — ⚡️ NIVA 订阅直连升级 三网双程优化线路反代订阅，无需代理，直连秒更新。需前往官网重新导入。 官网暂无反代计划。 如需专属直连域名，可提交工单并提供自有服务器的临时 SSH… |
 | 2026-12-25 | [FlowerCloud花云机场](https://vpspo.net/introductions/FlowerCloud/) | [南部入口计算资源升级，凌晨多次短时中断](https://vpspo.net/news/20261225-flowercloud-south-entry-upgrade/) — 尊敬的 FlowerCloud 用户： 我们将于北京时间 2026/12/25 01:30～2026/12/25 04:30 对南部入口进行计算资源升级，期间将会有多次 5~10… |
+| 2026-12-24 | [QiHao七号星球机场](https://vpspo.net/introductions/qihao/) | [双旦跨年7折起，官方客户端上线](https://vpspo.net/news/20261224-qihao-newyear-sale/) — 🚀 七号星球 · 双旦跨年狂欢（2026.12.24 — 2027.01.02）年度冰点 7 折起，官方客户端同步首发！ 1️⃣ 限时特惠 · 抄底锁价 月付 9 折（通用）：YD… |
 | 2026-12-24 | [YifenCloud一分机场](https://vpspo.net/introductions/yifen/) | [圣诞元旦全场8折，活动至1月5日](https://vpspo.net/news/20261224-yifen-newyear-welfare/) — 🥳活动来啦！！！🥳 🙂 Merry Christmas & Happy New Year! & 8折🙂 🎉 优惠券（点击即可复制） ☝️☝️☝️ New Year's Day We… |
 | 2026-12-24 | [69Yun 69云机场](https://vpspo.net/introductions/69yun/) | [Emby3更新服务器，异常请重新添加账号](https://vpspo.net/news/#news-20261224-69yun-emby3-server-update) — 温馨提示： emby3 上游更新了服务器，如果无法使用，请把账号重新添加到 Emby 软件。 |
 | 2026-12-24 | [EdNovas云机场](https://vpspo.net/introductions/ednovas/) | [新增98个国家地区5倍率广播IP节点](https://vpspo.net/news/20261224-ednovas-98-regions-nodes/) — 新上 98 个国家和地区的节点，大部分是冷门地区，目前一共覆盖 200 多个国家和地区 需要更新订阅获取，仅限权宜/拮据及以上套餐和海外套餐有（海外套餐暂时没有塞舌尔、布基纳法索… |
@@ -355,6 +356,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | 2026-12-25 | [NianYun念云机场](https://to.iix.im/xny01) | `Snow2027` | [8.5折 普通及专线周期套餐（月付、季付）](https://vpspo.net/news/20261225-nianyun-christmas-newyear-offers/) | 2027-01-01（🟢 剩4天） |
 | 2026-12-25 | [NIVA Network机场](https://to.iix.im/niva03) | `NIVA2027` | [7.5折 NIVA/MIO新购及续费（含一次性，不含流量重置）](https://vpspo.net/news/20261225-niva-christmas-newyear-offer/) | 2027-01-01（🟢 剩4天） |
 | 2026-12-25 | [DengTa灯塔加速器机场](https://to.iix.im/dt01) | `DKSSFF7ZTUT5` | [7.5折 全场套餐](https://vpspo.net/news/20261225-dengta-christmas-newyear-offer/) | 2027-01-01（🟢 剩4天） |
+| 2026-12-24 | QiHao七号星球机场 | `YDKLN` | [7.0折 年付套餐](https://vpspo.net/news/20261224-qihao-newyear-sale/) | 2027-01-02（🟢 剩5天） |
 | 2026-12-24 | [YifenCloud一分机场](https://to.iix.im/yf01) | `New Year's Day Welfare Shopping` | [8.0折 全场套餐](https://vpspo.net/news/20261224-yifen-newyear-welfare/) | 2027-01-05（🟢 剩8天） |
 | 2026-12-24 | [peiqianjichang赔钱机场](https://to.iix.im/pq02) | `恭喜通关2026` | [7.0折 全场套餐](https://vpspo.net/news/20261224-peiqian-newyear-70-off/) | 2027-01-03（🟢 剩6天） |
 | 2026-12-24 | [ChuiXueCloud吹雪云机场](https://to.iix.im/cx01) | `元旦` | [7.5折 所有套餐](https://vpspo.net/news/20261224-chuixue-newyear-coupon/) | 2027-01-03（🟢 剩6天） |
@@ -538,7 +540,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 仅在真实公开内容发生变化时记录更新，完整历史同步日志见 [CHANGELOG.md](CHANGELOG.md)。
 
-- `2026-12-27`：同步 VPSPO 正式公开数据（48 条推荐 / 37 家实机测评 / 127 条新闻 / 89 篇介绍）。
+- `2026-12-27`：同步 VPSPO 正式公开数据（48 条推荐 / 37 家实机测评 / 128 条新闻 / 89 篇介绍）。
 
 [↑ 返回目录](#快速导航)
 
