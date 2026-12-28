@@ -1662,7 +1662,7 @@ DKSSFF7ZTUT5
 
 ---
 
-**QiHao七号星球机场** · 2026-12-24  
+**[QiHao七号星球机场](https://to.iix.im/7p01)** · 2026-12-24  
 [双旦跨年7折起，官方客户端上线](https://vpspo.net/news/20261224-qihao-newyear-sale/)
 
 7.0折 · 年付套餐
@@ -1874,7 +1874,7 @@ taffy双蛋盛宴
 
 ---
 
-**Murss穆尔斯机场** · 2026-12-21  
+**[Murss穆尔斯机场](https://to.iix.im/mr01)** · 2026-12-21  
 [长期9折优惠码Muess](https://vpspo.net/news/#news-20261221-murss-long-term-coupon)
 
 9.0折 · 通用套餐
@@ -1900,7 +1900,7 @@ Muess
 
 ---
 
-**98K机场** · 2026-12-18  
+**[98K机场](https://to.iix.im/98k10)** · 2026-12-18  
 [三档周期优惠码，年付最高8.5折](https://vpspo.net/news/20261218-98k-cycle-coupons/)
 
 9.5折 · 季付套餐
@@ -1913,7 +1913,7 @@ Muess
 
 ---
 
-**98K机场** · 2026-12-18  
+**[98K机场](https://to.iix.im/98k10)** · 2026-12-18  
 [三档周期优惠码，年付最高8.5折](https://vpspo.net/news/20261218-98k-cycle-coupons/)
 
 9.0折 · 半年付套餐
@@ -1926,7 +1926,7 @@ Muess
 
 ---
 
-**98K机场** · 2026-12-18  
+**[98K机场](https://to.iix.im/98k10)** · 2026-12-18  
 [三档周期优惠码，年付最高8.5折](https://vpspo.net/news/20261218-98k-cycle-coupons/)
 
 8.5折 · 年付套餐

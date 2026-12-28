@@ -13,7 +13,7 @@
 | 2026-12-25 | [NianYun念云机场](https://to.iix.im/xny01) | `Snow2027` | [8.5折 普通及专线周期套餐（月付、季付）](https://vpspo.net/news/20261225-nianyun-christmas-newyear-offers/) | 2027-01-01（🟢 剩4天） |
 | 2026-12-25 | [NIVA Network机场](https://to.iix.im/niva03) | `NIVA2027` | [7.5折 NIVA/MIO新购及续费（含一次性，不含流量重置）](https://vpspo.net/news/20261225-niva-christmas-newyear-offer/) | 2027-01-01（🟢 剩4天） |
 | 2026-12-25 | [DengTa灯塔加速器机场](https://to.iix.im/dt01) | `DKSSFF7ZTUT5` | [7.5折 全场套餐](https://vpspo.net/news/20261225-dengta-christmas-newyear-offer/) | 2027-01-01（🟢 剩4天） |
-| 2026-12-24 | QiHao七号星球机场 | `YDKLN` | [7.0折 年付套餐](https://vpspo.net/news/20261224-qihao-newyear-sale/) | 2027-01-02（🟢 剩5天） |
+| 2026-12-24 | [QiHao七号星球机场](https://to.iix.im/7p01) | `YDKLN` | [7.0折 年付套餐](https://vpspo.net/news/20261224-qihao-newyear-sale/) | 2027-01-02（🟢 剩5天） |
 | 2026-12-24 | [YifenCloud一分机场](https://to.iix.im/yf01) | `New Year's Day Welfare Shopping` | [8.0折 全场套餐](https://vpspo.net/news/20261224-yifen-newyear-welfare/) | 2027-01-05（🟢 剩8天） |
 | 2026-12-24 | [peiqianjichang赔钱机场](https://to.iix.im/pq02) | `恭喜通关2026` | [7.0折 全场套餐](https://vpspo.net/news/20261224-peiqian-newyear-70-off/) | 2027-01-03（🟢 剩6天） |
 | 2026-12-24 | [ChuiXueCloud吹雪云机场](https://to.iix.im/cx01) | `元旦` | [7.5折 所有套餐](https://vpspo.net/news/20261224-chuixue-newyear-coupon/) | 2027-01-03（🟢 剩6天） |
@@ -29,11 +29,11 @@
 | 2026-12-23 | [LanYun博纳斯蓝云机场](https://to.iix.im/lan01) | `Christmas` | [8.0折 圣诞全平台](https://vpspo.net/news/20261223-lanyun-christmas-newyear-offers/) | 2027-01-05（🟢 剩8天） |
 | 2026-12-23 | [LanYun博纳斯蓝云机场](https://to.iix.im/lan01) | `lanyun2027` | [8.0折 新年付套餐](https://vpspo.net/news/20261223-lanyun-christmas-newyear-offers/) | 长期有效 |
 | 2026-12-22 | [Taffy塔菲云机场](https://to.iix.im/vanq02) | `taffy双蛋盛宴` | [8.0折 全场套餐](https://vpspo.net/news/20261222-taffy-christmas-newyear-sale/) | 2026-12-31（🟢 剩3天） |
-| 2026-12-21 | Murss穆尔斯机场 | `Muess` | [9.0折 通用套餐](https://vpspo.net/news/#news-20261221-murss-long-term-coupon) | 长期有效 |
+| 2026-12-21 | [Murss穆尔斯机场](https://to.iix.im/mr01) | `Muess` | [9.0折 通用套餐](https://vpspo.net/news/#news-20261221-murss-long-term-coupon) | 长期有效 |
 | 2026-12-20 | [Mitce机场](https://to.iix.im/mt01) | `3YG2TU` | [8.0折 通用套餐](https://vpspo.net/news/20261220-mitce-v2-launched-coupon/) | 2026-12-31（🟢 剩3天） |
-| 2026-12-18 | 98K机场 | `98k999` | [9.5折 季付套餐](https://vpspo.net/news/20261218-98k-cycle-coupons/) | 长期有效 |
-| 2026-12-18 | 98K机场 | `98k666` | [9.0折 半年付套餐](https://vpspo.net/news/20261218-98k-cycle-coupons/) | 长期有效 |
-| 2026-12-18 | 98K机场 | `98k888` | [8.5折 年付套餐](https://vpspo.net/news/20261218-98k-cycle-coupons/) | 长期有效 |
+| 2026-12-18 | [98K机场](https://to.iix.im/98k10) | `98k999` | [9.5折 季付套餐](https://vpspo.net/news/20261218-98k-cycle-coupons/) | 长期有效 |
+| 2026-12-18 | [98K机场](https://to.iix.im/98k10) | `98k666` | [9.0折 半年付套餐](https://vpspo.net/news/20261218-98k-cycle-coupons/) | 长期有效 |
+| 2026-12-18 | [98K机场](https://to.iix.im/98k10) | `98k888` | [8.5折 年付套餐](https://vpspo.net/news/20261218-98k-cycle-coupons/) | 长期有效 |
 | 2026-12-18 | [EdNovas云机场](https://to.iix.im/ed01) | `happynewyear` | [8.0折 全场套餐](https://vpspo.net/news/20261218-ednovas-newyear-coupon/) | 2027-01-04（🟢 剩7天） |
 | 2026-12-17 | [NiceCloud耐思云机场](https://to.iix.im/nc03) | `NICECLOUD` | [9.5折 通用套餐](https://vpspo.net/news/#news-20261217-nicecloud-long-term-coupon) | 长期有效 |
 | 2026-12-17 | [LanYun博纳斯蓝云机场](https://to.iix.im/lan01) | `lanyun2026` | [8.0折 通用套餐](https://vpspo.net/news/#news-20261217-lanyun-long-term-coupon) | 长期有效 |
