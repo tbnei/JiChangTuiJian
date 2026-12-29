@@ -8,7 +8,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-48 条推荐 · 47 家机场 · 38 家实机测评 · 133 条新闻  
+48 条推荐 · 47 家机场 · 38 家实机测评 · 134 条新闻  
 🕒 公开内容更新：`2026-12-29`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -72,6 +72,12 @@
 
 ## 📰 最新机场新闻
 
+**[GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/)** · 2026-12-29  
+[美国圣何塞线路全面升级完成，优化丢包](https://vpspo.net/news/20261229-guga-sjc-route-upgrade/)  
+📢 美国圣何塞线路全面升级完成通知 尊敬的咕嘎用户： 美国圣何塞线路现已完成全面升级。针对此前部分用户反馈的网络丢包问题，已协调联通 4837 北京集团进行路由策略调整与优化。 本…
+
+---
+
 **[Mitce机场](https://vpspo.net/introductions/mitce/)** · 2026-12-29  
 [内核升级0.2.8并免费重置流量](https://vpspo.net/news/20261229-mitce-kernel-028-traffic-reset/)  
 我们正在更新我们的新的内核。 他会交叉更新 从 0.2.7 更新至 0.2.8， 您可以从面板中 网络详情页查看内核版本， 我们修复了几个内核中存在的问题。 全部订阅已经免费获得流…
@@ -126,13 +132,13 @@ EMBY上游暂时联系不上 只能等
 
 ---
 
+<details><summary>更多历史新闻（124 条）</summary>
+
 **[LinkCube绿叶机场](https://vpspo.net/introductions/linkcube/)** · 2026-12-26  
 [停用CFW等旧客户端，小火箭改托管模式](https://vpspo.net/news/20261226-linkcube-client-guide/)  
 关于客户端使用与配置导入的最新指引 客户端使用与配置导入最新说明 一、软件使用重要调整 Shadowrocket (小火箭) 与 Quantumult X: 以往的导入方式已不适用…
 
 ---
-
-<details><summary>更多历史新闻（123 条）</summary>
 
 **[TianJiCloud天机云机场](https://vpspo.net/introductions/tianjicloud/)** · 2026-12-26  
 [公开分享订阅将自动重置，屡次违规停用](https://vpspo.net/news/20261226-tianjicloud-subscription-sharing/)  
@@ -3087,7 +3093,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-29**：同步 VPSPO 正式公开数据（48 条推荐 / 38 家实机测评 / 133 条新闻）
+- **2026-12-29**：同步 VPSPO 正式公开数据（48 条推荐 / 38 家实机测评 / 134 条新闻）
 
 </details>
 
