@@ -8,7 +8,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-48 条推荐 · 47 家机场 · 37 家实机测评 · 131 条新闻  
+48 条推荐 · 47 家机场 · 38 家实机测评 · 131 条新闻  
 🕒 公开内容更新：`2026-12-28`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -868,6 +868,13 @@ GFW持续干扰，会标记用户的出口国内 IP 进行反向墙，造成服�
 
 ## 📊 最新机场实机测评
 
+**[QiHao七号星球](https://to.iix.im/7p01)**  
+2026-12-28 · 首次  
+Speedtest 266 / 14.9 Mbps；延迟 61ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 47.4s；IPPure 44%  
+[实机测评](https://vpspo.net/airports/bc5741f6afd2e05c2069e3c6a58d75fd/latest/) · [历史测评](https://vpspo.net/airports/bc5741f6afd2e05c2069e3c6a58d75fd/history/)
+
+---
+
 **[LanYun博纳斯蓝云](https://to.iix.im/lan02)**  
 2026-12-24 · 首次  
 Speedtest 未取得 / 未取得 Mbps；延迟 102ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 12.7s；IPPure 64%  
@@ -945,14 +952,14 @@ Speedtest 173 / 23.2 Mbps；延迟 107ms；YouTube 3840x2160@30 / 3840x2160@30�
 
 ---
 
+<details><summary>更多历史实机测评（26 家）</summary>
+
 **[FlyRoute航线网络](https://to.iix.im/fr01)**  
 2026-12-12 · 复测  
 Speedtest 343 / 112 Mbps；延迟 64ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 12.4s；IPPure 39%  
 [实机测评](https://vpspo.net/airports/5aecdb4ee245677c59c0a8ec5b9c09c4/latest/) · [历史测评](https://vpspo.net/airports/5aecdb4ee245677c59c0a8ec5b9c09c4/history/)
 
 ---
-
-<details><summary>更多历史实机测评（25 家）</summary>
 
 **[YangFanCloud扬帆云](https://to.iix.im/yang01)**  
 2026-12-08 · 首次  
@@ -3038,7 +3045,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 **[QiHao七号星球机场](https://vpspo.net/introductions/qihao/)**  
 七号星球是一家2026年上线的网络加速服务商，主打海外直连与优化中转线路，采用VLESS、Hysteria2等协议。提供30多个节点，覆盖香港、台湾、日本、新加坡、美国及欧洲等地区。套餐包含月付及不限时流量包，适合日常…  
-
+[实机测评](https://vpspo.net/airports/bc5741f6afd2e05c2069e3c6a58d75fd/latest/)
 
 
 ---
@@ -3054,7 +3061,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-28**：同步 VPSPO 正式公开数据（48 条推荐 / 37 家实机测评 / 131 条新闻）
+- **2026-12-28**：同步 VPSPO 正式公开数据（48 条推荐 / 38 家实机测评 / 131 条新闻）
 
 </details>
 

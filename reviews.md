@@ -1,9 +1,10 @@
 # 实机测评与历史报告索引
 
-共 **37** 家已完成实机测评的机场（最新测评日期 `2026-12-24`）。返回 [README.md](README.md)。
+共 **38** 家已完成实机测评的机场（最新测评日期 `2026-12-28`）。返回 [README.md](README.md)。
 
 | 机场 | 类型 | 测评日期 | 报告数 | 核心测评摘要 | 完整报告 |
 |---|---|---|---|---|---|
+| [QiHao七号星球](https://to.iix.im/7p01) | 首次 | 2026-12-28 | 1 | Speedtest 266 / 14.9 Mbps；延迟 61ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 47.4s；IPPure 44% | [最新报告](https://vpspo.net/airports/bc5741f6afd2e05c2069e3c6a58d75fd/latest/) · [历史](https://vpspo.net/airports/bc5741f6afd2e05c2069e3c6a58d75fd/history/) |
 | [LanYun博纳斯蓝云](https://to.iix.im/lan02) | 首次 | 2026-12-24 | 1 | Speedtest 未取得 / 未取得 Mbps；延迟 102ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 12.7s；IPPure 64% | [最新报告](https://vpspo.net/airports/84162f17a94f21e547317cba066d8d31/latest/) · [历史](https://vpspo.net/airports/84162f17a94f21e547317cba066d8d31/history/) |
 | [TianJiCloud天机云](https://to.iix.im/tj01) | 首次 | 2026-12-22 | 1 | Speedtest 201 / 148 Mbps；延迟 128ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 22.1s；IPPure 10% | [最新报告](https://vpspo.net/airports/94e072c94f46a27ea17ac990e07b4980/latest/) · [历史](https://vpspo.net/airports/94e072c94f46a27ea17ac990e07b4980/history/) |
 | [OKyun(OK云)](https://to.iix.im/ok01) | 复测 | 2026-12-21 | 2 | Speedtest 194 / 290 Mbps；延迟 101ms；YouTube 3840x2160@30；ChatGPT 未完成；IPPure 46% | [最新报告](https://vpspo.net/airports/59d0216d1ac761fa58eedc0749c96ddd/latest/) · [历史](https://vpspo.net/airports/59d0216d1ac761fa58eedc0749c96ddd/history/) |
