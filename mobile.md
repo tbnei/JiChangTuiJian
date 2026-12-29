@@ -8,8 +8,8 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-48 条推荐 · 47 家机场 · 38 家实机测评 · 131 条新闻  
-🕒 公开内容更新：`2026-12-28`  
+48 条推荐 · 47 家机场 · 38 家实机测评 · 133 条新闻  
+🕒 公开内容更新：`2026-12-29`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
 📖 **新手指南**：[进入完整图文教程（85 篇）](help/README.md) ｜ [📱 客户端教程](help/clients/README.md) ｜ [❓ 常见问题](help/faq/README.md)
@@ -72,6 +72,18 @@
 
 ## 📰 最新机场新闻
 
+**[Mitce机场](https://vpspo.net/introductions/mitce/)** · 2026-12-29  
+[内核升级0.2.8并免费重置流量](https://vpspo.net/news/20261229-mitce-kernel-028-traffic-reset/)  
+我们正在更新我们的新的内核。 他会交叉更新 从 0.2.7 更新至 0.2.8， 您可以从面板中 网络详情页查看内核版本， 我们修复了几个内核中存在的问题。 全部订阅已经免费获得流…
+
+---
+
+**[69Yun 69云机场](https://vpspo.net/introductions/69yun/)** · 2026-12-29  
+[元旦限时3天全场8折，所有套餐通用](https://vpspo.net/news/20261229-69yun-newyear-80-off/)  
+🧧 【69云】· 元旦 福利来袭 🎇🎊 🧧 📅 活动时间： 2027 年 1 月 1 日 00:00 至 2027 年 1 月 3 日 23:59 限时 3 天，购货节，囤货正当时…
+
+---
+
 **[HuaHai花海云机场](https://vpspo.net/introductions/huahai/)** · 2026-12-28  
 [更新订阅请关闭梯子，勿挂代理更新](https://vpspo.net/news/#news-20261228-huahai-update-sub-without-proxy)  
 不要挂梯子更新订阅，关闭梯子更新
@@ -120,6 +132,8 @@ EMBY上游暂时联系不上 只能等
 
 ---
 
+<details><summary>更多历史新闻（123 条）</summary>
+
 **[TianJiCloud天机云机场](https://vpspo.net/introductions/tianjicloud/)** · 2026-12-26  
 [公开分享订阅将自动重置，屡次违规停用](https://vpspo.net/news/20261226-tianjicloud-subscription-sharing/)  
 📢 关于订阅链接分享的说明 各位用户好： 订阅链接相当于账号的钥匙，仅供本人设备使用。 近期我们发现有订阅链接被发到公开群组、网站等地方，被大量陌生人使用，影响线路稳定，也连累了正…
@@ -131,8 +145,6 @@ EMBY上游暂时联系不上 只能等
 节点维护完成通知 目前所有套餐节点协议均更换为了anytls，请检查软件及软件版本是否支持，和是否在订阅链接后缀添加了&vless过滤了。
 
 ---
-
-<details><summary>更多历史新闻（121 条）</summary>
 
 **[YifenCloud一分机场](https://vpspo.net/introductions/yifen/)** · 2026-12-25  
 [新增AWS新加坡节点，AI可用须更新订阅](https://vpspo.net/news/20261225-yifen-aws-sg-nodes/)  
@@ -1573,6 +1585,20 @@ Speedtest 214 / 160 Mbps；延迟 100ms；YouTube 3840x2160@30 / 3840x2160@30；
 <a id="最新优惠码动态"></a>
 
 ## 🎟️ 最新优惠码动态
+
+**[69Yun 69云机场](https://to.iix.im/6903)** · 2026-12-29  
+[元旦限时3天全场8折，所有套餐通用](https://vpspo.net/news/20261229-69yun-newyear-80-off/)
+
+8.0折 · 全场套餐
+
+```text
+69yun-80%off
+```
+
+🟢 剩5天
+适用条件：2027年1月1日00:00至2027年1月3日23:59限时3天，所有套餐通用
+
+---
 
 **[StepFly阶跃云机场](https://to.iix.im/sf01)** · 2026-12-26  
 [元旦全场6.5折至1月3日，每人限2次](https://vpspo.net/news/20261226-stepfly-newyear-65off/)
@@ -3057,11 +3083,11 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 ## 🗓️ 历史更新记录
 
-当前正式公开版本内容日期：`2026-12-28`。完整历史见 [CHANGELOG.md](CHANGELOG.md)。
+当前正式公开版本内容日期：`2026-12-29`。完整历史见 [CHANGELOG.md](CHANGELOG.md)。
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-28**：同步 VPSPO 正式公开数据（48 条推荐 / 38 家实机测评 / 131 条新闻）
+- **2026-12-29**：同步 VPSPO 正式公开数据（48 条推荐 / 38 家实机测评 / 133 条新闻）
 
 </details>
 

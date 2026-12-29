@@ -1,9 +1,11 @@
 # 机场新闻完整历史索引
 
-共 **131** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
+共 **133** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-29 | [Mitce机场](https://vpspo.net/introductions/mitce/) | [内核升级0.2.8并免费重置流量](https://vpspo.net/news/20261229-mitce-kernel-028-traffic-reset/)<br>我们正在更新我们的新的内核。 他会交叉更新 从 0.2.7 更新至 0.2.8， 您可以从面板中 网络详情页查看内核版本， 我们修复了几个内核中存在的问题。 全部订阅已经免费获得流… |
+| 2026-12-29 | [69Yun 69云机场](https://vpspo.net/introductions/69yun/) | [元旦限时3天全场8折，所有套餐通用](https://vpspo.net/news/20261229-69yun-newyear-80-off/)<br>🧧 【69云】· 元旦 福利来袭 🎇🎊 🧧 📅 活动时间： 2027 年 1 月 1 日 00:00 至 2027 年 1 月 3 日 23:59 限时 3 天，购货节，囤货正当时… |
 | 2026-12-28 | [HuaHai花海云机场](https://vpspo.net/introductions/huahai/) | [更新订阅请关闭梯子，勿挂代理更新](https://vpspo.net/news/#news-20261228-huahai-update-sub-without-proxy)<br>不要挂梯子更新订阅，关闭梯子更新 |
 | 2026-12-28 | [Jeeyio鸡油机场](https://vpspo.net/introductions/jeeyio/) | [GM/NB线路节点已恢复正常倍率](https://vpspo.net/news/#news-20261228-jeeyio-gm-nb-rate-restored)<br>GM/NB线路节点已恢复正常倍率，刷新订阅后正常显示 |
 | 2026-12-28 | [CrushCloud云机场](https://vpspo.net/introductions/crush/) | [EMBY上游暂时联系不上，需等待恢复](https://vpspo.net/news/#news-20261228-crushcloud-emby-upstream-unavailable)<br>EMBY上游暂时联系不上 只能等 |
