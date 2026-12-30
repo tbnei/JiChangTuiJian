@@ -16,8 +16,8 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 - 🌐 **正式测评网站**：[https://vpspo.net/](https://vpspo.net/)
 - 🧭 **永久官方导航**：[https://vpspo.com/](https://vpspo.com/)
-- 📈 **公开数据统计**：共 **48** 条推荐记录（**47** 家独立机场）｜**38** 家实机测评｜**134** 条正式新闻｜**89** 篇机场介绍
-- 🕒 **最后一次真实公开内容更新**：`2026-12-29`
+- 📈 **公开数据统计**：共 **48** 条推荐记录（**47** 家独立机场）｜**38** 家实机测评｜**135** 条正式新闻｜**89** 篇机场介绍
+- 🕒 **最后一次真实公开内容更新**：`2026-12-30`
 
 📖 **新手指南知识库**：[进入 VPSPO 新手指南（6 大分类 · 85 篇完整图文教程）](help/README.md) ｜ [📱 客户端教程](help/clients/README.md) ｜ [🌐 认识节点](help/nodes/README.md) ｜ [❓ 常见问题](help/faq/README.md)
 
@@ -45,6 +45,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-30 | [AckNetwork机场](https://vpspo.net/introductions/ack/) | [元旦周期套餐8.8折，首发美国独享IP](https://vpspo.net/news/20261230-ack-newyear-88-off-and-dedicated-us-ip/)<br>亲爱的 ACK 用户，新年快乐！ 感谢你过去一年的支持与陪伴。新年的第一份礼物，送给准备续费的老朋友，也送给刚加入 ACK Network 的新朋友。 🎁 元旦特惠｜周期套餐 8.… |
 | 2026-12-29 | [GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/) | [美国圣何塞线路全面升级完成，优化丢包](https://vpspo.net/news/20261229-guga-sjc-route-upgrade/)<br>📢 美国圣何塞线路全面升级完成通知 尊敬的咕嘎用户： 美国圣何塞线路现已完成全面升级。针对此前部分用户反馈的网络丢包问题，已协调联通 4837 北京集团进行路由策略调整与优化。 本… |
 | 2026-12-29 | [Mitce机场](https://vpspo.net/introductions/mitce/) | [内核升级0.2.8并免费重置流量](https://vpspo.net/news/20261229-mitce-kernel-028-traffic-reset/)<br>我们正在更新我们的新的内核。 他会交叉更新 从 0.2.7 更新至 0.2.8， 您可以从面板中 网络详情页查看内核版本， 我们修复了几个内核中存在的问题。 全部订阅已经免费获得流… |
 | 2026-12-29 | [69Yun 69云机场](https://vpspo.net/introductions/69yun/) | [元旦限时3天全场8折，所有套餐通用](https://vpspo.net/news/20261229-69yun-newyear-80-off/)<br>🧧 【69云】· 元旦 福利来袭 🎇🎊 🧧 📅 活动时间： 2027 年 1 月 1 日 00:00 至 2027 年 1 月 3 日 23:59 限时 3 天，购货节，囤货正当时… |
@@ -54,12 +55,12 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | 2026-12-27 | [Taffy塔菲云机场](https://vpspo.net/introductions/taffy/) | [元旦活动改至31日，8折码31日截止](https://vpspo.net/news/20261227-taffy-newyear-schedule-update/)<br>🧭元旦活动时间更改为31日 跨年夜19.00—1月1日23.00 ➕元旦活动将不会发售独立套餐，我们计划增加小部分名额至圣诞限定，圣诞全品类限定即将返场。 😢八折折扣31号截止。 |
 | 2026-12-27 | [9527机场](https://vpspo.net/introductions/9527/) | [新增13条线路支持5种协议，请刷新订阅](https://vpspo.net/news/20261227-9527-new-13-routes/)<br>📢 线路更新通知 新增 13 条线路，支持 5 种协议。 专线、中转、透传、直连 多种传输方式。 请刷新订阅，或重新官网手动获取订阅，即可查看并使用新增线路。 🌐防丢失导航页: 9… |
 | 2026-12-27 | [KenDeJi肯の机机场](https://vpspo.net/introductions/kendeji/) | [高峰参数优化提升长连接稳定性，无需更新](https://vpspo.net/news/#news-20261227-kendeji-peak-optimization)<br>进一步通过多次高峰采样调整参数优化，拉高延迟的稳定性和长连接的稳定性，无需更新 |
-| 2026-12-26 | [StepFly阶跃云机场](https://vpspo.net/introductions/stepfly/) | [元旦全场6.5折至1月3日，每人限2次](https://vpspo.net/news/20261226-stepfly-newyear-65off/)<br>🎉 StepFly 元旦特惠开启 🎉 跨年福利来了，全场套餐 65 折！ 🏷 优惠码：stepfly65 💰 下单输入立减 35% 👤 每人限用 2 次 📅 活动截止：2027 年… |
 
-<details><summary>展开更多历史新闻（共 124 条，或查看完整 <a href="news.md">news.md</a>）</summary>
+<details><summary>展开更多历史新闻（共 125 条，或查看完整 <a href="news.md">news.md</a>）</summary>
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-26 | [StepFly阶跃云机场](https://vpspo.net/introductions/stepfly/) | [元旦全场6.5折至1月3日，每人限2次](https://vpspo.net/news/20261226-stepfly-newyear-65off/) — 🎉 StepFly 元旦特惠开启 🎉 跨年福利来了，全场套餐 65 折！ 🏷 优惠码：stepfly65 💰 下单输入立减 35% 👤 每人限用 2 次 📅 活动截止：2027 年… |
 | 2026-12-26 | [LinkCube绿叶机场](https://vpspo.net/introductions/linkcube/) | [停用CFW等旧客户端，小火箭改托管模式](https://vpspo.net/news/20261226-linkcube-client-guide/) — 关于客户端使用与配置导入的最新指引 客户端使用与配置导入最新说明 一、软件使用重要调整 Shadowrocket (小火箭) 与 Quantumult X: 以往的导入方式已不适用… |
 | 2026-12-26 | [TianJiCloud天机云机场](https://vpspo.net/introductions/tianjicloud/) | [公开分享订阅将自动重置，屡次违规停用](https://vpspo.net/news/20261226-tianjicloud-subscription-sharing/) — 📢 关于订阅链接分享的说明 各位用户好： 订阅链接相当于账号的钥匙，仅供本人设备使用。 近期我们发现有订阅链接被发到公开群组、网站等地方，被大量陌生人使用，影响线路稳定，也连累了正… |
 | 2026-12-25 | [CTC机场](https://vpspo.net/introductions/ctc/) | [维护完成，全套餐节点协议换为AnyTLS](https://vpspo.net/news/20261225-ctc-anytls-migration/) — 节点维护完成通知 目前所有套餐节点协议均更换为了anytls，请检查软件及软件版本是否支持，和是否在订阅链接后缀添加了&vless过滤了。 |
@@ -358,6 +359,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 更新日期 | 机场 | 优惠码 | 优惠内容 | 有效期 |
 |---|---|---|---|---|
+| 2026-12-30 | [AckNetwork机场](https://to.iix.im/ack01) | `ACK2027` | [8.8折 周期套餐（极速畅享/优选加速/极致飞跃）](https://vpspo.net/news/20261230-ack-newyear-88-off-and-dedicated-us-ip/) | 2027-01-05（🟢 剩6天） |
 | 2026-12-29 | [69Yun 69云机场](https://to.iix.im/6903) | `69yun-80%off` | [8.0折 全场套餐](https://vpspo.net/news/20261229-69yun-newyear-80-off/) | 2027-01-03（🟢 剩4天） |
 | 2026-12-26 | [StepFly阶跃云机场](https://to.iix.im/sf01) | `stepfly65` | [6.5折 全场套餐](https://vpspo.net/news/20261226-stepfly-newyear-65off/) | 2027-01-03（🟢 剩4天） |
 | 2026-12-25 | [KenDeJi肯の机机场](https://to.iix.im/kdj01) | `JOY10` | [9.0折 通用套餐](https://vpspo.net/news/20261225-kendeji-christmas-newyear-coupon/) | 2027-01-07（🟢 剩8天） |
@@ -550,7 +552,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 仅在真实公开内容发生变化时记录更新，完整历史同步日志见 [CHANGELOG.md](CHANGELOG.md)。
 
-- `2026-12-29`：同步 VPSPO 正式公开数据（48 条推荐 / 38 家实机测评 / 134 条新闻 / 89 篇介绍）。
+- `2026-12-30`：同步 VPSPO 正式公开数据（48 条推荐 / 38 家实机测评 / 135 条新闻 / 89 篇介绍）。
 
 [↑ 返回目录](#快速导航)
 

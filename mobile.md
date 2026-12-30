@@ -8,8 +8,8 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-48 条推荐 · 47 家机场 · 38 家实机测评 · 134 条新闻  
-🕒 公开内容更新：`2026-12-29`  
+48 条推荐 · 47 家机场 · 38 家实机测评 · 135 条新闻  
+🕒 公开内容更新：`2026-12-30`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
 📖 **新手指南**：[进入完整图文教程（85 篇）](help/README.md) ｜ [📱 客户端教程](help/clients/README.md) ｜ [❓ 常见问题](help/faq/README.md)
@@ -72,6 +72,12 @@
 
 ## 📰 最新机场新闻
 
+**[AckNetwork机场](https://vpspo.net/introductions/ack/)** · 2026-12-30  
+[元旦周期套餐8.8折，首发美国独享IP](https://vpspo.net/news/20261230-ack-newyear-88-off-and-dedicated-us-ip/)  
+亲爱的 ACK 用户，新年快乐！ 感谢你过去一年的支持与陪伴。新年的第一份礼物，送给准备续费的老朋友，也送给刚加入 ACK Network 的新朋友。 🎁 元旦特惠｜周期套餐 8.…
+
+---
+
 **[GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/)** · 2026-12-29  
 [美国圣何塞线路全面升级完成，优化丢包](https://vpspo.net/news/20261229-guga-sjc-route-upgrade/)  
 📢 美国圣何塞线路全面升级完成通知 尊敬的咕嘎用户： 美国圣何塞线路现已完成全面升级。针对此前部分用户反馈的网络丢包问题，已协调联通 4837 北京集团进行路由策略调整与优化。 本…
@@ -126,13 +132,13 @@ EMBY上游暂时联系不上 只能等
 
 ---
 
+<details><summary>更多历史新闻（125 条）</summary>
+
 **[StepFly阶跃云机场](https://vpspo.net/introductions/stepfly/)** · 2026-12-26  
 [元旦全场6.5折至1月3日，每人限2次](https://vpspo.net/news/20261226-stepfly-newyear-65off/)  
 🎉 StepFly 元旦特惠开启 🎉 跨年福利来了，全场套餐 65 折！ 🏷 优惠码：stepfly65 💰 下单输入立减 35% 👤 每人限用 2 次 📅 活动截止：2027 年…
 
 ---
-
-<details><summary>更多历史新闻（124 条）</summary>
 
 **[LinkCube绿叶机场](https://vpspo.net/introductions/linkcube/)** · 2026-12-26  
 [停用CFW等旧客户端，小火箭改托管模式](https://vpspo.net/news/20261226-linkcube-client-guide/)  
@@ -1591,6 +1597,20 @@ Speedtest 214 / 160 Mbps；延迟 100ms；YouTube 3840x2160@30 / 3840x2160@30；
 <a id="最新优惠码动态"></a>
 
 ## 🎟️ 最新优惠码动态
+
+**[AckNetwork机场](https://to.iix.im/ack01)** · 2026-12-30  
+[元旦周期套餐8.8折，首发美国独享IP](https://vpspo.net/news/20261230-ack-newyear-88-off-and-dedicated-us-ip/)
+
+8.8折 · 周期套餐（极速畅享/优选加速/极致飞跃）
+
+```text
+ACK2027
+```
+
+🟢 剩6天
+适用条件：新购、续费均可享8.8折，截止2027年1月5日23:59（北京时间）；独享节点不叠加
+
+---
 
 **[69Yun 69云机场](https://to.iix.im/6903)** · 2026-12-29  
 [元旦限时3天全场8折，所有套餐通用](https://vpspo.net/news/20261229-69yun-newyear-80-off/)
@@ -3089,11 +3109,11 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 ## 🗓️ 历史更新记录
 
-当前正式公开版本内容日期：`2026-12-29`。完整历史见 [CHANGELOG.md](CHANGELOG.md)。
+当前正式公开版本内容日期：`2026-12-30`。完整历史见 [CHANGELOG.md](CHANGELOG.md)。
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-29**：同步 VPSPO 正式公开数据（48 条推荐 / 38 家实机测评 / 134 条新闻）
+- **2026-12-30**：同步 VPSPO 正式公开数据（48 条推荐 / 38 家实机测评 / 135 条新闻）
 
 </details>
 
