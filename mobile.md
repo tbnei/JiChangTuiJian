@@ -9,7 +9,7 @@
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
 48 条推荐 · 47 家机场 · 40 家实机测评 · 139 条新闻  
-🕒 公开内容更新：`2026-12-31`  
+🕒 公开内容更新：`2027-01-01`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
 📖 **新手指南**：[进入完整图文教程（85 篇）](help/README.md) ｜ [📱 客户端教程](help/clients/README.md) ｜ [❓ 常见问题](help/faq/README.md)
@@ -1645,7 +1645,7 @@ Speedtest 214 / 160 Mbps；延迟 100ms；YouTube 3840x2160@30 / 3840x2160@30；
 ACK2027
 ```
 
-🟢 剩5天
+🟢 剩4天
 适用条件：新购、续费均可享8.8折，截止2027年1月5日23:59（北京时间）；独享节点不叠加
 
 ---
@@ -1659,7 +1659,7 @@ ACK2027
 69yun-80%off
 ```
 
-🟢 剩3天
+🟢 剩2天
 适用条件：2027年1月1日00:00至2027年1月3日23:59限时3天，所有套餐通用
 
 ---
@@ -1673,7 +1673,7 @@ ACK2027
 stepfly65
 ```
 
-🟢 剩3天
+🟢 剩2天
 适用条件：每人限用2次
 
 ---
@@ -1687,7 +1687,7 @@ stepfly65
 JOY10
 ```
 
-🟢 剩7天
+🟢 剩6天
 
 ---
 
@@ -1700,7 +1700,7 @@ JOY10
 元旦LXY
 ```
 
-🟢 剩2天
+🟢 剩1天
 
 ---
 
@@ -1713,7 +1713,7 @@ JOY10
 Frost2027
 ```
 
-🟢 剩1天
+🟢 剩0天
 适用条件：限量50次，先到先得
 
 ---
@@ -1727,7 +1727,7 @@ Frost2027
 Snow2027
 ```
 
-🟢 剩1天
+🟢 剩0天
 适用条件：不限使用次数，新购、续费均可
 
 ---
@@ -1741,7 +1741,7 @@ Snow2027
 NIVA2027
 ```
 
-🟢 剩1天
+🟢 剩0天
 适用条件：共500次，每账户1次，用完即止
 
 ---
@@ -1755,7 +1755,7 @@ NIVA2027
 DKSSFF7ZTUT5
 ```
 
-🟢 剩1天
+🟢 剩0天
 
 ---
 
@@ -1768,7 +1768,7 @@ DKSSFF7ZTUT5
 YDKLN
 ```
 
-🟢 剩2天
+🟢 剩1天
 适用条件：双旦跨年狂欢（2026.12.24 — 2027.01.02）；另提供季付8折 YDKLJ、月付通用9折 YDKL
 
 ---
@@ -1782,7 +1782,7 @@ YDKLN
 New Year's Day Welfare Shopping
 ```
 
-🟢 剩5天
+🟢 剩4天
 
 ---
 
@@ -1795,7 +1795,7 @@ New Year's Day Welfare Shopping
 恭喜通关2026
 ```
 
-🟢 剩3天
+🟢 剩2天
 
 ---
 
@@ -1808,7 +1808,7 @@ New Year's Day Welfare Shopping
 元旦
 ```
 
-🟢 剩3天
+🟢 剩2天
 
 ---
 
@@ -1821,7 +1821,7 @@ New Year's Day Welfare Shopping
 TTKX
 ```
 
-🟢 剩3天
+🟢 剩2天
 
 ---
 
@@ -1834,7 +1834,7 @@ TTKX
 无需优惠码
 ```
 
-🟢 剩5天
+🟢 剩4天
 适用条件：新老用户每人限享一次；升级订单不参与流量赠送；权益以结算页为准
 
 ---
@@ -1848,7 +1848,7 @@ TTKX
 55AA22
 ```
 
-🟢 剩3天
+🟢 剩2天
 适用条件：续费/新购可用
 
 ---
@@ -1862,7 +1862,7 @@ TTKX
 55YY22
 ```
 
-🟢 剩3天
+🟢 剩2天
 
 ---
 
@@ -1875,7 +1875,7 @@ TTKX
 55KK22
 ```
 
-🟢 剩3天
+🟢 剩2天
 
 ---
 
@@ -1888,7 +1888,7 @@ TTKX
 lanyun2026
 ```
 
-🟢 剩5天
+🟢 剩4天
 
 ---
 
@@ -1901,7 +1901,7 @@ lanyun2026
 lanyun777
 ```
 
-🟢 剩5天
+🟢 剩4天
 
 ---
 
@@ -1914,7 +1914,7 @@ lanyun777
 Christmas
 ```
 
-🟢 剩5天
+🟢 剩4天
 
 ---
 
@@ -1931,20 +1931,6 @@ lanyun2027
 
 ---
 
-**[Taffy塔菲云机场](https://to.iix.im/vanq02)** · 2026-12-22  
-[双诞盛典全场8折，限定套餐分批开抢](https://vpspo.net/news/20261222-taffy-christmas-newyear-sale/)
-
-8.0折 · 全场套餐
-
-```text
-taffy双蛋盛宴
-```
-
-🟢 剩0天
-适用条件：双诞限定盛典（2026.12.22 20:00 — 2027.01.01），结算页可一键填入
-
----
-
 **[Murss穆尔斯机场](https://to.iix.im/mr01)** · 2026-12-21  
 [长期9折优惠码Muess](https://vpspo.net/news/#news-20261221-murss-long-term-coupon)
 
@@ -1955,19 +1941,6 @@ Muess
 ```
 
 🟢 长期有效
-
----
-
-**[Mitce机场](https://to.iix.im/mt01)** · 2026-12-20  
-[2.0上线需重置密码，附8折码至月底](https://vpspo.net/news/20261220-mitce-v2-launched-coupon/)
-
-8.0折 · 通用套餐
-
-```text
-3YG2TU
-```
-
-🟢 剩0天
 
 ---
 
@@ -2019,7 +1992,7 @@ Muess
 happynewyear
 ```
 
-🟢 剩4天
+🟢 剩3天
 适用条件：每用户仅限使用1次；按加拿大东部时间(UTC-5)2027年1月3日23:59折合北京时间2027年1月4日12:59
 
 ---
@@ -2085,143 +2058,11 @@ taffy不烧心
 YY90
 ```
 
-🟢 剩59天
+🟢 剩58天
 
 ---
 
-**[SpiderVenomous毒蜘蛛机场](https://to.iix.im/yh04)** · 2026-12-09  
-[9折优惠码66F88，12.31到期](https://vpspo.net/news/#news-20261209-duzhizhu-coupon)
-
-9.0折 · 通用套餐
-
-```text
-66F88
-```
-
-🟢 剩0天
-
----
-
-**[StepFly阶跃云机场](https://to.iix.im/sf01)** · 2026-12-08  
-[7折优惠码stepfly，12.31到期](https://vpspo.net/news/#news-20261208-stepfly-coupon)
-
-7.0折 · 通用套餐
-
-```text
-stepfly
-```
-
-🟢 剩0天
-
----
-
-**[JFCloud疾风云机场](https://to.iix.im/jf01)** · 2026-12-08  
-[双十二三档优惠，最高6.5折](https://vpspo.net/news/20261208-jfcloud-double-twelve-offers/)
-
-9.0折 · 半年套餐
-
-```text
-halfyear9
-```
-
-🟢 剩0天
-
----
-
-**[JFCloud疾风云机场](https://to.iix.im/jf01)** · 2026-12-08  
-[双十二三档优惠，最高6.5折](https://vpspo.net/news/20261208-jfcloud-double-twelve-offers/)
-
-6.9折 · 年付套餐
-
-```text
-jf5169
-```
-
-🟢 剩0天
-
----
-
-**[JFCloud疾风云机场](https://to.iix.im/jf01)** · 2026-12-08  
-[双十二三档优惠，最高6.5折](https://vpspo.net/news/20261208-jfcloud-double-twelve-offers/)
-
-6.5折 · 两年套餐
-
-```text
-jff5165
-```
-
-🟢 剩0天
-
----
-
-**[YangFanCloud扬帆云机场](https://to.iix.im/yang01)** · 2026-12-07  
-[双十二庆典三档优惠](https://vpspo.net/news/20261207-yangfancloud-double-twelve-offers/)
-
-9.0折 · 半年付
-
-```text
-halfyear9
-```
-
-🟢 剩0天
-
----
-
-**[YangFanCloud扬帆云机场](https://to.iix.im/yang01)** · 2026-12-07  
-[双十二庆典三档优惠](https://vpspo.net/news/20261207-yangfancloud-double-twelve-offers/)
-
-6.9折 · 年付
-
-```text
-yf5169
-```
-
-🟢 剩0天
-
----
-
-**[YangFanCloud扬帆云机场](https://to.iix.im/yang01)** · 2026-12-07  
-[双十二庆典三档优惠](https://vpspo.net/news/20261207-yangfancloud-double-twelve-offers/)
-
-6.5折 · 两年付
-
-```text
-yf5165
-```
-
-🟢 剩0天
-
----
-
-**[YtooVPN歪兔专线机场](https://to.iix.im/yt01)** · 2026-12-01  
-[冬至礼遇8.5折至12月底](https://vpspo.net/news/20261201-ytoo-winter-solstice-aqv747/)
-
-8.5折 · 全场套餐（Air / Team 除外）
-
-```text
-AQV747
-```
-
-🟢 剩0天
-适用条件：Air / Team 套餐不参与
-
----
-
-**[FlowerCloud花云机场](https://to.iix.im/fc01)** · 2026-12-01  
-[圣诞八折至月底，Air及企业套餐不参与](https://vpspo.net/news/20261201-flowercloud-christmas-offer/)
-
-8.0折 · 全场套餐（Air、企业套餐除外）
-
-```text
-M7VL8SAK5R
-```
-
-🟢 剩0天
-适用条件：不包括 Air / 企业套餐；依据已收录的花云官方公告
-
----
-
-<details><summary>历史优惠码（已过期 13 条）</summary>
+<details><summary>历史优惠码（已过期 25 条）</summary>
 
 **[DoroCloud机场](https://to.iix.im/doro01)** · 2026-12-24  
 [平安夜双券：不限时88折、月付9折](https://vpspo.net/news/20261224-doro-christmas-coupons/)
@@ -2246,6 +2087,33 @@ Merry Christmas month
 ```
 
 已过期（2026-12-30）
+
+---
+
+**[Taffy塔菲云机场](https://to.iix.im/vanq02)** · 2026-12-22  
+[双诞盛典全场8折，限定套餐分批开抢](https://vpspo.net/news/20261222-taffy-christmas-newyear-sale/)
+
+8.0折 · 全场套餐
+
+```text
+taffy双蛋盛宴
+```
+
+已过期（2026-12-31）
+适用条件：双诞限定盛典（2026.12.22 20:00 — 2027.01.01），结算页可一键填入
+
+---
+
+**[Mitce机场](https://to.iix.im/mt01)** · 2026-12-20  
+[2.0上线需重置密码，附8折码至月底](https://vpspo.net/news/20261220-mitce-v2-launched-coupon/)
+
+8.0折 · 通用套餐
+
+```text
+3YG2TU
+```
+
+已过期（2026-12-31）
 
 ---
 
@@ -2345,6 +2213,110 @@ E364E28AMZ5D
 
 ---
 
+**[SpiderVenomous毒蜘蛛机场](https://to.iix.im/yh04)** · 2026-12-09  
+[9折优惠码66F88，12.31到期](https://vpspo.net/news/#news-20261209-duzhizhu-coupon)
+
+9.0折 · 通用套餐
+
+```text
+66F88
+```
+
+已过期（2026-12-31）
+
+---
+
+**[StepFly阶跃云机场](https://to.iix.im/sf01)** · 2026-12-08  
+[7折优惠码stepfly，12.31到期](https://vpspo.net/news/#news-20261208-stepfly-coupon)
+
+7.0折 · 通用套餐
+
+```text
+stepfly
+```
+
+已过期（2026-12-31）
+
+---
+
+**[JFCloud疾风云机场](https://to.iix.im/jf01)** · 2026-12-08  
+[双十二三档优惠，最高6.5折](https://vpspo.net/news/20261208-jfcloud-double-twelve-offers/)
+
+9.0折 · 半年套餐
+
+```text
+halfyear9
+```
+
+已过期（2026-12-31）
+
+---
+
+**[JFCloud疾风云机场](https://to.iix.im/jf01)** · 2026-12-08  
+[双十二三档优惠，最高6.5折](https://vpspo.net/news/20261208-jfcloud-double-twelve-offers/)
+
+6.9折 · 年付套餐
+
+```text
+jf5169
+```
+
+已过期（2026-12-31）
+
+---
+
+**[JFCloud疾风云机场](https://to.iix.im/jf01)** · 2026-12-08  
+[双十二三档优惠，最高6.5折](https://vpspo.net/news/20261208-jfcloud-double-twelve-offers/)
+
+6.5折 · 两年套餐
+
+```text
+jff5165
+```
+
+已过期（2026-12-31）
+
+---
+
+**[YangFanCloud扬帆云机场](https://to.iix.im/yang01)** · 2026-12-07  
+[双十二庆典三档优惠](https://vpspo.net/news/20261207-yangfancloud-double-twelve-offers/)
+
+9.0折 · 半年付
+
+```text
+halfyear9
+```
+
+已过期（2026-12-31）
+
+---
+
+**[YangFanCloud扬帆云机场](https://to.iix.im/yang01)** · 2026-12-07  
+[双十二庆典三档优惠](https://vpspo.net/news/20261207-yangfancloud-double-twelve-offers/)
+
+6.9折 · 年付
+
+```text
+yf5169
+```
+
+已过期（2026-12-31）
+
+---
+
+**[YangFanCloud扬帆云机场](https://to.iix.im/yang01)** · 2026-12-07  
+[双十二庆典三档优惠](https://vpspo.net/news/20261207-yangfancloud-double-twelve-offers/)
+
+6.5折 · 两年付
+
+```text
+yf5165
+```
+
+已过期（2026-12-31）
+
+---
+
 **[M78星云机场](https://to.iix.im/xy03)** · 2026-12-05  
 [双十二三档优惠，年付8折](https://vpspo.net/news/20261205-m78-double-twelve-offers/)
 
@@ -2384,6 +2356,34 @@ year80
 
 已过期（2026-12-16）
 适用条件：可在商店购买，iOS 用户需通过官网购买
+
+---
+
+**[YtooVPN歪兔专线机场](https://to.iix.im/yt01)** · 2026-12-01  
+[冬至礼遇8.5折至12月底](https://vpspo.net/news/20261201-ytoo-winter-solstice-aqv747/)
+
+8.5折 · 全场套餐（Air / Team 除外）
+
+```text
+AQV747
+```
+
+已过期（2026-12-31）
+适用条件：Air / Team 套餐不参与
+
+---
+
+**[FlowerCloud花云机场](https://to.iix.im/fc01)** · 2026-12-01  
+[圣诞八折至月底，Air及企业套餐不参与](https://vpspo.net/news/20261201-flowercloud-christmas-offer/)
+
+8.0折 · 全场套餐（Air、企业套餐除外）
+
+```text
+M7VL8SAK5R
+```
+
+已过期（2026-12-31）
+适用条件：不包括 Air / 企业套餐；依据已收录的花云官方公告
 
 ---
 
@@ -3161,11 +3161,11 @@ Capybara卡皮巴拉机场是一家面向日常跨境网络需求的代理服务
 
 ## 🗓️ 历史更新记录
 
-当前正式公开版本内容日期：`2026-12-31`。完整历史见 [CHANGELOG.md](CHANGELOG.md)。
+当前正式公开版本内容日期：`2027-01-01`。完整历史见 [CHANGELOG.md](CHANGELOG.md)。
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-31**：同步 VPSPO 正式公开数据（48 条推荐 / 40 家实机测评 / 139 条新闻）
+- **2027-01-01**：同步 VPSPO 正式公开数据（48 条推荐 / 40 家实机测评 / 139 条新闻）
 
 </details>
 
