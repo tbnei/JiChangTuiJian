@@ -1,9 +1,10 @@
 # 机场新闻完整历史索引
 
-共 **138** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
+共 **139** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-31 | [GouGouCloud狗狗加速机场](https://vpspo.net/introductions/gougou/) | [专线被通报，建议先换其他节点](https://vpspo.net/news/#news-20261231-gougou-line-notice)<br>专线被通报，先换其他节点使用 |
 | 2026-12-31 | [TAG专线机场](https://vpspo.net/introductions/TAG/) | [跨年流量最低五折及账号冻结解封说明](https://vpspo.net/news/20261231-tag-newyear-traffic-security/)<br>2027年新年加油 首批补偿：所有1倍率节点使用流量折扣 12.30 - 1.4 00:00 七折（夜间照常0.2） 12.31 19:00 - 1.1 19:00 额外下降到五折… |
 | 2026-12-31 | [Capybara卡皮巴拉机场](https://vpspo.net/introductions/capybara/) | [新增机场官网入口与介绍文章](https://vpspo.net/news/20261231-capybara-official-directory-added/)<br>本站新增收录 Capybara卡皮巴拉机场官网入口及介绍文章。 官网地址：www.kapi-net.com 介绍文章列出了试用信息和 6 款套餐，涵盖月付套餐、独享美国家宽和不限时… |
 | 2026-12-31 | [HengXiCloud恒汐云机场](https://vpspo.net/introductions/hengxi/) | [新增机场官网入口与介绍文章](https://vpspo.net/news/20261231-hengxi-official-directory-added/)<br>本站新增收录 HengXiCloud恒汐云机场官网入口及介绍文章。 官网地址：account.litehengrui.top 介绍文章收录了新人试用、周期订阅和不限时流量包信息，并… |

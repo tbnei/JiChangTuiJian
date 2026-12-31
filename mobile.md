@@ -8,7 +8,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-48 条推荐 · 47 家机场 · 40 家实机测评 · 138 条新闻  
+48 条推荐 · 47 家机场 · 40 家实机测评 · 139 条新闻  
 🕒 公开内容更新：`2026-12-31`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -72,6 +72,12 @@
 
 ## 📰 最新机场新闻
 
+**[GouGouCloud狗狗加速机场](https://vpspo.net/introductions/gougou/)** · 2026-12-31  
+[专线被通报，建议先换其他节点](https://vpspo.net/news/#news-20261231-gougou-line-notice)  
+专线被通报，先换其他节点使用
+
+---
+
 **[TAG专线机场](https://vpspo.net/introductions/TAG/)** · 2026-12-31  
 [跨年流量最低五折及账号冻结解封说明](https://vpspo.net/news/20261231-tag-newyear-traffic-security/)  
 2027年新年加油 首批补偿：所有1倍率节点使用流量折扣 12.30 - 1.4 00:00 七折（夜间照常0.2） 12.31 19:00 - 1.1 19:00 额外下降到五折…
@@ -126,13 +132,13 @@ GM/NB线路节点已恢复正常倍率，刷新订阅后正常显示
 
 ---
 
+<details><summary>更多历史新闻（129 条）</summary>
+
 **[CrushCloud云机场](https://vpspo.net/introductions/crush/)** · 2026-12-28  
 [EMBY上游暂时联系不上，需等待恢复](https://vpspo.net/news/#news-20261228-crushcloud-emby-upstream-unavailable)  
 EMBY上游暂时联系不上 只能等
 
 ---
-
-<details><summary>更多历史新闻（128 条）</summary>
 
 **[Taffy塔菲云机场](https://vpspo.net/introductions/taffy/)** · 2026-12-27  
 [元旦活动改至31日，8折码31日截止](https://vpspo.net/news/20261227-taffy-newyear-schedule-update/)  
@@ -3159,7 +3165,7 @@ Capybara卡皮巴拉机场是一家面向日常跨境网络需求的代理服务
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-31**：同步 VPSPO 正式公开数据（48 条推荐 / 40 家实机测评 / 138 条新闻）
+- **2026-12-31**：同步 VPSPO 正式公开数据（48 条推荐 / 40 家实机测评 / 139 条新闻）
 
 </details>
 
