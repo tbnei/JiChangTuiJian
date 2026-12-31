@@ -8,7 +8,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-48 条推荐 · 47 家机场 · 39 家实机测评 · 137 条新闻  
+48 条推荐 · 47 家机场 · 40 家实机测评 · 137 条新闻  
 🕒 公开内容更新：`2026-12-31`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -904,6 +904,13 @@ GFW持续干扰，会标记用户的出口国内 IP 进行反向墙，造成服�
 
 ## 📊 最新机场实机测评
 
+**[HengXiCloud恒汐云](https://to.iix.im/hx01)**  
+2026-12-31 · 首次  
+Speedtest 54.3 / 189 Mbps；延迟 60ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 19.0s；IPPure 32%  
+[实机测评](https://vpspo.net/airports/d0e63a41063d9d63681aa1f52301a39c/latest/) · [历史测评](https://vpspo.net/airports/d0e63a41063d9d63681aa1f52301a39c/history/)
+
+---
+
 **[69Yun 69云](https://to.iix.im/6903)**  
 2026-12-31 · 首次  
 Speedtest 禁测 / 禁测 Mbps；延迟 61ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 19.0s；IPPure 62%  
@@ -981,14 +988,14 @@ Speedtest 381 / 22.2 Mbps；延迟 125ms；YouTube 3840x2160@30 / 3840x2160@30�
 
 ---
 
+<details><summary>更多历史实机测评（28 家）</summary>
+
 **[GugaCloud咕嘎云(奈云)](https://to.iix.im/gu01)**  
 2026-12-12 · 复测  
 Speedtest 310 / 115 Mbps；延迟 102ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 10.9s；IPPure 45%  
 [实机测评](https://vpspo.net/airports/26ca312dccd9826992d1587d366a84f4/latest/) · [历史测评](https://vpspo.net/airports/26ca312dccd9826992d1587d366a84f4/history/)
 
 ---
-
-<details><summary>更多历史实机测评（27 家）</summary>
 
 **[KenDeJi肯の机](https://to.iix.im/kdj01)**  
 2026-12-12 · 复测  
@@ -3123,7 +3130,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 **[HengXiCloud恒汐云机场](https://vpspo.net/introductions/hengxi/)**  
 HengXiCloud（恒汐云）是一家2026年上线的网络加速服务商，采用VLESS、REALITY、XTLS Vision及Hysteria2等协议，提供香港、日本、韩国、新加坡、美国等地区节点。产品涵盖三网优化线路…  
-
+[实机测评](https://vpspo.net/airports/d0e63a41063d9d63681aa1f52301a39c/latest/)
 
 
 ---
@@ -3146,7 +3153,7 @@ Capybara卡皮巴拉机场是一家面向日常跨境网络需求的代理服务
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-31**：同步 VPSPO 正式公开数据（48 条推荐 / 39 家实机测评 / 137 条新闻）
+- **2026-12-31**：同步 VPSPO 正式公开数据（48 条推荐 / 40 家实机测评 / 137 条新闻）
 
 </details>
 

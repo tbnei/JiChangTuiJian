@@ -1,9 +1,10 @@
 # 实机测评与历史报告索引
 
-共 **39** 家已完成实机测评的机场（最新测评日期 `2026-12-31`）。返回 [README.md](README.md)。
+共 **40** 家已完成实机测评的机场（最新测评日期 `2026-12-31`）。返回 [README.md](README.md)。
 
 | 机场 | 类型 | 测评日期 | 报告数 | 核心测评摘要 | 完整报告 |
 |---|---|---|---|---|---|
+| [HengXiCloud恒汐云](https://to.iix.im/hx01) | 首次 | 2026-12-31 | 1 | Speedtest 54.3 / 189 Mbps；延迟 60ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 19.0s；IPPure 32% | [最新报告](https://vpspo.net/airports/d0e63a41063d9d63681aa1f52301a39c/latest/) · [历史](https://vpspo.net/airports/d0e63a41063d9d63681aa1f52301a39c/history/) |
 | [69Yun 69云](https://to.iix.im/6903) | 首次 | 2026-12-31 | 1 | Speedtest 禁测 / 禁测 Mbps；延迟 61ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 19.0s；IPPure 62% | [最新报告](https://vpspo.net/airports/0d56afe8eeca2dc96516130f9e7c0f99/latest/) · [历史](https://vpspo.net/airports/0d56afe8eeca2dc96516130f9e7c0f99/history/) |
 | [QiHao七号星球](https://to.iix.im/7p01) | 首次 | 2026-12-28 | 1 | Speedtest 266 / 14.9 Mbps；延迟 61ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 47.4s；IPPure 44% | [最新报告](https://vpspo.net/airports/bc5741f6afd2e05c2069e3c6a58d75fd/latest/) · [历史](https://vpspo.net/airports/bc5741f6afd2e05c2069e3c6a58d75fd/history/) |
 | [LanYun博纳斯蓝云](https://to.iix.im/lan02) | 首次 | 2026-12-24 | 1 | Speedtest 未取得 / 未取得 Mbps；延迟 102ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 12.7s；IPPure 64% | [最新报告](https://vpspo.net/airports/84162f17a94f21e547317cba066d8d31/latest/) · [历史](https://vpspo.net/airports/84162f17a94f21e547317cba066d8d31/history/) |
