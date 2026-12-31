@@ -20,7 +20,7 @@
 | 2026-12-24 | [peiqianjichang赔钱机场](https://to.iix.im/pq02) | `恭喜通关2026` | [7.0折 全场套餐](https://vpspo.net/news/20261224-peiqian-newyear-70-off/) | 2027-01-03（🟢 剩3天） |
 | 2026-12-24 | [ChuiXueCloud吹雪云机场](https://to.iix.im/cx01) | `元旦` | [7.5折 所有套餐](https://vpspo.net/news/20261224-chuixue-newyear-coupon/) | 2027-01-03（🟢 剩3天） |
 | 2026-12-24 | [HuaHai花海云机场](https://to.iix.im/hh01) | `TTKX` | [7.5折 全场套餐](https://vpspo.net/news/20261224-huahai-christmas-75-off/) | 2027-01-03（🟢 剩3天） |
-| 2026-12-24 | [GugaCloud咕嘎云(奈云)机场](https://to.iix.im/gu01) | `无需优惠码` | [9.0折/8.0折 Basic 9折，Pro/Max 8折，符合条件赠100/200/300 GiB](https://vpspo.net/news/20261224-guga-double-holiday-offer/) | 2027-01-05（🟢 剩5天） |
+| 2026-12-24 | [GugaCloud咕嘎云(奈云)机场](https://to.iix.im/gu01) | `无需优惠码` | [8.0折 Basic 9折，Pro/Max 8折，符合条件赠100/200/300 GiB](https://vpspo.net/news/20261224-guga-double-holiday-offer/) | 2027-01-05（🟢 剩5天） |
 | 2026-12-23 | [SpiderVenomous毒蜘蛛机场](https://to.iix.im/yh04) | `55AA22` | [9.0折 月付](https://vpspo.net/news/20261223-duzhizhu-christmas-newyear-offers/) | 2027-01-03（🟢 剩3天） |
 | 2026-12-23 | [SpiderVenomous毒蜘蛛机场](https://to.iix.im/yh04) | `55YY22` | [8.5折 季付](https://vpspo.net/news/20261223-duzhizhu-christmas-newyear-offers/) | 2027-01-03（🟢 剩3天） |
 | 2026-12-23 | [SpiderVenomous毒蜘蛛机场](https://to.iix.im/yh04) | `55KK22` | [8.0折 半年付](https://vpspo.net/news/20261223-duzhizhu-christmas-newyear-offers/) | 2027-01-03（🟢 剩3天） |

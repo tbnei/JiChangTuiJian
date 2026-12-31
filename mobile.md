@@ -1790,7 +1790,7 @@ TTKX
 **[GugaCloud咕嘎云(奈云)机场](https://to.iix.im/gu01)** · 2026-12-24  
 [双旦套餐折扣与赠流活动至1月5日](https://vpspo.net/news/20261224-guga-double-holiday-offer/)
 
-9.0折/8.0折 · Basic 9折，Pro/Max 8折，符合条件赠100/200/300 GiB
+8.0折 · Basic 9折，Pro/Max 8折，符合条件赠100/200/300 GiB
 
 ```text
 无需优惠码
