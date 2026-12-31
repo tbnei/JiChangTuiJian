@@ -16,7 +16,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 - 🌐 **正式测评网站**：[https://vpspo.net/](https://vpspo.net/)
 - 🧭 **永久官方导航**：[https://vpspo.com/](https://vpspo.com/)
-- 📈 **公开数据统计**：共 **48** 条推荐记录（**47** 家独立机场）｜**40** 家实机测评｜**140** 条正式新闻｜**91** 篇机场介绍
+- 📈 **公开数据统计**：共 **48** 条推荐记录（**47** 家独立机场）｜**40** 家实机测评｜**141** 条正式新闻｜**91** 篇机场介绍
 - 🕒 **最后一次真实公开内容更新**：`2027-01-01`
 
 📖 **新手指南知识库**：[进入 VPSPO 新手指南（6 大分类 · 85 篇完整图文教程）](help/README.md) ｜ [📱 客户端教程](help/clients/README.md) ｜ [🌐 认识节点](help/nodes/README.md) ｜ [❓ 常见问题](help/faq/README.md)
@@ -45,6 +45,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2027-01-01 | [HengXiCloud恒汐云机场](https://vpspo.net/introductions/hengxi/) | [全体用户获赠1张跨年幸运抽奖券](https://vpspo.net/news/20270101-hengxi-newyear-lottery-ticket/)<br>🎉 2027 新年快乐！ 跨年福利已空投：全体用户账号均已自动 +1 张「2027 跨年幸运抽奖券」 大家直接登录官网开抽新年第一发好运吧 祝大家 2027 顺顺利利，网络丝滑一整… |
 | 2027-01-01 | [XSUS十八线小机场](https://vpspo.net/introductions/xsus/) | [元旦三天新购续费9折，每账号限一次](https://vpspo.net/news/20270101-xsus-newyear-discount/)<br>十八线小机场祝大家元旦快乐！ 2027 年的第一天，祝大家新年顺心，有时间做点自己喜欢的事。 谢谢大家过去这一年陪着 XSUS。有你们在，小机场也挺热闹。新的一年，我们会继续把线路… |
 | 2026-12-31 | [GouGouCloud狗狗加速机场](https://vpspo.net/introductions/gougou/) | [专线被通报，建议先换其他节点](https://vpspo.net/news/#news-20261231-gougou-line-notice)<br>专线被通报，先换其他节点使用 |
 | 2026-12-31 | [TAG专线机场](https://vpspo.net/introductions/TAG/) | [跨年流量最低五折及账号冻结解封说明](https://vpspo.net/news/20261231-tag-newyear-traffic-security/)<br>2027年新年加油 首批补偿：所有1倍率节点使用流量折扣 12.30 - 1.4 00:00 七折（夜间照常0.2） 12.31 19:00 - 1.1 19:00 额外下降到五折… |
@@ -54,12 +55,12 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | 2026-12-29 | [GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/) | [美国圣何塞线路全面升级完成，优化丢包](https://vpspo.net/news/20261229-guga-sjc-route-upgrade/)<br>📢 美国圣何塞线路全面升级完成通知 尊敬的咕嘎用户： 美国圣何塞线路现已完成全面升级。针对此前部分用户反馈的网络丢包问题，已协调联通 4837 北京集团进行路由策略调整与优化。 本… |
 | 2026-12-29 | [Mitce机场](https://vpspo.net/introductions/mitce/) | [内核升级0.2.8并免费重置流量](https://vpspo.net/news/20261229-mitce-kernel-028-traffic-reset/)<br>我们正在更新我们的新的内核。 他会交叉更新 从 0.2.7 更新至 0.2.8， 您可以从面板中 网络详情页查看内核版本， 我们修复了几个内核中存在的问题。 全部订阅已经免费获得流… |
 | 2026-12-29 | [69Yun 69云机场](https://vpspo.net/introductions/69yun/) | [元旦限时3天全场8折，所有套餐通用](https://vpspo.net/news/20261229-69yun-newyear-80-off/)<br>🧧 【69云】· 元旦 福利来袭 🎇🎊 🧧 📅 活动时间： 2027 年 1 月 1 日 00:00 至 2027 年 1 月 3 日 23:59 限时 3 天，购货节，囤货正当时… |
-| 2026-12-28 | [HuaHai花海云机场](https://vpspo.net/introductions/huahai/) | [更新订阅请关闭梯子，勿挂代理更新](https://vpspo.net/news/#news-20261228-huahai-update-sub-without-proxy)<br>不要挂梯子更新订阅，关闭梯子更新 |
 
-<details><summary>展开更多历史新闻（共 130 条，或查看完整 <a href="news.md">news.md</a>）</summary>
+<details><summary>展开更多历史新闻（共 131 条，或查看完整 <a href="news.md">news.md</a>）</summary>
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-28 | [HuaHai花海云机场](https://vpspo.net/introductions/huahai/) | [更新订阅请关闭梯子，勿挂代理更新](https://vpspo.net/news/#news-20261228-huahai-update-sub-without-proxy) — 不要挂梯子更新订阅，关闭梯子更新 |
 | 2026-12-28 | [Jeeyio鸡油机场](https://vpspo.net/introductions/jeeyio/) | [GM/NB线路节点已恢复正常倍率](https://vpspo.net/news/#news-20261228-jeeyio-gm-nb-rate-restored) — GM/NB线路节点已恢复正常倍率，刷新订阅后正常显示 |
 | 2026-12-28 | [CrushCloud云机场](https://vpspo.net/introductions/crush/) | [EMBY上游暂时联系不上，需等待恢复](https://vpspo.net/news/#news-20261228-crushcloud-emby-upstream-unavailable) — EMBY上游暂时联系不上 只能等 |
 | 2026-12-27 | [Taffy塔菲云机场](https://vpspo.net/introductions/taffy/) | [元旦活动改至31日，8折码31日截止](https://vpspo.net/news/20261227-taffy-newyear-schedule-update/) — 🧭元旦活动时间更改为31日 跨年夜19.00—1月1日23.00 ➕元旦活动将不会发售独立套餐，我们计划增加小部分名额至圣诞限定，圣诞全品类限定即将返场。 😢八折折扣31号截止。 |
@@ -562,7 +563,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 仅在真实公开内容发生变化时记录更新，完整历史同步日志见 [CHANGELOG.md](CHANGELOG.md)。
 
-- `2027-01-01`：同步 VPSPO 正式公开数据（48 条推荐 / 40 家实机测评 / 140 条新闻 / 91 篇介绍）。
+- `2027-01-01`：同步 VPSPO 正式公开数据（48 条推荐 / 40 家实机测评 / 141 条新闻 / 91 篇介绍）。
 
 [↑ 返回目录](#快速导航)
 

@@ -8,7 +8,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-48 条推荐 · 47 家机场 · 40 家实机测评 · 140 条新闻  
+48 条推荐 · 47 家机场 · 40 家实机测评 · 141 条新闻  
 🕒 公开内容更新：`2027-01-01`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -72,6 +72,12 @@
 
 ## 📰 最新机场新闻
 
+**[HengXiCloud恒汐云机场](https://vpspo.net/introductions/hengxi/)** · 2027-01-01  
+[全体用户获赠1张跨年幸运抽奖券](https://vpspo.net/news/20270101-hengxi-newyear-lottery-ticket/)  
+🎉 2027 新年快乐！ 跨年福利已空投：全体用户账号均已自动 +1 张「2027 跨年幸运抽奖券」 大家直接登录官网开抽新年第一发好运吧 祝大家 2027 顺顺利利，网络丝滑一整…
+
+---
+
 **[XSUS十八线小机场](https://vpspo.net/introductions/xsus/)** · 2027-01-01  
 [元旦三天新购续费9折，每账号限一次](https://vpspo.net/news/20270101-xsus-newyear-discount/)  
 十八线小机场祝大家元旦快乐！ 2027 年的第一天，祝大家新年顺心，有时间做点自己喜欢的事。 谢谢大家过去这一年陪着 XSUS。有你们在，小机场也挺热闹。新的一年，我们会继续把线路…
@@ -126,13 +132,13 @@
 
 ---
 
+<details><summary>更多历史新闻（131 条）</summary>
+
 **[HuaHai花海云机场](https://vpspo.net/introductions/huahai/)** · 2026-12-28  
 [更新订阅请关闭梯子，勿挂代理更新](https://vpspo.net/news/#news-20261228-huahai-update-sub-without-proxy)  
 不要挂梯子更新订阅，关闭梯子更新
 
 ---
-
-<details><summary>更多历史新闻（130 条）</summary>
 
 **[Jeeyio鸡油机场](https://vpspo.net/introductions/jeeyio/)** · 2026-12-28  
 [GM/NB线路节点已恢复正常倍率](https://vpspo.net/news/#news-20261228-jeeyio-gm-nb-rate-restored)  
@@ -3185,7 +3191,7 @@ Capybara卡皮巴拉机场是一家面向日常跨境网络需求的代理服务
 
 <details><summary>展开更新记录</summary>
 
-- **2027-01-01**：同步 VPSPO 正式公开数据（48 条推荐 / 40 家实机测评 / 140 条新闻）
+- **2027-01-01**：同步 VPSPO 正式公开数据（48 条推荐 / 40 家实机测评 / 141 条新闻）
 
 </details>
 
