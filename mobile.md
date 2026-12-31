@@ -8,7 +8,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-48 条推荐 · 47 家机场 · 38 家实机测评 · 136 条新闻  
+48 条推荐 · 47 家机场 · 39 家实机测评 · 136 条新闻  
 🕒 公开内容更新：`2026-12-31`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -898,6 +898,13 @@ GFW持续干扰，会标记用户的出口国内 IP 进行反向墙，造成服�
 
 ## 📊 最新机场实机测评
 
+**[69Yun 69云](https://to.iix.im/6903)**  
+2026-12-31 · 首次  
+Speedtest 禁测 / 禁测 Mbps；延迟 61ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 19.0s；IPPure 62%  
+[实机测评](https://vpspo.net/airports/0d56afe8eeca2dc96516130f9e7c0f99/latest/) · [历史测评](https://vpspo.net/airports/0d56afe8eeca2dc96516130f9e7c0f99/history/)
+
+---
+
 **[QiHao七号星球](https://to.iix.im/7p01)**  
 2026-12-28 · 首次  
 Speedtest 266 / 14.9 Mbps；延迟 61ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 47.4s；IPPure 44%  
@@ -975,14 +982,14 @@ Speedtest 310 / 115 Mbps；延迟 102ms；YouTube 3840x2160@30 / 3840x2160@30；
 
 ---
 
+<details><summary>更多历史实机测评（27 家）</summary>
+
 **[KenDeJi肯の机](https://to.iix.im/kdj01)**  
 2026-12-12 · 复测  
 Speedtest 173 / 23.2 Mbps；延迟 107ms；YouTube 3840x2160@30 / 3840x2160@30；ChatGPT 14.7s；IPPure 77%  
 [实机测评](https://vpspo.net/airports/552e7d406ce6f9b58ea2a70e24c434c4/latest/) · [历史测评](https://vpspo.net/airports/552e7d406ce6f9b58ea2a70e24c434c4/history/)
 
 ---
-
-<details><summary>更多历史实机测评（26 家）</summary>
 
 **[FlyRoute航线网络](https://to.iix.im/fr01)**  
 2026-12-12 · 复测  
@@ -1383,7 +1390,7 @@ Speedtest 214 / 160 Mbps；延迟 100ms；YouTube 3840x2160@30 / 3840x2160@30；
 ---
 
 **69Yun 69云机场**  
-[官网入口](https://to.iix.im/6903) · ~~实机测评~~ · [Bot测评](https://vpspo.net/introductions/69yun/)  
+[官网入口](https://to.iix.im/6903) · [实机测评](https://vpspo.net/airports/0d56afe8eeca2dc96516130f9e7c0f99/latest/) · [Bot测评](https://vpspo.net/introductions/69yun/)  
 **💰 套餐：** ¥13.36/月起 · ¥19.18/400G · Emby  
 **📝 简介：** 老牌的专线机场，价格便宜，带多地住宅代理  
 **🏷️ 标签：** 周期性套餐 · 家宽 · 专线
@@ -2648,7 +2655,7 @@ LanYun博纳斯蓝云是一家网络加速服务商，主打企业级专线与�
 
 **[69Yun 69云机场](https://vpspo.net/introductions/69yun/)**  
 69云机场是一款主打高速稳定网络连接的代理服务平台，提供多地区节点、中转及专线线路，支持日常浏览、影音娱乐等场景，并设有签到赠送流量机制。 69云机场的优势在于线路选择丰富，提供中转及专线节点，兼顾连接速度与稳定性；覆…  
-
+[实机测评](https://vpspo.net/airports/0d56afe8eeca2dc96516130f9e7c0f99/latest/)
 专线系列
 
 ---
@@ -3126,7 +3133,7 @@ HengXiCloud（恒汐云）是一家2026年上线的网络加速服务商，采�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-31**：同步 VPSPO 正式公开数据（48 条推荐 / 38 家实机测评 / 136 条新闻）
+- **2026-12-31**：同步 VPSPO 正式公开数据（48 条推荐 / 39 家实机测评 / 136 条新闻）
 
 </details>
 
