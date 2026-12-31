@@ -1,9 +1,10 @@
 # 机场新闻完整历史索引
 
-共 **135** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
+共 **136** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-31 | [HengXiCloud恒汐云机场](https://vpspo.net/introductions/hengxi/) | [新增机场官网入口与介绍文章](https://vpspo.net/news/20261231-hengxi-official-directory-added/)<br>本站新增收录 HengXiCloud恒汐云机场官网入口及介绍文章。 官网地址：account.litehengrui.top 介绍文章收录了新人试用、周期订阅和不限时流量包信息，并… |
 | 2026-12-30 | [AckNetwork机场](https://vpspo.net/introductions/ack/) | [元旦周期套餐8.8折，首发美国独享IP](https://vpspo.net/news/20261230-ack-newyear-88-off-and-dedicated-us-ip/)<br>亲爱的 ACK 用户，新年快乐！ 感谢你过去一年的支持与陪伴。新年的第一份礼物，送给准备续费的老朋友，也送给刚加入 ACK Network 的新朋友。 🎁 元旦特惠｜周期套餐 8.… |
 | 2026-12-29 | [GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/) | [美国圣何塞线路全面升级完成，优化丢包](https://vpspo.net/news/20261229-guga-sjc-route-upgrade/)<br>📢 美国圣何塞线路全面升级完成通知 尊敬的咕嘎用户： 美国圣何塞线路现已完成全面升级。针对此前部分用户反馈的网络丢包问题，已协调联通 4837 北京集团进行路由策略调整与优化。 本… |
 | 2026-12-29 | [Mitce机场](https://vpspo.net/introductions/mitce/) | [内核升级0.2.8并免费重置流量](https://vpspo.net/news/20261229-mitce-kernel-028-traffic-reset/)<br>我们正在更新我们的新的内核。 他会交叉更新 从 0.2.7 更新至 0.2.8， 您可以从面板中 网络详情页查看内核版本， 我们修复了几个内核中存在的问题。 全部订阅已经免费获得流… |

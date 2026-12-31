@@ -8,7 +8,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-48 条推荐 · 47 家机场 · 38 家实机测评 · 135 条新闻  
+48 条推荐 · 47 家机场 · 38 家实机测评 · 136 条新闻  
 🕒 公开内容更新：`2026-12-31`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -72,6 +72,12 @@
 
 ## 📰 最新机场新闻
 
+**[HengXiCloud恒汐云机场](https://vpspo.net/introductions/hengxi/)** · 2026-12-31  
+[新增机场官网入口与介绍文章](https://vpspo.net/news/20261231-hengxi-official-directory-added/)  
+本站新增收录 HengXiCloud恒汐云机场官网入口及介绍文章。 官网地址：account.litehengrui.top 介绍文章收录了新人试用、周期订阅和不限时流量包信息，并…
+
+---
+
 **[AckNetwork机场](https://vpspo.net/introductions/ack/)** · 2026-12-30  
 [元旦周期套餐8.8折，首发美国独享IP](https://vpspo.net/news/20261230-ack-newyear-88-off-and-dedicated-us-ip/)  
 亲爱的 ACK 用户，新年快乐！ 感谢你过去一年的支持与陪伴。新年的第一份礼物，送给准备续费的老朋友，也送给刚加入 ACK Network 的新朋友。 🎁 元旦特惠｜周期套餐 8.…
@@ -126,13 +132,13 @@ EMBY上游暂时联系不上 只能等
 
 ---
 
+<details><summary>更多历史新闻（126 条）</summary>
+
 **[KenDeJi肯の机机场](https://vpspo.net/introductions/kendeji/)** · 2026-12-27  
 [高峰参数优化提升长连接稳定性，无需更新](https://vpspo.net/news/#news-20261227-kendeji-peak-optimization)  
 进一步通过多次高峰采样调整参数优化，拉高延迟的稳定性和长连接的稳定性，无需更新
 
 ---
-
-<details><summary>更多历史新闻（125 条）</summary>
 
 **[StepFly阶跃云机场](https://vpspo.net/introductions/stepfly/)** · 2026-12-26  
 [元旦全场6.5折至1月3日，每人限2次](https://vpspo.net/news/20261226-stepfly-newyear-65off/)  
@@ -2371,10 +2377,20 @@ year80
 
 ## 📚 机场介绍索引
 
-共 **89** 篇正式发布的机场介绍。
+共 **90** 篇正式发布的机场介绍。
 
 
 来源：[主站机场官网动态](https://vpspo.net/officials/)。官网入口沿用主站维护的短链。
+
+**HengXiCloud恒汐云机场** · 2026-12-31
+
+新增机场官网入口与介绍文章
+
+当前展示网址：account.litehengrui.top
+
+[account.litehengrui.top](https://to.iix.im/hx01) · [原始公告](https://vpspo.net/news/#news-20261231-hengxi-official-directory-added)
+
+---
 
 **QiHao七号星球机场** · 2026-12-25
 
@@ -2466,18 +2482,8 @@ QCloud接手运营，换新官网不限时翻倍
 
 ---
 
-**Taffy塔菲云机场** · 2026-12-10
 
-官网域名调整，新增主站taffy.my
-
-当前展示网址：taffy.my
-
-[taffy.my](https://to.iix.im/vanq03) · [原始公告](https://vpspo.net/news/#news-20261210-taffy-official-domain-taffy-my)
-
----
-
-
-<details><summary>展开全部机场介绍（89 篇）</summary>
+<details><summary>展开全部机场介绍（90 篇）</summary>
 
 **[NiceCloud耐思云机场](https://vpspo.net/introductions/nicecloud/)**  
 NiceCloud是一款专注于高速网络连接与全球节点优化的云VPN加速服务，为用户提供稳定、便捷的网络访问体验。通过多地区节点布局与智能线路优化，帮助用户提升访问速度，减少网络延迟，支持多平台设备连接，满足日常浏览、影…  
@@ -3102,6 +3108,13 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 ---
 
+**[HengXiCloud恒汐云机场](https://vpspo.net/introductions/hengxi/)**  
+HengXiCloud（恒汐云）是一家2026年上线的网络加速服务商，采用VLESS、REALITY、XTLS Vision及Hysteria2等协议，提供香港、日本、韩国、新加坡、美国等地区节点。产品涵盖三网优化线路…  
+
+
+
+---
+
 </details>
 
 [↑ 返回目录](#快速导航)
@@ -3113,7 +3126,7 @@ YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-31**：同步 VPSPO 正式公开数据（48 条推荐 / 38 家实机测评 / 135 条新闻）
+- **2026-12-31**：同步 VPSPO 正式公开数据（48 条推荐 / 38 家实机测评 / 136 条新闻）
 
 </details>
 

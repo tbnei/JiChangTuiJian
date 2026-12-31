@@ -16,7 +16,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 - 🌐 **正式测评网站**：[https://vpspo.net/](https://vpspo.net/)
 - 🧭 **永久官方导航**：[https://vpspo.com/](https://vpspo.com/)
-- 📈 **公开数据统计**：共 **48** 条推荐记录（**47** 家独立机场）｜**38** 家实机测评｜**135** 条正式新闻｜**89** 篇机场介绍
+- 📈 **公开数据统计**：共 **48** 条推荐记录（**47** 家独立机场）｜**38** 家实机测评｜**136** 条正式新闻｜**90** 篇机场介绍
 - 🕒 **最后一次真实公开内容更新**：`2026-12-31`
 
 📖 **新手指南知识库**：[进入 VPSPO 新手指南（6 大分类 · 85 篇完整图文教程）](help/README.md) ｜ [📱 客户端教程](help/clients/README.md) ｜ [🌐 认识节点](help/nodes/README.md) ｜ [❓ 常见问题](help/faq/README.md)
@@ -45,6 +45,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-31 | [HengXiCloud恒汐云机场](https://vpspo.net/introductions/hengxi/) | [新增机场官网入口与介绍文章](https://vpspo.net/news/20261231-hengxi-official-directory-added/)<br>本站新增收录 HengXiCloud恒汐云机场官网入口及介绍文章。 官网地址：account.litehengrui.top 介绍文章收录了新人试用、周期订阅和不限时流量包信息，并… |
 | 2026-12-30 | [AckNetwork机场](https://vpspo.net/introductions/ack/) | [元旦周期套餐8.8折，首发美国独享IP](https://vpspo.net/news/20261230-ack-newyear-88-off-and-dedicated-us-ip/)<br>亲爱的 ACK 用户，新年快乐！ 感谢你过去一年的支持与陪伴。新年的第一份礼物，送给准备续费的老朋友，也送给刚加入 ACK Network 的新朋友。 🎁 元旦特惠｜周期套餐 8.… |
 | 2026-12-29 | [GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/) | [美国圣何塞线路全面升级完成，优化丢包](https://vpspo.net/news/20261229-guga-sjc-route-upgrade/)<br>📢 美国圣何塞线路全面升级完成通知 尊敬的咕嘎用户： 美国圣何塞线路现已完成全面升级。针对此前部分用户反馈的网络丢包问题，已协调联通 4837 北京集团进行路由策略调整与优化。 本… |
 | 2026-12-29 | [Mitce机场](https://vpspo.net/introductions/mitce/) | [内核升级0.2.8并免费重置流量](https://vpspo.net/news/20261229-mitce-kernel-028-traffic-reset/)<br>我们正在更新我们的新的内核。 他会交叉更新 从 0.2.7 更新至 0.2.8， 您可以从面板中 网络详情页查看内核版本， 我们修复了几个内核中存在的问题。 全部订阅已经免费获得流… |
@@ -54,12 +55,12 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | 2026-12-28 | [CrushCloud云机场](https://vpspo.net/introductions/crush/) | [EMBY上游暂时联系不上，需等待恢复](https://vpspo.net/news/#news-20261228-crushcloud-emby-upstream-unavailable)<br>EMBY上游暂时联系不上 只能等 |
 | 2026-12-27 | [Taffy塔菲云机场](https://vpspo.net/introductions/taffy/) | [元旦活动改至31日，8折码31日截止](https://vpspo.net/news/20261227-taffy-newyear-schedule-update/)<br>🧭元旦活动时间更改为31日 跨年夜19.00—1月1日23.00 ➕元旦活动将不会发售独立套餐，我们计划增加小部分名额至圣诞限定，圣诞全品类限定即将返场。 😢八折折扣31号截止。 |
 | 2026-12-27 | [9527机场](https://vpspo.net/introductions/9527/) | [新增13条线路支持5种协议，请刷新订阅](https://vpspo.net/news/20261227-9527-new-13-routes/)<br>📢 线路更新通知 新增 13 条线路，支持 5 种协议。 专线、中转、透传、直连 多种传输方式。 请刷新订阅，或重新官网手动获取订阅，即可查看并使用新增线路。 🌐防丢失导航页: 9… |
-| 2026-12-27 | [KenDeJi肯の机机场](https://vpspo.net/introductions/kendeji/) | [高峰参数优化提升长连接稳定性，无需更新](https://vpspo.net/news/#news-20261227-kendeji-peak-optimization)<br>进一步通过多次高峰采样调整参数优化，拉高延迟的稳定性和长连接的稳定性，无需更新 |
 
-<details><summary>展开更多历史新闻（共 125 条，或查看完整 <a href="news.md">news.md</a>）</summary>
+<details><summary>展开更多历史新闻（共 126 条，或查看完整 <a href="news.md">news.md</a>）</summary>
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-27 | [KenDeJi肯の机机场](https://vpspo.net/introductions/kendeji/) | [高峰参数优化提升长连接稳定性，无需更新](https://vpspo.net/news/#news-20261227-kendeji-peak-optimization) — 进一步通过多次高峰采样调整参数优化，拉高延迟的稳定性和长连接的稳定性，无需更新 |
 | 2026-12-26 | [StepFly阶跃云机场](https://vpspo.net/introductions/stepfly/) | [元旦全场6.5折至1月3日，每人限2次](https://vpspo.net/news/20261226-stepfly-newyear-65off/) — 🎉 StepFly 元旦特惠开启 🎉 跨年福利来了，全场套餐 65 折！ 🏷 优惠码：stepfly65 💰 下单输入立减 35% 👤 每人限用 2 次 📅 活动截止：2027 年… |
 | 2026-12-26 | [LinkCube绿叶机场](https://vpspo.net/introductions/linkcube/) | [停用CFW等旧客户端，小火箭改托管模式](https://vpspo.net/news/20261226-linkcube-client-guide/) — 关于客户端使用与配置导入的最新指引 客户端使用与配置导入最新说明 一、软件使用重要调整 Shadowrocket (小火箭) 与 Quantumult X: 以往的导入方式已不适用… |
 | 2026-12-26 | [TianJiCloud天机云机场](https://vpspo.net/introductions/tianjicloud/) | [公开分享订阅将自动重置，屡次违规停用](https://vpspo.net/news/20261226-tianjicloud-subscription-sharing/) — 📢 关于订阅链接分享的说明 各位用户好： 订阅链接相当于账号的钥匙，仅供本人设备使用。 近期我们发现有订阅链接被发到公开群组、网站等地方，被大量陌生人使用，影响线路稳定，也连累了正… |
@@ -430,13 +431,14 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 ## 📚 机场介绍索引
 
-共收录 **89** 篇已正式发布的机场介绍文章，完整独立索引可查看 [introductions.md](introductions.md)。
+共收录 **90** 篇已正式发布的机场介绍文章，完整独立索引可查看 [introductions.md](introductions.md)。
 
 
 来源：[主站机场官网动态](https://vpspo.net/officials/)。官网入口沿用主站维护的短链。
 
 | 日期 | 机场 | 官网动态 | 官网入口 | 公告 |
 |---|---|---|---|---|
+| 2026-12-31 | HengXiCloud恒汐云机场 | 新增机场官网入口与介绍文章 | [account.litehengrui.top](https://to.iix.im/hx01) | [原始公告](https://vpspo.net/news/#news-20261231-hengxi-official-directory-added) |
 | 2026-12-25 | QiHao七号星球机场 | 新增机场官网入口与介绍文章 | [qhxq.bid](https://to.iix.im/7p01) | [原始公告](https://vpspo.net/news/#news-20261225-qihao-official-directory-added) |
 | 2026-12-22 | XingDaoMeng星岛梦机场 | 更新最新官网域名，保留两个有效入口 | [wwwshare.xingdaoaqatt.homes](https://to.iix.im/xmd03) | [原始公告](https://vpspo.net/news/#news-20261222-xingdaomeng-official-domains-update) |
 | 2026-12-22 | TianJiCloud天机云机场 | 新增机场官网入口与介绍文章 | [panel.tianjiyun.org](https://to.iix.im/tj01) | [原始公告](https://vpspo.net/news/#news-20261222-tianjicloud-official-directory-added) |
@@ -446,9 +448,8 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | 2026-12-14 | HuaHai花海云机场 | 新增机场官网入口与介绍文章 | [huahaiyun.online](https://to.iix.im/hh01) | [原始公告](https://vpspo.net/news/#news-20261214-huahai-official-directory-added) |
 | 2026-12-13 | Qcloud(Ping)机场 | QCloud接手运营，换新官网不限时翻倍 | [qcloud.click](https://to.iix.im/ping01) | [原始公告](https://vpspo.net/news/#news-20261213-qcloud-handover-unlimited-update) |
 | 2026-12-11 | FlyRoute航线网络机场 | 新增机场官网入口与介绍文章 | [fryun.net](https://to.iix.im/fr01) | [原始公告](https://vpspo.net/news/#news-20261211-flyroute-official-directory-added) |
-| 2026-12-10 | Taffy塔菲云机场 | 官网域名调整，新增主站taffy.my | [taffy.my](https://to.iix.im/vanq03) | [原始公告](https://vpspo.net/news/#news-20261210-taffy-official-domain-taffy-my) |
 
-<details><summary>展开完整机场介绍索引（共 89 篇）</summary>
+<details><summary>展开完整机场介绍索引（共 90 篇）</summary>
 
 | 机场介绍 | 简介 |
 |---|---|
@@ -541,6 +542,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | [YinYun隐云机场](https://vpspo.net/introductions/yinyun/) | YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速稳定节点，支持流媒体、ChatGPT及多地区网络加速。 YinYun隐云机场采用专属客户端与通用订阅双模式设计，可按设备数或流量需求灵活选择。线路方面融合 I… |
 | [FlyRoute航线网络机场](https://vpspo.net/introductions/FlyRoute/) | 航线网络（FlyRoute Network，简称 FR Cloud）是一家于2026年9月上线的网络加速服务商，主打精品直连与海外中转线路，采用VLESS等协议。提供AWS低倍率直连、常规直连及三网优化节点，套餐涵盖6… |
 | [QiHao七号星球机场](https://vpspo.net/introductions/qihao/) | 七号星球是一家2026年上线的网络加速服务商，主打海外直连与优化中转线路，采用VLESS、Hysteria2等协议。提供30多个节点，覆盖香港、台湾、日本、新加坡、美国及欧洲等地区。套餐包含月付及不限时流量包，适合日常… |
+| [HengXiCloud恒汐云机场](https://vpspo.net/introductions/hengxi/) | HengXiCloud（恒汐云）是一家2026年上线的网络加速服务商，采用VLESS、REALITY、XTLS Vision及Hysteria2等协议，提供香港、日本、韩国、新加坡、美国等地区节点。产品涵盖三网优化线路… |
 
 </details>
 
@@ -552,7 +554,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 仅在真实公开内容发生变化时记录更新，完整历史同步日志见 [CHANGELOG.md](CHANGELOG.md)。
 
-- `2026-12-31`：同步 VPSPO 正式公开数据（48 条推荐 / 38 家实机测评 / 135 条新闻 / 89 篇介绍）。
+- `2026-12-31`：同步 VPSPO 正式公开数据（48 条推荐 / 38 家实机测评 / 136 条新闻 / 90 篇介绍）。
 
 [↑ 返回目录](#快速导航)
 
