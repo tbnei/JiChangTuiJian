@@ -8,7 +8,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-48 条推荐 · 47 家机场 · 39 家实机测评 · 136 条新闻  
+48 条推荐 · 47 家机场 · 39 家实机测评 · 137 条新闻  
 🕒 公开内容更新：`2026-12-31`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -72,6 +72,12 @@
 
 ## 📰 最新机场新闻
 
+**[Capybara卡皮巴拉机场](https://vpspo.net/introductions/capybara/)** · 2026-12-31  
+[新增机场官网入口与介绍文章](https://vpspo.net/news/20261231-capybara-official-directory-added/)  
+本站新增收录 Capybara卡皮巴拉机场官网入口及介绍文章。 官网地址：www.kapi-net.com 介绍文章列出了试用信息和 6 款套餐，涵盖月付套餐、独享美国家宽和不限时…
+
+---
+
 **[HengXiCloud恒汐云机场](https://vpspo.net/introductions/hengxi/)** · 2026-12-31  
 [新增机场官网入口与介绍文章](https://vpspo.net/news/20261231-hengxi-official-directory-added/)  
 本站新增收录 HengXiCloud恒汐云机场官网入口及介绍文章。 官网地址：account.litehengrui.top 介绍文章收录了新人试用、周期订阅和不限时流量包信息，并…
@@ -126,13 +132,13 @@ EMBY上游暂时联系不上 只能等
 
 ---
 
+<details><summary>更多历史新闻（127 条）</summary>
+
 **[9527机场](https://vpspo.net/introductions/9527/)** · 2026-12-27  
 [新增13条线路支持5种协议，请刷新订阅](https://vpspo.net/news/20261227-9527-new-13-routes/)  
 📢 线路更新通知 新增 13 条线路，支持 5 种协议。 专线、中转、透传、直连 多种传输方式。 请刷新订阅，或重新官网手动获取订阅，即可查看并使用新增线路。 🌐防丢失导航页: 9…
 
 ---
-
-<details><summary>更多历史新闻（126 条）</summary>
 
 **[KenDeJi肯の机机场](https://vpspo.net/introductions/kendeji/)** · 2026-12-27  
 [高峰参数优化提升长连接稳定性，无需更新](https://vpspo.net/news/#news-20261227-kendeji-peak-optimization)  
@@ -2384,7 +2390,7 @@ year80
 
 ## 📚 机场介绍索引
 
-共 **90** 篇正式发布的机场介绍。
+共 **91** 篇正式发布的机场介绍。
 
 
 来源：[主站机场官网动态](https://vpspo.net/officials/)。官网入口沿用主站维护的短链。
@@ -2396,6 +2402,16 @@ year80
 当前展示网址：account.litehengrui.top
 
 [account.litehengrui.top](https://to.iix.im/hx01) · [原始公告](https://vpspo.net/news/#news-20261231-hengxi-official-directory-added)
+
+---
+
+**Capybara卡皮巴拉机场** · 2026-12-31
+
+新增机场官网入口与介绍文章
+
+当前展示网址：www.kapi-net.com
+
+[www.kapi-net.com](https://to.iix.im/kapi01) · [原始公告](https://vpspo.net/news/#news-20261231-capybara-official-directory-added)
 
 ---
 
@@ -2479,18 +2495,8 @@ QCloud接手运营，换新官网不限时翻倍
 
 ---
 
-**FlyRoute航线网络机场** · 2026-12-11
 
-新增机场官网入口与介绍文章
-
-当前展示网址：fryun.net
-
-[fryun.net](https://to.iix.im/fr01) · [原始公告](https://vpspo.net/news/#news-20261211-flyroute-official-directory-added)
-
----
-
-
-<details><summary>展开全部机场介绍（90 篇）</summary>
+<details><summary>展开全部机场介绍（91 篇）</summary>
 
 **[NiceCloud耐思云机场](https://vpspo.net/introductions/nicecloud/)**  
 NiceCloud是一款专注于高速网络连接与全球节点优化的云VPN加速服务，为用户提供稳定、便捷的网络访问体验。通过多地区节点布局与智能线路优化，帮助用户提升访问速度，减少网络延迟，支持多平台设备连接，满足日常浏览、影…  
@@ -3122,6 +3128,13 @@ HengXiCloud（恒汐云）是一家2026年上线的网络加速服务商，采�
 
 ---
 
+**[Capybara卡皮巴拉机场](https://vpspo.net/introductions/capybara/)**  
+Capybara卡皮巴拉机场是一家面向日常跨境网络需求的代理服务平台，主打轻松便捷的网络访问体验，适合日常网页浏览、海外影音娱乐及AI工具使用。整体定位亲民，兼顾日常使用与多场景网络需求，为用户提供便捷的跨境网络连接选…  
+
+
+
+---
+
 </details>
 
 [↑ 返回目录](#快速导航)
@@ -3133,7 +3146,7 @@ HengXiCloud（恒汐云）是一家2026年上线的网络加速服务商，采�
 
 <details><summary>展开更新记录</summary>
 
-- **2026-12-31**：同步 VPSPO 正式公开数据（48 条推荐 / 39 家实机测评 / 136 条新闻）
+- **2026-12-31**：同步 VPSPO 正式公开数据（48 条推荐 / 39 家实机测评 / 137 条新闻）
 
 </details>
 
