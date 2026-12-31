@@ -73,7 +73,7 @@
 ## 📰 最新机场新闻
 
 **[HengXiCloud恒汐云机场](https://vpspo.net/introductions/hengxi/)** · 2027-01-01  
-[全体用户获赠1张跨年幸运抽奖券](https://vpspo.net/news/20270101-hengxi-newyear-lottery-ticket/)  
+[元旦常规套餐8.8折，全员获赠抽奖券](https://vpspo.net/news/20270101-hengxi-newyear-lottery-ticket/)  
 🎉 2027 新年快乐！ 跨年福利已空投：全体用户账号均已自动 +1 张「2027 跨年幸运抽奖券」 大家直接登录官网开抽新年第一发好运吧 祝大家 2027 顺顺利利，网络丝滑一整…
 
 ---
@@ -1647,6 +1647,20 @@ Speedtest 214 / 160 Mbps；延迟 100ms；YouTube 3840x2160@30 / 3840x2160@30；
 <a id="最新优惠码动态"></a>
 
 ## 🎟️ 最新优惠码动态
+
+**[HengXiCloud恒汐云机场](https://to.iix.im/hx01)** · 2027-01-01  
+[元旦常规套餐8.8折，全员获赠抽奖券](https://vpspo.net/news/20270101-hengxi-newyear-lottery-ticket/)
+
+8.8折 · 全场常规套餐
+
+```text
+无需优惠码
+```
+
+🟢 剩2天
+适用条件：自动生效，可叠加钱包充值满赠
+
+---
 
 **[XSUS十八线小机场](https://to.iix.im/xsus02)** · 2027-01-01  
 [元旦三天新购续费9折，每账号限一次](https://vpspo.net/news/20270101-xsus-newyear-discount/)

@@ -45,7 +45,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
-| 2027-01-01 | [HengXiCloud恒汐云机场](https://vpspo.net/introductions/hengxi/) | [全体用户获赠1张跨年幸运抽奖券](https://vpspo.net/news/20270101-hengxi-newyear-lottery-ticket/)<br>🎉 2027 新年快乐！ 跨年福利已空投：全体用户账号均已自动 +1 张「2027 跨年幸运抽奖券」 大家直接登录官网开抽新年第一发好运吧 祝大家 2027 顺顺利利，网络丝滑一整… |
+| 2027-01-01 | [HengXiCloud恒汐云机场](https://vpspo.net/introductions/hengxi/) | [元旦常规套餐8.8折，全员获赠抽奖券](https://vpspo.net/news/20270101-hengxi-newyear-lottery-ticket/)<br>🎉 2027 新年快乐！ 跨年福利已空投：全体用户账号均已自动 +1 张「2027 跨年幸运抽奖券」 大家直接登录官网开抽新年第一发好运吧 祝大家 2027 顺顺利利，网络丝滑一整… |
 | 2027-01-01 | [XSUS十八线小机场](https://vpspo.net/introductions/xsus/) | [元旦三天新购续费9折，每账号限一次](https://vpspo.net/news/20270101-xsus-newyear-discount/)<br>十八线小机场祝大家元旦快乐！ 2027 年的第一天，祝大家新年顺心，有时间做点自己喜欢的事。 谢谢大家过去这一年陪着 XSUS。有你们在，小机场也挺热闹。新的一年，我们会继续把线路… |
 | 2026-12-31 | [GouGouCloud狗狗加速机场](https://vpspo.net/introductions/gougou/) | [专线被通报，建议先换其他节点](https://vpspo.net/news/#news-20261231-gougou-line-notice)<br>专线被通报，先换其他节点使用 |
 | 2026-12-31 | [TAG专线机场](https://vpspo.net/introductions/TAG/) | [跨年流量最低五折及账号冻结解封说明](https://vpspo.net/news/20261231-tag-newyear-traffic-security/)<br>2027年新年加油 首批补偿：所有1倍率节点使用流量折扣 12.30 - 1.4 00:00 七折（夜间照常0.2） 12.31 19:00 - 1.1 19:00 额外下降到五折… |
@@ -367,6 +367,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 更新日期 | 机场 | 优惠码 | 优惠内容 | 有效期 |
 |---|---|---|---|---|
+| 2027-01-01 | [HengXiCloud恒汐云机场](https://to.iix.im/hx01) | `无需优惠码` | [8.8折 全场常规套餐](https://vpspo.net/news/20270101-hengxi-newyear-lottery-ticket/) | 2027-01-03（🟢 剩2天） |
 | 2027-01-01 | [XSUS十八线小机场](https://to.iix.im/xsus02) | `XSUS0101` | [9.0折 新购、续费（不限时流量包和流量重置包除外）](https://vpspo.net/news/20270101-xsus-newyear-discount/) | 2027-01-03（🟢 剩2天） |
 | 2026-12-30 | [AckNetwork机场](https://to.iix.im/ack01) | `ACK2027` | [8.8折 周期套餐（极速畅享/优选加速/极致飞跃）](https://vpspo.net/news/20261230-ack-newyear-88-off-and-dedicated-us-ip/) | 2027-01-05（🟢 剩4天） |
 | 2026-12-29 | [69Yun 69云机场](https://to.iix.im/6903) | `69yun-80%off` | [8.0折 全场套餐](https://vpspo.net/news/20261229-69yun-newyear-80-off/) | 2027-01-03（🟢 剩2天） |
