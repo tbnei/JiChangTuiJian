@@ -8,7 +8,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-48 条推荐 · 47 家机场 · 40 家实机测评 · 139 条新闻  
+48 条推荐 · 47 家机场 · 40 家实机测评 · 140 条新闻  
 🕒 公开内容更新：`2027-01-01`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -72,6 +72,12 @@
 
 ## 📰 最新机场新闻
 
+**[XSUS十八线小机场](https://vpspo.net/introductions/xsus/)** · 2027-01-01  
+[元旦三天新购续费9折，每账号限一次](https://vpspo.net/news/20270101-xsus-newyear-discount/)  
+十八线小机场祝大家元旦快乐！ 2027 年的第一天，祝大家新年顺心，有时间做点自己喜欢的事。 谢谢大家过去这一年陪着 XSUS。有你们在，小机场也挺热闹。新的一年，我们会继续把线路…
+
+---
+
 **[GouGouCloud狗狗加速机场](https://vpspo.net/introductions/gougou/)** · 2026-12-31  
 [专线被通报，建议先换其他节点](https://vpspo.net/news/#news-20261231-gougou-line-notice)  
 专线被通报，先换其他节点使用
@@ -126,13 +132,13 @@
 
 ---
 
+<details><summary>更多历史新闻（130 条）</summary>
+
 **[Jeeyio鸡油机场](https://vpspo.net/introductions/jeeyio/)** · 2026-12-28  
 [GM/NB线路节点已恢复正常倍率](https://vpspo.net/news/#news-20261228-jeeyio-gm-nb-rate-restored)  
 GM/NB线路节点已恢复正常倍率，刷新订阅后正常显示
 
 ---
-
-<details><summary>更多历史新闻（129 条）</summary>
 
 **[CrushCloud云机场](https://vpspo.net/introductions/crush/)** · 2026-12-28  
 [EMBY上游暂时联系不上，需等待恢复](https://vpspo.net/news/#news-20261228-crushcloud-emby-upstream-unavailable)  
@@ -1635,6 +1641,20 @@ Speedtest 214 / 160 Mbps；延迟 100ms；YouTube 3840x2160@30 / 3840x2160@30；
 <a id="最新优惠码动态"></a>
 
 ## 🎟️ 最新优惠码动态
+
+**[XSUS十八线小机场](https://to.iix.im/xsus02)** · 2027-01-01  
+[元旦三天新购续费9折，每账号限一次](https://vpspo.net/news/20270101-xsus-newyear-discount/)
+
+9.0折 · 新购、续费（不限时流量包和流量重置包除外）
+
+```text
+XSUS0101
+```
+
+🟢 剩2天
+适用条件：每个账号限用1次，老用户请从我的订阅进入续费
+
+---
 
 **[AckNetwork机场](https://to.iix.im/ack01)** · 2026-12-30  
 [元旦周期套餐8.8折，首发美国独享IP](https://vpspo.net/news/20261230-ack-newyear-88-off-and-dedicated-us-ip/)
@@ -3165,7 +3185,7 @@ Capybara卡皮巴拉机场是一家面向日常跨境网络需求的代理服务
 
 <details><summary>展开更新记录</summary>
 
-- **2027-01-01**：同步 VPSPO 正式公开数据（48 条推荐 / 40 家实机测评 / 139 条新闻）
+- **2027-01-01**：同步 VPSPO 正式公开数据（48 条推荐 / 40 家实机测评 / 140 条新闻）
 
 </details>
 

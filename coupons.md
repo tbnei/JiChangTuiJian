@@ -6,6 +6,7 @@
 
 | 更新日期 | 机场 | 优惠码 | 优惠内容 | 有效期 |
 |---|---|---|---|---|
+| 2027-01-01 | [XSUS十八线小机场](https://to.iix.im/xsus02) | `XSUS0101` | [9.0折 新购、续费（不限时流量包和流量重置包除外）](https://vpspo.net/news/20270101-xsus-newyear-discount/) | 2027-01-03（🟢 剩2天） |
 | 2026-12-30 | [AckNetwork机场](https://to.iix.im/ack01) | `ACK2027` | [8.8折 周期套餐（极速畅享/优选加速/极致飞跃）](https://vpspo.net/news/20261230-ack-newyear-88-off-and-dedicated-us-ip/) | 2027-01-05（🟢 剩4天） |
 | 2026-12-29 | [69Yun 69云机场](https://to.iix.im/6903) | `69yun-80%off` | [8.0折 全场套餐](https://vpspo.net/news/20261229-69yun-newyear-80-off/) | 2027-01-03（🟢 剩2天） |
 | 2026-12-26 | [StepFly阶跃云机场](https://to.iix.im/sf01) | `stepfly65` | [6.5折 全场套餐](https://vpspo.net/news/20261226-stepfly-newyear-65off/) | 2027-01-03（🟢 剩2天） |
