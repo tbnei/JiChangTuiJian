@@ -16,7 +16,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 - 🌐 **正式测评网站**：[https://vpspo.net/](https://vpspo.net/)
 - 🧭 **永久官方导航**：[https://vpspo.com/](https://vpspo.com/)
-- 📈 **公开数据统计**：共 **48** 条推荐记录（**47** 家独立机场）｜**40** 家实机测评｜**141** 条正式新闻｜**91** 篇机场介绍
+- 📈 **公开数据统计**：共 **49** 条推荐记录（**48** 家独立机场）｜**40** 家实机测评｜**141** 条正式新闻｜**91** 篇机场介绍
 - 🕒 **最后一次真实公开内容更新**：`2027-01-01`
 
 📖 **新手指南知识库**：[进入 VPSPO 新手指南（6 大分类 · 85 篇完整图文教程）](help/README.md) ｜ [📱 客户端教程](help/clients/README.md) ｜ [🌐 认识节点](help/nodes/README.md) ｜ [❓ 常见问题](help/faq/README.md)
@@ -256,7 +256,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 ## 🌟 最新机场推荐
 
-完整同步自 [https://vpspo.net/recommend/](https://vpspo.net/recommend/)，共 **48** 条分类推荐记录（**47** 家独立机场），以下五大系列全部默认展开。点击机场名称可查看机场介绍，点击「官网入口」可直接通过公开短链访问对应官网。另可查阅独立分类索引 [recommend.md](recommend.md)。
+完整同步自 [https://vpspo.net/recommend/](https://vpspo.net/recommend/)，共 **49** 条分类推荐记录（**48** 家独立机场），以下五大系列全部默认展开。点击机场名称可查看机场介绍，点击「官网入口」可直接通过公开短链访问对应官网。另可查阅独立分类索引 [recommend.md](recommend.md)。
 
 <a id="普通系列"></a>
 
@@ -341,7 +341,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 ### 🌱 成长系列
 
-共 **13** 条推荐记录。
+共 **14** 条推荐记录。
 
 | 机场名称 | 套餐价格 | 特点及简介 | 优惠码 | 相关链接 |
 |---|---|---|---|---|
@@ -358,6 +358,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | [YiYun逸云机场](https://vpspo.net/introductions/yiyun/) | ¥9.9/月60G起 · ¥25/300G · 永久¥100 | 新机场，月付9.9元/60G，还需要发展，拭目以待<br>标签：周期性套餐 · 不限时套餐 | 9.0折 `YY90` 🟢 剩58天 | [官网入口](https://to.iix.im/yi01) · [实机测评](https://vpspo.net/airports/19a3bf8bab9c365fe66b8eaf72a93f45/latest/) · [Bot测评](https://vpspo.net/introductions/yiyun/) |
 | [HuaHai花海云机场](https://vpspo.net/introductions/huahai/) | 月付108GB ¥8.88起 · 不限时388GB ¥27.88起 | 晚高峰稳定、解锁好，可试用，nb奶爸顶级线路<br>标签：周期性套餐 · 不限时套餐 · 家宽 | 7.5折 `TTKX` 🟢 剩2天 | [官网入口](https://to.iix.im/hh01) · [实机测评](https://vpspo.net/airports/dc6459c41e8005e8d051edcb34193a35/latest/) · [Bot测评](https://vpspo.net/introductions/huahai/) |
 | [TianJiCloud天机云机场](https://vpspo.net/introductions/tianjicloud/) | 月付200G ¥19起 · 永久200G ¥190起 | 节点多，专线晚高峰稳定、带家宽AI解锁好<br>标签：周期性套餐 · 不限时套餐 · 家宽 · 专线 | — | [官网入口](https://to.iix.im/tj01) · [实机测评](https://vpspo.net/airports/94e072c94f46a27ea17ac990e07b4980/latest/) · [Bot测评](https://vpspo.net/introductions/tianjicloud/) |
+| [HengXiCloud恒汐云机场](https://vpspo.net/introductions/hengxi/) | 月付150GB ¥8.7起 · 不限时60GB ¥8.7起 | 可试用，双栈线路，家宽专线都带<br>标签：周期性套餐 · 不限时套餐 · 家宽 · 专线 | 8.8折 `无需优惠码` 🟢 剩2天 | [官网入口](https://to.iix.im/hx01) · [实机测评](https://vpspo.net/airports/d0e63a41063d9d63681aa1f52301a39c/latest/) · [Bot测评](https://vpspo.net/introductions/hengxi/) |
 
 [↑ 返回目录](#快速导航)
 
@@ -509,6 +510,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | [YiYun逸云机场](https://vpspo.net/introductions/yiyun/) | YiYun逸云机场是一家提供多档流量套餐的网络加速服务商，覆盖日常网页浏览、高清影音、AI工具及跨境办公等使用场景。套餐包含月付、季付、半年付及不限时流量包，流量从60GB至800GB不等，支持2至5台设备同时在线，适… |
 | [HuaHai花海云机场](https://vpspo.net/introductions/huahai/) | HuaHai花海云是一家2026年上线的网络加速服务商，主打精品直连、海外中转及云厂商优化线路，采用VLESS、Hysteria2等协议。节点覆盖香港、台湾、日本、韩国、新加坡、美国及欧洲部分地区，提供月付和不限时流量… |
 | [TianJiCloud天机云机场](https://vpspo.net/introductions/tianjicloud/) | 天机云（TIANJI CLOUD）是一家主打全球AI加速与原生住宅IP线路的网络服务商，提供日本、美国、香港等多地区节点，采用VLESS Reality、Hysteria2等协议。支持ChatGPT、Claude、Ge… |
+| [HengXiCloud恒汐云机场](https://vpspo.net/introductions/hengxi/) | HengXiCloud（恒汐云）是一家2026年上线的网络加速服务商，采用VLESS、REALITY、XTLS Vision及Hysteria2等协议，提供香港、日本、韩国、新加坡、美国等地区节点。产品涵盖三网优化线路… |
 | [naiyun奈云机场](https://vpspo.net/introductions/naiyun/) | “奈云”是一款专业的网络链路优化服务，支持全球 86 ~~接入点并且配有美国家宽，香港家宽，台湾家宽，日本家宽，韩国家宽，马来西亚家宽~~。旨在为跨境办公、海外学术搜索及影音爱好者提供稳定的网络加速支持。 此邀请码注册… |
 | [iKuuu机场](https://vpspo.net/introductions/iKuuu/) | iKuuu（通常被称为“iKuuu 机场”或“iKuuu VPN”）是一家在圈内知名度极高、运营时间较长的老牌网络加速服务商。它以提供大额免费流量和高性价比的付费套餐而闻名，是很多刚接触“机场”用户的首选入口之一。 此… |
 | [Kuromis库洛米机场](https://vpspo.net/introductions/kuromis/) | Kuromis库洛米机场提供全球高速网络加速服务，覆盖多国节点，支持多平台客户端，兼顾稳定、低延迟与流媒体访问体验 采用IEPL/BGP专线与智能分流，高峰期连接稳定，支持ChatGPT及流媒体解锁，多平台兼容，速度快… |
@@ -551,7 +553,6 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | [YinYun隐云机场](https://vpspo.net/introductions/yinyun/) | YinYun隐云机场是一家主打双模式订阅的专线机场，提供高速稳定节点，支持流媒体、ChatGPT及多地区网络加速。 YinYun隐云机场采用专属客户端与通用订阅双模式设计，可按设备数或流量需求灵活选择。线路方面融合 I… |
 | [FlyRoute航线网络机场](https://vpspo.net/introductions/FlyRoute/) | 航线网络（FlyRoute Network，简称 FR Cloud）是一家于2026年9月上线的网络加速服务商，主打精品直连与海外中转线路，采用VLESS等协议。提供AWS低倍率直连、常规直连及三网优化节点，套餐涵盖6… |
 | [QiHao七号星球机场](https://vpspo.net/introductions/qihao/) | 七号星球是一家2026年上线的网络加速服务商，主打海外直连与优化中转线路，采用VLESS、Hysteria2等协议。提供30多个节点，覆盖香港、台湾、日本、新加坡、美国及欧洲等地区。套餐包含月付及不限时流量包，适合日常… |
-| [HengXiCloud恒汐云机场](https://vpspo.net/introductions/hengxi/) | HengXiCloud（恒汐云）是一家2026年上线的网络加速服务商，采用VLESS、REALITY、XTLS Vision及Hysteria2等协议，提供香港、日本、韩国、新加坡、美国等地区节点。产品涵盖三网优化线路… |
 | [Capybara卡皮巴拉机场](https://vpspo.net/introductions/capybara/) | Capybara卡皮巴拉机场是一家面向日常跨境网络需求的代理服务平台，主打轻松便捷的网络访问体验，适合日常网页浏览、海外影音娱乐及AI工具使用。整体定位亲民，兼顾日常使用与多场景网络需求，为用户提供便捷的跨境网络连接选… |
 
 </details>
@@ -564,7 +565,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 仅在真实公开内容发生变化时记录更新，完整历史同步日志见 [CHANGELOG.md](CHANGELOG.md)。
 
-- `2027-01-01`：同步 VPSPO 正式公开数据（48 条推荐 / 40 家实机测评 / 141 条新闻 / 91 篇介绍）。
+- `2027-01-01`：同步 VPSPO 正式公开数据（49 条推荐 / 40 家实机测评 / 141 条新闻 / 91 篇介绍）。
 
 [↑ 返回目录](#快速导航)
 
