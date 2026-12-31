@@ -1,9 +1,12 @@
 # 机场新闻完整历史索引
 
-共 **141** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
+共 **144** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2027-01-01 | [EdNovas云机场](https://vpspo.net/introductions/ednovas/) | [节假日抽奖最高奖品价值313元](https://vpspo.net/news/20270101-ednovas-holiday-lottery/)<br>EdNovas云节假日抽奖开始了： https://lucky.ednovas.me 免费送机场余额和绝版套餐！奖品价值最高￥313！ 每天能抽一次，互相助力两边各多一次（一共最多… |
+| 2027-01-01 | [QiHao七号星球机场](https://vpspo.net/introductions/qihao/) | [元旦假期24小时全天候在岗](https://vpspo.net/news/20270101-qihao-newyear-service/)<br>2027 元旦快乐！ 感谢过去一年的信任与相伴。元旦假期期间，七号星球 24 小时全天候在岗，持续为您提供稳定、顺畅的服务。祝您新的一年万事顺遂，平安喜乐 |
+| 2027-01-01 | [OKyun(OK云)机场](https://vpspo.net/introductions/ok/) | [元旦发放1张流量重置卡，1月底到期](https://vpspo.net/news/#news-20270101-ok-newyear-reset-card)<br>活动通知 2027快乐，已下发流量重置卡1张，有效期至1月31日（套餐到期/更换套餐失效） |
 | 2027-01-01 | [HengXiCloud恒汐云机场](https://vpspo.net/introductions/hengxi/) | [元旦常规套餐8.8折，全员获赠抽奖券](https://vpspo.net/news/20270101-hengxi-newyear-lottery-ticket/)<br>🎉 2027 新年快乐！ 跨年福利已空投：全体用户账号均已自动 +1 张「2027 跨年幸运抽奖券」 大家直接登录官网开抽新年第一发好运吧 祝大家 2027 顺顺利利，网络丝滑一整… |
 | 2027-01-01 | [XSUS十八线小机场](https://vpspo.net/introductions/xsus/) | [元旦三天新购续费9折，每账号限一次](https://vpspo.net/news/20270101-xsus-newyear-discount/)<br>十八线小机场祝大家元旦快乐！ 2027 年的第一天，祝大家新年顺心，有时间做点自己喜欢的事。 谢谢大家过去这一年陪着 XSUS。有你们在，小机场也挺热闹。新的一年，我们会继续把线路… |
 | 2026-12-31 | [GouGouCloud狗狗加速机场](https://vpspo.net/introductions/gougou/) | [专线被通报，建议先换其他节点](https://vpspo.net/news/#news-20261231-gougou-line-notice)<br>专线被通报，先换其他节点使用 |
