@@ -13,8 +13,6 @@
 | 2026-12-26 | [StepFly阶跃云机场](https://to.iix.im/sf01) | `stepfly65` | [6.5折 全场套餐](https://vpspo.net/news/20261226-stepfly-newyear-65off/) | 2027-01-03（🟢 剩2天） |
 | 2026-12-25 | [KenDeJi肯の机机场](https://to.iix.im/kdj01) | `JOY10` | [9.0折 通用套餐](https://vpspo.net/news/20261225-kendeji-christmas-newyear-coupon/) | 2027-01-07（🟢 剩6天） |
 | 2026-12-25 | [LiangXin良心云机场](https://to.iix.im/lx01) | `元旦LXY` | [7.0折 以订单结算页面为准](https://vpspo.net/news/20261225-liangxin-newyear-sg-multiplier/) | 2027-01-02（🟢 剩1天） |
-| 2026-12-25 | [NianYun念云机场](https://to.iix.im/xny01) | `Frost2027` | [9.3折 一次性套餐（长情伴及专线，含重置流量）](https://vpspo.net/news/20261225-nianyun-christmas-newyear-offers/) | 2027-01-01（🟢 剩0天） |
-| 2026-12-25 | [NianYun念云机场](https://to.iix.im/xny01) | `Snow2027` | [8.5折 普通及专线周期套餐（月付、季付）](https://vpspo.net/news/20261225-nianyun-christmas-newyear-offers/) | 2027-01-01（🟢 剩0天） |
 | 2026-12-25 | [NIVA Network机场](https://to.iix.im/niva03) | `NIVA2027` | [7.5折 NIVA/MIO新购及续费（含一次性，不含流量重置）](https://vpspo.net/news/20261225-niva-christmas-newyear-offer/) | 2027-01-01（🟢 剩0天） |
 | 2026-12-25 | [DengTa灯塔加速器机场](https://to.iix.im/dt01) | `DKSSFF7ZTUT5` | [7.5折 全场套餐](https://vpspo.net/news/20261225-dengta-christmas-newyear-offer/) | 2027-01-01（🟢 剩0天） |
 | 2026-12-24 | [QiHao七号星球机场](https://to.iix.im/7p01) | `YDKLN` | [7.0折 年付套餐](https://vpspo.net/news/20261224-qihao-newyear-sale/) | 2027-01-02（🟢 剩1天） |
@@ -45,6 +43,8 @@
 
 | 更新日期 | 机场 | 优惠码 | 优惠内容 | 状态 |
 |---|---|---|---|---|
+| 2026-12-25 | [NianYun念云机场](https://to.iix.im/xny01) | ~~`Frost2027`~~ | [9.3折 一次性套餐（长情伴及专线，含重置流量）](https://vpspo.net/news/20261225-nianyun-christmas-newyear-offers/) | 已过期（2027-01-01） |
+| 2026-12-25 | [NianYun念云机场](https://to.iix.im/xny01) | ~~`Snow2027`~~ | [8.5折 普通及专线周期套餐（月付、季付）](https://vpspo.net/news/20261225-nianyun-christmas-newyear-offers/) | 已过期（2027-01-01） |
 | 2026-12-24 | [DoroCloud机场](https://to.iix.im/doro01) | ~~`Merry Christmas lifetime`~~ | [8.8折 不限时套餐](https://vpspo.net/news/20261224-doro-christmas-coupons/) | 已过期（2026-12-30） |
 | 2026-12-24 | [DoroCloud机场](https://to.iix.im/doro01) | ~~`Merry Christmas month`~~ | [9.0折 月付套餐](https://vpspo.net/news/20261224-doro-christmas-coupons/) | 已过期（2026-12-30） |
 | 2026-12-22 | [Taffy塔菲云机场](https://to.iix.im/vanq02) | ~~`taffy双蛋盛宴`~~ | [8.0折 全场套餐](https://vpspo.net/news/20261222-taffy-christmas-newyear-sale/) | 已过期（2026-12-31） |
