@@ -16,7 +16,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 - 🌐 **正式测评网站**：[https://vpspo.net/](https://vpspo.net/)
 - 🧭 **永久官方导航**：[https://vpspo.com/](https://vpspo.com/)
-- 📈 **公开数据统计**：共 **49** 条推荐记录（**48** 家独立机场）｜**40** 家实机测评｜**146** 条正式新闻｜**91** 篇机场介绍
+- 📈 **公开数据统计**：共 **49** 条推荐记录（**48** 家独立机场）｜**40** 家实机测评｜**147** 条正式新闻｜**91** 篇机场介绍
 - 🕒 **最后一次真实公开内容更新**：`2027-01-01`
 
 📖 **新手指南知识库**：[进入 VPSPO 新手指南（6 大分类 · 85 篇完整图文教程）](help/README.md) ｜ [📱 客户端教程](help/clients/README.md) ｜ [🌐 认识节点](help/nodes/README.md) ｜ [❓ 常见问题](help/faq/README.md)
@@ -45,6 +45,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2027-01-01 | [mojie魔戒机场](https://vpspo.net/introductions/mojie/) | [警惕仿冒哔哩哔哩的人机验证骗局](https://vpspo.net/news/20270101-mojie-phishing-alert/)<br>警惕钓鱼网站 钓鱼网站会使用您熟悉域名的高仿域名，来骗取您的信任，然后诱导您输入账户或者下载病毒软件。 我们近期一个案例跟您分享，这起案例非常隐蔽，且成功对我们多个客户进行了钓鱼攻… |
 | 2027-01-01 | [HengXiCloud恒汐云机场](https://vpspo.net/introductions/hengxi/) | [新官网及20个节点上线，请更新订阅](https://vpspo.net/news/20270101-hengxi-network-upgrade/)<br>【恒汐云 · 2027 元旦全站架构与线路大升级完成】 各位小伙伴，元旦快乐！🎉 恒汐云现已完成全站基础设施迁移与核心线路全面升级，所有新站点与 20 个全新高速节点现已全部就绪并… |
 | 2027-01-01 | [FlowerCloud花云机场](https://vpspo.net/introductions/FlowerCloud/) | [元旦全场8折，Air及企业套餐除外](https://vpspo.net/news/20270101-flowercloud-newyear-coupon/)<br>【元旦优惠码】PQ8J3V2JGU 活动时间：2027年1月1日 00:00 至1月31日 23:59。 全场 8 折，不包括 Air / 企业套餐。 |
 | 2027-01-01 | [EdNovas云机场](https://vpspo.net/introductions/ednovas/) | [节假日抽奖最高奖品价值313元](https://vpspo.net/news/20270101-ednovas-holiday-lottery/)<br>EdNovas云节假日抽奖开始了： https://lucky.ednovas.me 免费送机场余额和绝版套餐！奖品价值最高￥313！ 每天能抽一次，互相助力两边各多一次（一共最多… |
@@ -54,12 +55,12 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | 2027-01-01 | [XSUS十八线小机场](https://vpspo.net/introductions/xsus/) | [元旦三天新购续费9折，每账号限一次](https://vpspo.net/news/20270101-xsus-newyear-discount/)<br>十八线小机场祝大家元旦快乐！ 2027 年的第一天，祝大家新年顺心，有时间做点自己喜欢的事。 谢谢大家过去这一年陪着 XSUS。有你们在，小机场也挺热闹。新的一年，我们会继续把线路… |
 | 2026-12-31 | [GouGouCloud狗狗加速机场](https://vpspo.net/introductions/gougou/) | [专线被通报，建议先换其他节点](https://vpspo.net/news/#news-20261231-gougou-line-notice)<br>专线被通报，先换其他节点使用 |
 | 2026-12-31 | [TAG专线机场](https://vpspo.net/introductions/TAG/) | [跨年流量最低五折及账号冻结解封说明](https://vpspo.net/news/20261231-tag-newyear-traffic-security/)<br>2027年新年加油 首批补偿：所有1倍率节点使用流量折扣 12.30 - 1.4 00:00 七折（夜间照常0.2） 12.31 19:00 - 1.1 19:00 额外下降到五折… |
-| 2026-12-31 | [Capybara卡皮巴拉机场](https://vpspo.net/introductions/capybara/) | [新增机场官网入口与介绍文章](https://vpspo.net/news/20261231-capybara-official-directory-added/)<br>本站新增收录 Capybara卡皮巴拉机场官网入口及介绍文章。 官网地址：www.kapi-net.com 介绍文章列出了试用信息和 6 款套餐，涵盖月付套餐、独享美国家宽和不限时… |
 
-<details><summary>展开更多历史新闻（共 136 条，或查看完整 <a href="news.md">news.md</a>）</summary>
+<details><summary>展开更多历史新闻（共 137 条，或查看完整 <a href="news.md">news.md</a>）</summary>
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-31 | [Capybara卡皮巴拉机场](https://vpspo.net/introductions/capybara/) | [新增机场官网入口与介绍文章](https://vpspo.net/news/20261231-capybara-official-directory-added/) — 本站新增收录 Capybara卡皮巴拉机场官网入口及介绍文章。 官网地址：www.kapi-net.com 介绍文章列出了试用信息和 6 款套餐，涵盖月付套餐、独享美国家宽和不限时… |
 | 2026-12-31 | [HengXiCloud恒汐云机场](https://vpspo.net/introductions/hengxi/) | [新增机场官网入口与介绍文章](https://vpspo.net/news/20261231-hengxi-official-directory-added/) — 本站新增收录 HengXiCloud恒汐云机场官网入口及介绍文章。 官网地址：account.litehengrui.top 介绍文章收录了新人试用、周期订阅和不限时流量包信息，并… |
 | 2026-12-30 | [AckNetwork机场](https://vpspo.net/introductions/ack/) | [元旦周期套餐8.8折，首发美国独享IP](https://vpspo.net/news/20261230-ack-newyear-88-off-and-dedicated-us-ip/) — 亲爱的 ACK 用户，新年快乐！ 感谢你过去一年的支持与陪伴。新年的第一份礼物，送给准备续费的老朋友，也送给刚加入 ACK Network 的新朋友。 🎁 元旦特惠｜周期套餐 8.… |
 | 2026-12-29 | [GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/) | [美国圣何塞线路全面升级完成，优化丢包](https://vpspo.net/news/20261229-guga-sjc-route-upgrade/) — 📢 美国圣何塞线路全面升级完成通知 尊敬的咕嘎用户： 美国圣何塞线路现已完成全面升级。针对此前部分用户反馈的网络丢包问题，已协调联通 4837 北京集团进行路由策略调整与优化。 本… |
@@ -571,7 +572,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 仅在真实公开内容发生变化时记录更新，完整历史同步日志见 [CHANGELOG.md](CHANGELOG.md)。
 
-- `2027-01-01`：同步 VPSPO 正式公开数据（49 条推荐 / 40 家实机测评 / 146 条新闻 / 91 篇介绍）。
+- `2027-01-01`：同步 VPSPO 正式公开数据（49 条推荐 / 40 家实机测评 / 147 条新闻 / 91 篇介绍）。
 
 [↑ 返回目录](#快速导航)
 

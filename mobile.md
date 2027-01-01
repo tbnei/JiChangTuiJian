@@ -8,7 +8,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-49 条推荐 · 48 家机场 · 40 家实机测评 · 146 条新闻  
+49 条推荐 · 48 家机场 · 40 家实机测评 · 147 条新闻  
 🕒 公开内容更新：`2027-01-01`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -72,6 +72,12 @@
 
 ## 📰 最新机场新闻
 
+**[mojie魔戒机场](https://vpspo.net/introductions/mojie/)** · 2027-01-01  
+[警惕仿冒哔哩哔哩的人机验证骗局](https://vpspo.net/news/20270101-mojie-phishing-alert/)  
+警惕钓鱼网站 钓鱼网站会使用您熟悉域名的高仿域名，来骗取您的信任，然后诱导您输入账户或者下载病毒软件。 我们近期一个案例跟您分享，这起案例非常隐蔽，且成功对我们多个客户进行了钓鱼攻…
+
+---
+
 **[HengXiCloud恒汐云机场](https://vpspo.net/introductions/hengxi/)** · 2027-01-01  
 [新官网及20个节点上线，请更新订阅](https://vpspo.net/news/20270101-hengxi-network-upgrade/)  
 【恒汐云 · 2027 元旦全站架构与线路大升级完成】 各位小伙伴，元旦快乐！🎉 恒汐云现已完成全站基础设施迁移与核心线路全面升级，所有新站点与 20 个全新高速节点现已全部就绪并…
@@ -126,13 +132,13 @@ EdNovas云节假日抽奖开始了： https://lucky.ednovas.me 免费送机场�
 
 ---
 
+<details><summary>更多历史新闻（137 条）</summary>
+
 **[Capybara卡皮巴拉机场](https://vpspo.net/introductions/capybara/)** · 2026-12-31  
 [新增机场官网入口与介绍文章](https://vpspo.net/news/20261231-capybara-official-directory-added/)  
 本站新增收录 Capybara卡皮巴拉机场官网入口及介绍文章。 官网地址：www.kapi-net.com 介绍文章列出了试用信息和 6 款套餐，涵盖月付套餐、独享美国家宽和不限时…
 
 ---
-
-<details><summary>更多历史新闻（136 条）</summary>
 
 **[HengXiCloud恒汐云机场](https://vpspo.net/introductions/hengxi/)** · 2026-12-31  
 [新增机场官网入口与介绍文章](https://vpspo.net/news/20261231-hengxi-official-directory-added/)  
@@ -3257,7 +3263,7 @@ Capybara卡皮巴拉机场是一家面向日常跨境网络需求的代理服务
 
 <details><summary>展开更新记录</summary>
 
-- **2027-01-01**：同步 VPSPO 正式公开数据（49 条推荐 / 40 家实机测评 / 146 条新闻）
+- **2027-01-01**：同步 VPSPO 正式公开数据（49 条推荐 / 40 家实机测评 / 147 条新闻）
 
 </details>
 
