@@ -8,7 +8,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-49 条推荐 · 48 家机场 · 40 家实机测评 · 144 条新闻  
+49 条推荐 · 48 家机场 · 40 家实机测评 · 145 条新闻  
 🕒 公开内容更新：`2027-01-01`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -72,6 +72,12 @@
 
 ## 📰 最新机场新闻
 
+**[FlowerCloud花云机场](https://vpspo.net/introductions/FlowerCloud/)** · 2027-01-01  
+[元旦全场8折，Air及企业套餐除外](https://vpspo.net/news/20270101-flowercloud-newyear-coupon/)  
+【元旦优惠码】PQ8J3V2JGU 活动时间：2027年1月1日 00:00 至1月31日 23:59。 全场 8 折，不包括 Air / 企业套餐。
+
+---
+
 **[EdNovas云机场](https://vpspo.net/introductions/ednovas/)** · 2027-01-01  
 [节假日抽奖最高奖品价值313元](https://vpspo.net/news/20270101-ednovas-holiday-lottery/)  
 EdNovas云节假日抽奖开始了： https://lucky.ednovas.me 免费送机场余额和绝版套餐！奖品价值最高￥313！ 每天能抽一次，互相助力两边各多一次（一共最多…
@@ -126,13 +132,13 @@ EdNovas云节假日抽奖开始了： https://lucky.ednovas.me 免费送机场�
 
 ---
 
+<details><summary>更多历史新闻（135 条）</summary>
+
 **[AckNetwork机场](https://vpspo.net/introductions/ack/)** · 2026-12-30  
 [元旦周期套餐8.8折，首发美国独享IP](https://vpspo.net/news/20261230-ack-newyear-88-off-and-dedicated-us-ip/)  
 亲爱的 ACK 用户，新年快乐！ 感谢你过去一年的支持与陪伴。新年的第一份礼物，送给准备续费的老朋友，也送给刚加入 ACK Network 的新朋友。 🎁 元旦特惠｜周期套餐 8.…
 
 ---
-
-<details><summary>更多历史新闻（134 条）</summary>
 
 **[GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/)** · 2026-12-29  
 [美国圣何塞线路全面升级完成，优化丢包](https://vpspo.net/news/20261229-guga-sjc-route-upgrade/)  
@@ -1673,6 +1679,20 @@ Speedtest 214 / 160 Mbps；延迟 100ms；YouTube 3840x2160@30 / 3840x2160@30；
 <a id="最新优惠码动态"></a>
 
 ## 🎟️ 最新优惠码动态
+
+**[FlowerCloud花云机场](https://to.iix.im/fc01)** · 2027-01-01  
+[元旦全场8折，Air及企业套餐除外](https://vpspo.net/news/20270101-flowercloud-newyear-coupon/)
+
+8折 · 全场（Air / 企业套餐除外）
+
+```text
+PQ8J3V2JGU
+```
+
+🟢 剩30天
+适用条件：不包括 Air / 企业套餐
+
+---
 
 **[HengXiCloud恒汐云机场](https://to.iix.im/hx01)** · 2027-01-01  
 [元旦常规套餐8.8折，全员获赠抽奖券](https://vpspo.net/news/20270101-hengxi-newyear-lottery-ticket/)
@@ -3231,7 +3251,7 @@ Capybara卡皮巴拉机场是一家面向日常跨境网络需求的代理服务
 
 <details><summary>展开更新记录</summary>
 
-- **2027-01-01**：同步 VPSPO 正式公开数据（49 条推荐 / 40 家实机测评 / 144 条新闻）
+- **2027-01-01**：同步 VPSPO 正式公开数据（49 条推荐 / 40 家实机测评 / 145 条新闻）
 
 </details>
 

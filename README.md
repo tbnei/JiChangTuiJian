@@ -16,7 +16,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 - 🌐 **正式测评网站**：[https://vpspo.net/](https://vpspo.net/)
 - 🧭 **永久官方导航**：[https://vpspo.com/](https://vpspo.com/)
-- 📈 **公开数据统计**：共 **49** 条推荐记录（**48** 家独立机场）｜**40** 家实机测评｜**144** 条正式新闻｜**91** 篇机场介绍
+- 📈 **公开数据统计**：共 **49** 条推荐记录（**48** 家独立机场）｜**40** 家实机测评｜**145** 条正式新闻｜**91** 篇机场介绍
 - 🕒 **最后一次真实公开内容更新**：`2027-01-01`
 
 📖 **新手指南知识库**：[进入 VPSPO 新手指南（6 大分类 · 85 篇完整图文教程）](help/README.md) ｜ [📱 客户端教程](help/clients/README.md) ｜ [🌐 认识节点](help/nodes/README.md) ｜ [❓ 常见问题](help/faq/README.md)
@@ -45,6 +45,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2027-01-01 | [FlowerCloud花云机场](https://vpspo.net/introductions/FlowerCloud/) | [元旦全场8折，Air及企业套餐除外](https://vpspo.net/news/20270101-flowercloud-newyear-coupon/)<br>【元旦优惠码】PQ8J3V2JGU 活动时间：2027年1月1日 00:00 至1月31日 23:59。 全场 8 折，不包括 Air / 企业套餐。 |
 | 2027-01-01 | [EdNovas云机场](https://vpspo.net/introductions/ednovas/) | [节假日抽奖最高奖品价值313元](https://vpspo.net/news/20270101-ednovas-holiday-lottery/)<br>EdNovas云节假日抽奖开始了： https://lucky.ednovas.me 免费送机场余额和绝版套餐！奖品价值最高￥313！ 每天能抽一次，互相助力两边各多一次（一共最多… |
 | 2027-01-01 | [QiHao七号星球机场](https://vpspo.net/introductions/qihao/) | [元旦假期24小时全天候在岗](https://vpspo.net/news/20270101-qihao-newyear-service/)<br>2027 元旦快乐！ 感谢过去一年的信任与相伴。元旦假期期间，七号星球 24 小时全天候在岗，持续为您提供稳定、顺畅的服务。祝您新的一年万事顺遂，平安喜乐 |
 | 2027-01-01 | [OKyun(OK云)机场](https://vpspo.net/introductions/ok/) | [元旦发放1张流量重置卡，1月底到期](https://vpspo.net/news/#news-20270101-ok-newyear-reset-card)<br>活动通知 2027快乐，已下发流量重置卡1张，有效期至1月31日（套餐到期/更换套餐失效） |
@@ -54,12 +55,12 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | 2026-12-31 | [TAG专线机场](https://vpspo.net/introductions/TAG/) | [跨年流量最低五折及账号冻结解封说明](https://vpspo.net/news/20261231-tag-newyear-traffic-security/)<br>2027年新年加油 首批补偿：所有1倍率节点使用流量折扣 12.30 - 1.4 00:00 七折（夜间照常0.2） 12.31 19:00 - 1.1 19:00 额外下降到五折… |
 | 2026-12-31 | [Capybara卡皮巴拉机场](https://vpspo.net/introductions/capybara/) | [新增机场官网入口与介绍文章](https://vpspo.net/news/20261231-capybara-official-directory-added/)<br>本站新增收录 Capybara卡皮巴拉机场官网入口及介绍文章。 官网地址：www.kapi-net.com 介绍文章列出了试用信息和 6 款套餐，涵盖月付套餐、独享美国家宽和不限时… |
 | 2026-12-31 | [HengXiCloud恒汐云机场](https://vpspo.net/introductions/hengxi/) | [新增机场官网入口与介绍文章](https://vpspo.net/news/20261231-hengxi-official-directory-added/)<br>本站新增收录 HengXiCloud恒汐云机场官网入口及介绍文章。 官网地址：account.litehengrui.top 介绍文章收录了新人试用、周期订阅和不限时流量包信息，并… |
-| 2026-12-30 | [AckNetwork机场](https://vpspo.net/introductions/ack/) | [元旦周期套餐8.8折，首发美国独享IP](https://vpspo.net/news/20261230-ack-newyear-88-off-and-dedicated-us-ip/)<br>亲爱的 ACK 用户，新年快乐！ 感谢你过去一年的支持与陪伴。新年的第一份礼物，送给准备续费的老朋友，也送给刚加入 ACK Network 的新朋友。 🎁 元旦特惠｜周期套餐 8.… |
 
-<details><summary>展开更多历史新闻（共 134 条，或查看完整 <a href="news.md">news.md</a>）</summary>
+<details><summary>展开更多历史新闻（共 135 条，或查看完整 <a href="news.md">news.md</a>）</summary>
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2026-12-30 | [AckNetwork机场](https://vpspo.net/introductions/ack/) | [元旦周期套餐8.8折，首发美国独享IP](https://vpspo.net/news/20261230-ack-newyear-88-off-and-dedicated-us-ip/) — 亲爱的 ACK 用户，新年快乐！ 感谢你过去一年的支持与陪伴。新年的第一份礼物，送给准备续费的老朋友，也送给刚加入 ACK Network 的新朋友。 🎁 元旦特惠｜周期套餐 8.… |
 | 2026-12-29 | [GugaCloud咕嘎云(奈云)机场](https://vpspo.net/introductions/guga/) | [美国圣何塞线路全面升级完成，优化丢包](https://vpspo.net/news/20261229-guga-sjc-route-upgrade/) — 📢 美国圣何塞线路全面升级完成通知 尊敬的咕嘎用户： 美国圣何塞线路现已完成全面升级。针对此前部分用户反馈的网络丢包问题，已协调联通 4837 北京集团进行路由策略调整与优化。 本… |
 | 2026-12-29 | [Mitce机场](https://vpspo.net/introductions/mitce/) | [内核升级0.2.8并免费重置流量](https://vpspo.net/news/20261229-mitce-kernel-028-traffic-reset/) — 我们正在更新我们的新的内核。 他会交叉更新 从 0.2.7 更新至 0.2.8， 您可以从面板中 网络详情页查看内核版本， 我们修复了几个内核中存在的问题。 全部订阅已经免费获得流… |
 | 2026-12-29 | [69Yun 69云机场](https://vpspo.net/introductions/69yun/) | [元旦限时3天全场8折，所有套餐通用](https://vpspo.net/news/20261229-69yun-newyear-80-off/) — 🧧 【69云】· 元旦 福利来袭 🎇🎊 🧧 📅 活动时间： 2027 年 1 月 1 日 00:00 至 2027 年 1 月 3 日 23:59 限时 3 天，购货节，囤货正当时… |
@@ -316,7 +317,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | [LanYun博纳斯蓝云机场](https://vpspo.net/introductions/lanyun/) | 年付¥168起 · ¥35/512G · 永久240G¥88 | 优先客户端，订阅只支持小火箭，带部分家宽，以前做企业端，走金融专线，校园网友好专线机场，价格较贵<br>标签：周期性套餐 · 家宽 · 专线 | 8.0折 `Christmas` 🟢 剩4天<br>7.0元 `lanyun777` 🟢 剩4天<br>9.0折 `lanyun2026` 🟢 剩4天 | [官网入口](https://to.iix.im/lan01) · [实机测评](https://vpspo.net/airports/84162f17a94f21e547317cba066d8d31/latest/) · [Bot测评](https://vpspo.net/introductions/lanyun/) |
 | [69Yun 69云机场](https://vpspo.net/introductions/69yun/) | ¥13.36/月起 · ¥19.18/400G · Emby | 老牌的专线机场，价格便宜，带多地住宅代理<br>标签：周期性套餐 · 家宽 · 专线 | 8.0折 `69yun-80%off` 🟢 剩2天 | [官网入口](https://to.iix.im/6903) · [实机测评](https://vpspo.net/airports/0d56afe8eeca2dc96516130f9e7c0f99/latest/) · [Bot测评](https://vpspo.net/introductions/69yun/) |
 | [LinkCube绿叶机场](https://vpspo.net/introductions/linkcube/) | ¥15/月100G起 · 半年¥160 · IPLC专线 | 用稍微便宜的价格，体验专线，三个套餐清晰无套路<br>标签：周期性套餐 · 家宽 · 专线 | — | [官网入口](https://to.iix.im/ly02) · ~~实机测评~~ · [Bot测评](https://vpspo.net/introductions/linkcube/) |
-| [FlowerCloud花云机场](https://vpspo.net/introductions/FlowerCloud/) | 年付¥128起 · ¥39/月150G · 0.2倍低倍率 | 老牌专线，和奶昔一样，技术强，不跑路,不差钱直接上<br>标签：周期性套餐 · 专线 | — | [官网入口](https://to.iix.im/fc01) · [实机测评](https://vpspo.net/airports/5f2507c92a92ad74a3066884a9c29623/latest/) · [Bot测评](https://vpspo.net/introductions/FlowerCloud/) |
+| [FlowerCloud花云机场](https://vpspo.net/introductions/FlowerCloud/) | 年付¥128起 · ¥39/月150G · 0.2倍低倍率 | 老牌专线，和奶昔一样，技术强，不跑路,不差钱直接上<br>标签：周期性套餐 · 专线 | 8.0折 `PQ8J3V2JGU` 🟢 剩30天 | [官网入口](https://to.iix.im/fc01) · [实机测评](https://vpspo.net/airports/5f2507c92a92ad74a3066884a9c29623/latest/) · [Bot测评](https://vpspo.net/introductions/FlowerCloud/) |
 | [Nexitally奶昔机场](https://vpspo.net/introductions/naixi/) | ¥74.55/月200G起 · 年均¥54.6 · 2G专线 | 老牌专线，和花云一样，技术强，信得过，不差钱直接上<br>标签：周期性套餐 · 专线 | — | [官网入口](https://to.iix.im/nx01) · ~~实机测评~~ · [Bot测评](https://vpspo.net/introductions/naixi/) |
 
 [↑ 返回目录](#快速导航)
@@ -371,6 +372,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 更新日期 | 机场 | 优惠码 | 优惠内容 | 有效期 |
 |---|---|---|---|---|
+| 2027-01-01 | [FlowerCloud花云机场](https://to.iix.im/fc01) | `PQ8J3V2JGU` | [8折 全场（Air / 企业套餐除外）](https://vpspo.net/news/20270101-flowercloud-newyear-coupon/) | 2027-01-31（🟢 剩30天） |
 | 2027-01-01 | [HengXiCloud恒汐云机场](https://to.iix.im/hx01) | `无需优惠码` | [8.8折 全场常规套餐](https://vpspo.net/news/20270101-hengxi-newyear-lottery-ticket/) | 2027-01-03（🟢 剩2天） |
 | 2027-01-01 | [XSUS十八线小机场](https://to.iix.im/xsus02) | `XSUS0101` | [9.0折 新购、续费（不限时流量包和流量重置包除外）](https://vpspo.net/news/20270101-xsus-newyear-discount/) | 2027-01-03（🟢 剩2天） |
 | 2026-12-30 | [AckNetwork机场](https://to.iix.im/ack01) | `ACK2027` | [8.8折 周期套餐（极速畅享/优选加速/极致飞跃）](https://vpspo.net/news/20261230-ack-newyear-88-off-and-dedicated-us-ip/) | 2027-01-05（🟢 剩4天） |
@@ -568,7 +570,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 仅在真实公开内容发生变化时记录更新，完整历史同步日志见 [CHANGELOG.md](CHANGELOG.md)。
 
-- `2027-01-01`：同步 VPSPO 正式公开数据（49 条推荐 / 40 家实机测评 / 144 条新闻 / 91 篇介绍）。
+- `2027-01-01`：同步 VPSPO 正式公开数据（49 条推荐 / 40 家实机测评 / 145 条新闻 / 91 篇介绍）。
 
 [↑ 返回目录](#快速导航)
 
