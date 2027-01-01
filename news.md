@@ -1,9 +1,10 @@
 # 机场新闻完整历史索引
 
-共 **145** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
+共 **146** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2027-01-01 | [HengXiCloud恒汐云机场](https://vpspo.net/introductions/hengxi/) | [新官网及20个节点上线，请更新订阅](https://vpspo.net/news/20270101-hengxi-network-upgrade/)<br>【恒汐云 · 2027 元旦全站架构与线路大升级完成】 各位小伙伴，元旦快乐！🎉 恒汐云现已完成全站基础设施迁移与核心线路全面升级，所有新站点与 20 个全新高速节点现已全部就绪并… |
 | 2027-01-01 | [FlowerCloud花云机场](https://vpspo.net/introductions/FlowerCloud/) | [元旦全场8折，Air及企业套餐除外](https://vpspo.net/news/20270101-flowercloud-newyear-coupon/)<br>【元旦优惠码】PQ8J3V2JGU 活动时间：2027年1月1日 00:00 至1月31日 23:59。 全场 8 折，不包括 Air / 企业套餐。 |
 | 2027-01-01 | [EdNovas云机场](https://vpspo.net/introductions/ednovas/) | [节假日抽奖最高奖品价值313元](https://vpspo.net/news/20270101-ednovas-holiday-lottery/)<br>EdNovas云节假日抽奖开始了： https://lucky.ednovas.me 免费送机场余额和绝版套餐！奖品价值最高￥313！ 每天能抽一次，互相助力两边各多一次（一共最多… |
 | 2027-01-01 | [QiHao七号星球机场](https://vpspo.net/introductions/qihao/) | [元旦假期24小时全天候在岗](https://vpspo.net/news/20270101-qihao-newyear-service/)<br>2027 元旦快乐！ 感谢过去一年的信任与相伴。元旦假期期间，七号星球 24 小时全天候在岗，持续为您提供稳定、顺畅的服务。祝您新的一年万事顺遂，平安喜乐 |

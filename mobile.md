@@ -8,7 +8,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-49 条推荐 · 48 家机场 · 40 家实机测评 · 145 条新闻  
+49 条推荐 · 48 家机场 · 40 家实机测评 · 146 条新闻  
 🕒 公开内容更新：`2027-01-01`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -72,6 +72,12 @@
 
 ## 📰 最新机场新闻
 
+**[HengXiCloud恒汐云机场](https://vpspo.net/introductions/hengxi/)** · 2027-01-01  
+[新官网及20个节点上线，请更新订阅](https://vpspo.net/news/20270101-hengxi-network-upgrade/)  
+【恒汐云 · 2027 元旦全站架构与线路大升级完成】 各位小伙伴，元旦快乐！🎉 恒汐云现已完成全站基础设施迁移与核心线路全面升级，所有新站点与 20 个全新高速节点现已全部就绪并…
+
+---
+
 **[FlowerCloud花云机场](https://vpspo.net/introductions/FlowerCloud/)** · 2027-01-01  
 [元旦全场8折，Air及企业套餐除外](https://vpspo.net/news/20270101-flowercloud-newyear-coupon/)  
 【元旦优惠码】PQ8J3V2JGU 活动时间：2027年1月1日 00:00 至1月31日 23:59。 全场 8 折，不包括 Air / 企业套餐。
@@ -126,13 +132,13 @@ EdNovas云节假日抽奖开始了： https://lucky.ednovas.me 免费送机场�
 
 ---
 
+<details><summary>更多历史新闻（136 条）</summary>
+
 **[HengXiCloud恒汐云机场](https://vpspo.net/introductions/hengxi/)** · 2026-12-31  
 [新增机场官网入口与介绍文章](https://vpspo.net/news/20261231-hengxi-official-directory-added/)  
 本站新增收录 HengXiCloud恒汐云机场官网入口及介绍文章。 官网地址：account.litehengrui.top 介绍文章收录了新人试用、周期订阅和不限时流量包信息，并…
 
 ---
-
-<details><summary>更多历史新闻（135 条）</summary>
 
 **[AckNetwork机场](https://vpspo.net/introductions/ack/)** · 2026-12-30  
 [元旦周期套餐8.8折，首发美国独享IP](https://vpspo.net/news/20261230-ack-newyear-88-off-and-dedicated-us-ip/)  
@@ -2500,6 +2506,16 @@ M7VL8SAK5R
 
 来源：[主站机场官网动态](https://vpspo.net/officials/)。官网入口沿用主站维护的短链。
 
+**HengXiCloud恒汐云机场** · 2027-01-01
+
+新官网及20个节点上线，请更新订阅
+
+当前展示网址：hengxixi.com
+
+[hengxixi.com](https://to.iix.im/hx03) · [原始公告](https://vpspo.net/news/#news-20270101-hengxi-network-upgrade)
+
+---
+
 **HengXiCloud恒汐云机场** · 2026-12-31
 
 新增机场官网入口与介绍文章
@@ -2587,16 +2603,6 @@ M7VL8SAK5R
 当前展示网址：huahaiyun.online
 
 [huahaiyun.online](https://to.iix.im/hh01) · [原始公告](https://vpspo.net/news/#news-20261214-huahai-official-directory-added)
-
----
-
-**Qcloud(Ping)机场** · 2026-12-13
-
-QCloud接手运营，换新官网不限时翻倍
-
-展示网址已更新：dashboard.pingnetwork.org → qcloud.click
-
-[qcloud.click](https://to.iix.im/ping01) · [原始公告](https://vpspo.net/news/#news-20261213-qcloud-handover-unlimited-update)
 
 ---
 
@@ -3251,7 +3257,7 @@ Capybara卡皮巴拉机场是一家面向日常跨境网络需求的代理服务
 
 <details><summary>展开更新记录</summary>
 
-- **2027-01-01**：同步 VPSPO 正式公开数据（49 条推荐 / 40 家实机测评 / 145 条新闻）
+- **2027-01-01**：同步 VPSPO 正式公开数据（49 条推荐 / 40 家实机测评 / 146 条新闻）
 
 </details>
 
