@@ -6,6 +6,7 @@
 
 | 更新日期 | 机场 | 优惠码 | 优惠内容 | 有效期 |
 |---|---|---|---|---|
+| 2027-01-02 | [NIVA Network机场](https://to.iix.im/niva03) | `VPSPO` | [9折 新用户首单，适用所有在售付费周期及不限时套餐](https://vpspo.net/news/20270102-niva-vpspo-first-order/) | 长期有效 |
 | 2027-01-01 | [FlowerCloud花云机场](https://to.iix.im/fc01) | `PQ8J3V2JGU` | [8折 全场（Air / 企业套餐除外）](https://vpspo.net/news/20270101-flowercloud-newyear-coupon/) | 2027-01-31（🟢 剩29天） |
 | 2027-01-01 | [HengXiCloud恒汐云机场](https://to.iix.im/hx01) | `无需优惠码` | [8.8折 全场常规套餐](https://vpspo.net/news/20270101-hengxi-newyear-lottery-ticket/) | 2027-01-03（🟢 剩1天） |
 | 2027-01-01 | [XSUS十八线小机场](https://to.iix.im/xsus02) | `XSUS0101` | [9.0折 新购、续费（不限时流量包和流量重置包除外）](https://vpspo.net/news/20270101-xsus-newyear-discount/) | 2027-01-03（🟢 剩1天） |

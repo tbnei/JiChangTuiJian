@@ -16,7 +16,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 - 🌐 **正式测评网站**：[https://vpspo.net/](https://vpspo.net/)
 - 🧭 **永久官方导航**：[https://vpspo.com/](https://vpspo.com/)
-- 📈 **公开数据统计**：共 **49** 条推荐记录（**48** 家独立机场）｜**40** 家实机测评｜**149** 条正式新闻｜**91** 篇机场介绍
+- 📈 **公开数据统计**：共 **49** 条推荐记录（**48** 家独立机场）｜**40** 家实机测评｜**150** 条正式新闻｜**91** 篇机场介绍
 - 🕒 **最后一次真实公开内容更新**：`2027-01-02`
 
 📖 **新手指南知识库**：[进入 VPSPO 新手指南（6 大分类 · 85 篇完整图文教程）](help/README.md) ｜ [📱 客户端教程](help/clients/README.md) ｜ [🌐 认识节点](help/nodes/README.md) ｜ [❓ 常见问题](help/faq/README.md)
@@ -45,6 +45,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2027-01-02 | [NIVA Network机场](https://vpspo.net/introductions/niva/) | [专属长期优惠码，首单享9折](https://vpspo.net/news/20270102-niva-vpspo-first-order/)<br>新用户首次购买任意在售付费套餐可享 9 折，包括周期套餐和不限时套餐。 优惠码：VPSPO（长期有效） • 通过本站推广链接注册并成功绑定的用户，首购结算时会自动显示“邀请首单优惠… |
 | 2027-01-02 | [NIVA Network机场](https://vpspo.net/introductions/niva/) | [部分节点将陆续维护，期间可能短暂中断](https://vpspo.net/news/20270102-niva-node-maintenance/)<br>关于近期部分节点维护的说明 最近部分节点的出口 IP 收到了滥用投诉，接下来我们会陆续对这些节点进行维护，期间可能会有短暂的连接中断，还请大家谅解。 考虑到此类行为已经影响到其他用… |
 | 2027-01-02 | [YiYun逸云机场](https://vpspo.net/introductions/yiyun/) | [暂停自助试用，计划每月抽送百份套餐](https://vpspo.net/news/20270102-yiyun-trial-lottery/)<br>📢 逸云｜关于免费试用调整及每月福利的公告 感谢大家一直以来对逸云的支持与信任！ 截至目前，逸云已累计发放 700 份免费试用套餐。为保障现有用户的使用体验，维持线路的稳定性与优质… |
 | 2027-01-01 | [mojie魔戒机场](https://vpspo.net/introductions/mojie/) | [警惕仿冒哔哩哔哩的人机验证骗局](https://vpspo.net/news/20270101-mojie-phishing-alert/)<br>警惕钓鱼网站 钓鱼网站会使用您熟悉域名的高仿域名，来骗取您的信任，然后诱导您输入账户或者下载病毒软件。 我们近期一个案例跟您分享，这起案例非常隐蔽，且成功对我们多个客户进行了钓鱼攻… |
@@ -54,12 +55,12 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | 2027-01-01 | [QiHao七号星球机场](https://vpspo.net/introductions/qihao/) | [元旦假期24小时全天候在岗](https://vpspo.net/news/20270101-qihao-newyear-service/)<br>2027 元旦快乐！ 感谢过去一年的信任与相伴。元旦假期期间，七号星球 24 小时全天候在岗，持续为您提供稳定、顺畅的服务。祝您新的一年万事顺遂，平安喜乐 |
 | 2027-01-01 | [OKyun(OK云)机场](https://vpspo.net/introductions/ok/) | [元旦发放1张流量重置卡，1月底到期](https://vpspo.net/news/#news-20270101-ok-newyear-reset-card)<br>活动通知 2027快乐，已下发流量重置卡1张，有效期至1月31日（套餐到期/更换套餐失效） |
 | 2027-01-01 | [HengXiCloud恒汐云机场](https://vpspo.net/introductions/hengxi/) | [元旦常规套餐8.8折，全员获赠抽奖券](https://vpspo.net/news/20270101-hengxi-newyear-lottery-ticket/)<br>🎉 2027 新年快乐！ 跨年福利已空投：全体用户账号均已自动 +1 张「2027 跨年幸运抽奖券」 大家直接登录官网开抽新年第一发好运吧 祝大家 2027 顺顺利利，网络丝滑一整… |
-| 2027-01-01 | [XSUS十八线小机场](https://vpspo.net/introductions/xsus/) | [元旦三天新购续费9折，每账号限一次](https://vpspo.net/news/20270101-xsus-newyear-discount/)<br>十八线小机场祝大家元旦快乐！ 2027 年的第一天，祝大家新年顺心，有时间做点自己喜欢的事。 谢谢大家过去这一年陪着 XSUS。有你们在，小机场也挺热闹。新的一年，我们会继续把线路… |
 
-<details><summary>展开更多历史新闻（共 139 条，或查看完整 <a href="news.md">news.md</a>）</summary>
+<details><summary>展开更多历史新闻（共 140 条，或查看完整 <a href="news.md">news.md</a>）</summary>
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2027-01-01 | [XSUS十八线小机场](https://vpspo.net/introductions/xsus/) | [元旦三天新购续费9折，每账号限一次](https://vpspo.net/news/20270101-xsus-newyear-discount/) — 十八线小机场祝大家元旦快乐！ 2027 年的第一天，祝大家新年顺心，有时间做点自己喜欢的事。 谢谢大家过去这一年陪着 XSUS。有你们在，小机场也挺热闹。新的一年，我们会继续把线路… |
 | 2026-12-31 | [GouGouCloud狗狗加速机场](https://vpspo.net/introductions/gougou/) | [专线被通报，建议先换其他节点](https://vpspo.net/news/#news-20261231-gougou-line-notice) — 专线被通报，先换其他节点使用 |
 | 2026-12-31 | [TAG专线机场](https://vpspo.net/introductions/TAG/) | [跨年流量最低五折及账号冻结解封说明](https://vpspo.net/news/20261231-tag-newyear-traffic-security/) — 2027年新年加油 首批补偿：所有1倍率节点使用流量折扣 12.30 - 1.4 00:00 七折（夜间照常0.2） 12.31 19:00 - 1.1 19:00 额外下降到五折… |
 | 2026-12-31 | [Capybara卡皮巴拉机场](https://vpspo.net/introductions/capybara/) | [新增机场官网入口与介绍文章](https://vpspo.net/news/20261231-capybara-official-directory-added/) — 本站新增收录 Capybara卡皮巴拉机场官网入口及介绍文章。 官网地址：www.kapi-net.com 介绍文章列出了试用信息和 6 款套餐，涵盖月付套餐、独享美国家宽和不限时… |
@@ -338,7 +339,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 | [KittyNetwork机场](https://vpspo.net/introductions/kitty/) | 年付¥24(≈¥2/月128G) · 不限设备 · 新疆可用 | 提供中国新疆地区可用的节点，24元/1年，36元/2年。<br>标签：周期性套餐 · 新疆可用 · 不限速 · 不限设备数 | — | [官网入口](https://to.iix.im/kn01) · [实机测评](https://vpspo.net/airports/0130aa8f021620045619e9c8db2a0b9a/latest/) · [Bot测评](https://vpspo.net/introductions/kitty/) |
 | [M78星云机场](https://vpspo.net/introductions/m78/) | ¥12.8/月150G起 · 送万部Emby · 有不过期 | 提供正常节点外，可以同时开通Emby观影账号，爱看电影的首选，省一大笔<br>标签：周期性套餐 · 不限时套餐 · Emby服务 | — | [官网入口](https://to.iix.im/xy03) · [实机测评](https://vpspo.net/airports/6bf8efe7118dc7464f710176a4824e56/latest/) · [Bot测评](https://vpspo.net/introductions/m78/) |
 | [YkkCloud机场](https://vpspo.net/introductions/ykk/) | ¥14/月150G起 · 送Emby · 免登看奈飞 | 提供正常节点外，可以赠送Emby观影权益，爱看电影的备选<br>标签：周期性套餐 · Emby服务 | — | [官网入口](https://to.iix.im/ykk01) · ~~实机测评~~ · [Bot测评](https://vpspo.net/introductions/ykk/) |
-| [NIVA Network机场](https://vpspo.net/introductions/niva/) | ¥8.8/月起 · 永久150G¥29.8 · 三网家宽 | 有部分住宅代理家宽需求，订阅AI，银行，美卡，带SpaceX星链节点<br>标签：周期性套餐 · 不限时套餐 · 家宽 | — | [官网入口](https://to.iix.im/niva03) · [实机测评](https://vpspo.net/airports/f7cf9a3c1b957185e48bde4e0751f677/latest/) · [Bot测评](https://vpspo.net/introductions/niva/) |
+| [NIVA Network机场](https://vpspo.net/introductions/niva/) | ¥8.8/月起 · 永久150G¥29.8 · 三网家宽 | 有部分住宅代理家宽需求，订阅AI，银行，美卡，带SpaceX星链节点<br>标签：周期性套餐 · 不限时套餐 · 家宽 | 9.0折 `VPSPO` | [官网入口](https://to.iix.im/niva03) · [实机测评](https://vpspo.net/airports/f7cf9a3c1b957185e48bde4e0751f677/latest/) · [Bot测评](https://vpspo.net/introductions/niva/) |
 | [NianYun念云机场](https://vpspo.net/introductions/nianyun/) | ¥12/月150G起 · 不限时1TB¥89 · 专线含家宽 | 平时爱折腾，不在乎总更新订阅，但平时有各地家宽需求的用户，可做备选<br>标签：周期性套餐 · 不限时套餐 · 家宽 · 专线 | — | [官网入口](https://to.iix.im/xny01) · [实机测评](https://vpspo.net/airports/ba7f74d5f273313de0eab73df6a09add/latest/) · [Bot测评](https://vpspo.net/introductions/nianyun/) |
 | [DoroCloud机场](https://vpspo.net/introductions/doro/) | ¥0公益1T起 · ¥1.2/月起 · 永久66G¥6.6 | 登金融平台，银行，AI等没问题，各国各种家宽，住宅代理<br>标签：周期性套餐 · 不限时套餐 · 家宽 | — | [官网入口](https://to.iix.im/doro01) · [实机测评](https://vpspo.net/airports/d86e85fc27bf9fc221e331a79ed518e7/latest/) · [Bot测评](https://vpspo.net/introductions/doro/) |
 | [KooDog酷狗机场](https://vpspo.net/introductions/koodog/) | ¥5/月起不限IP · 专线含Emby · 流量可结转 | 带了几条专线，有流量结转，有闲时低倍率节点，带Emby影视服务<br>标签：周期性套餐 · 不限设备数 · 专线 · Emby | — | [官网入口](https://to.iix.im/kg01) · [实机测评](https://vpspo.net/airports/5b8afac3b59d9b0671733a102ac84687/latest/) · [Bot测评](https://vpspo.net/introductions/koodog/) |
@@ -376,6 +377,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 | 更新日期 | 机场 | 优惠码 | 优惠内容 | 有效期 |
 |---|---|---|---|---|
+| 2027-01-02 | [NIVA Network机场](https://to.iix.im/niva03) | `VPSPO` | [9折 新用户首单，适用所有在售付费周期及不限时套餐](https://vpspo.net/news/20270102-niva-vpspo-first-order/) | 长期有效 |
 | 2027-01-01 | [FlowerCloud花云机场](https://to.iix.im/fc01) | `PQ8J3V2JGU` | [8折 全场（Air / 企业套餐除外）](https://vpspo.net/news/20270101-flowercloud-newyear-coupon/) | 2027-01-31（🟢 剩29天） |
 | 2027-01-01 | [HengXiCloud恒汐云机场](https://to.iix.im/hx01) | `无需优惠码` | [8.8折 全场常规套餐](https://vpspo.net/news/20270101-hengxi-newyear-lottery-ticket/) | 2027-01-03（🟢 剩1天） |
 | 2027-01-01 | [XSUS十八线小机场](https://to.iix.im/xsus02) | `XSUS0101` | [9.0折 新购、续费（不限时流量包和流量重置包除外）](https://vpspo.net/news/20270101-xsus-newyear-discount/) | 2027-01-03（🟢 剩1天） |
@@ -574,7 +576,7 @@ VPSPO 独立机场测评及推荐项目，基于真实网络环境持续开展�
 
 仅在真实公开内容发生变化时记录更新，完整历史同步日志见 [CHANGELOG.md](CHANGELOG.md)。
 
-- `2027-01-02`：同步 VPSPO 正式公开数据（49 条推荐 / 40 家实机测评 / 149 条新闻 / 91 篇介绍）。
+- `2027-01-02`：同步 VPSPO 正式公开数据（49 条推荐 / 40 家实机测评 / 150 条新闻 / 91 篇介绍）。
 
 [↑ 返回目录](#快速导航)
 

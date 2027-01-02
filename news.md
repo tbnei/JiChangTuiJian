@@ -1,9 +1,10 @@
 # 机场新闻完整历史索引
 
-共 **149** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
+共 **150** 条已正式发布的机场新闻（按发布时间倒序）。返回 [README.md](README.md)。
 
 | 日期 | 机场 | 新闻标题及摘要 |
 |---|---|---|
+| 2027-01-02 | [NIVA Network机场](https://vpspo.net/introductions/niva/) | [专属长期优惠码，首单享9折](https://vpspo.net/news/20270102-niva-vpspo-first-order/)<br>新用户首次购买任意在售付费套餐可享 9 折，包括周期套餐和不限时套餐。 优惠码：VPSPO（长期有效） • 通过本站推广链接注册并成功绑定的用户，首购结算时会自动显示“邀请首单优惠… |
 | 2027-01-02 | [NIVA Network机场](https://vpspo.net/introductions/niva/) | [部分节点将陆续维护，期间可能短暂中断](https://vpspo.net/news/20270102-niva-node-maintenance/)<br>关于近期部分节点维护的说明 最近部分节点的出口 IP 收到了滥用投诉，接下来我们会陆续对这些节点进行维护，期间可能会有短暂的连接中断，还请大家谅解。 考虑到此类行为已经影响到其他用… |
 | 2027-01-02 | [YiYun逸云机场](https://vpspo.net/introductions/yiyun/) | [暂停自助试用，计划每月抽送百份套餐](https://vpspo.net/news/20270102-yiyun-trial-lottery/)<br>📢 逸云｜关于免费试用调整及每月福利的公告 感谢大家一直以来对逸云的支持与信任！ 截至目前，逸云已累计发放 700 份免费试用套餐。为保障现有用户的使用体验，维持线路的稳定性与优质… |
 | 2027-01-01 | [mojie魔戒机场](https://vpspo.net/introductions/mojie/) | [警惕仿冒哔哩哔哩的人机验证骗局](https://vpspo.net/news/20270101-mojie-phishing-alert/)<br>警惕钓鱼网站 钓鱼网站会使用您熟悉域名的高仿域名，来骗取您的信任，然后诱导您输入账户或者下载病毒软件。 我们近期一个案例跟您分享，这起案例非常隐蔽，且成功对我们多个客户进行了钓鱼攻… |
