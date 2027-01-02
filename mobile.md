@@ -8,7 +8,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-49 条推荐 · 48 家机场 · 40 家实机测评 · 148 条新闻  
+49 条推荐 · 48 家机场 · 40 家实机测评 · 149 条新闻  
 🕒 公开内容更新：`2027-01-02`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -72,6 +72,12 @@
 
 ## 📰 最新机场新闻
 
+**[NIVA Network机场](https://vpspo.net/introductions/niva/)** · 2027-01-02  
+[部分节点将陆续维护，期间可能短暂中断](https://vpspo.net/news/20270102-niva-node-maintenance/)  
+关于近期部分节点维护的说明 最近部分节点的出口 IP 收到了滥用投诉，接下来我们会陆续对这些节点进行维护，期间可能会有短暂的连接中断，还请大家谅解。 考虑到此类行为已经影响到其他用…
+
+---
+
 **[YiYun逸云机场](https://vpspo.net/introductions/yiyun/)** · 2027-01-02  
 [暂停自助试用，计划每月抽送百份套餐](https://vpspo.net/news/20270102-yiyun-trial-lottery/)  
 📢 逸云｜关于免费试用调整及每月福利的公告 感谢大家一直以来对逸云的支持与信任！ 截至目前，逸云已累计发放 700 份免费试用套餐。为保障现有用户的使用体验，维持线路的稳定性与优质…
@@ -126,13 +132,13 @@ EdNovas云节假日抽奖开始了： https://lucky.ednovas.me 免费送机场�
 
 ---
 
+<details><summary>更多历史新闻（139 条）</summary>
+
 **[GouGouCloud狗狗加速机场](https://vpspo.net/introductions/gougou/)** · 2026-12-31  
 [专线被通报，建议先换其他节点](https://vpspo.net/news/#news-20261231-gougou-line-notice)  
 专线被通报，先换其他节点使用
 
 ---
-
-<details><summary>更多历史新闻（138 条）</summary>
 
 **[TAG专线机场](https://vpspo.net/introductions/TAG/)** · 2026-12-31  
 [跨年流量最低五折及账号冻结解封说明](https://vpspo.net/news/20261231-tag-newyear-traffic-security/)  
@@ -3269,7 +3275,7 @@ Capybara卡皮巴拉机场是一家面向日常跨境网络需求的代理服务
 
 <details><summary>展开更新记录</summary>
 
-- **2027-01-02**：同步 VPSPO 正式公开数据（49 条推荐 / 40 家实机测评 / 148 条新闻）
+- **2027-01-02**：同步 VPSPO 正式公开数据（49 条推荐 / 40 家实机测评 / 149 条新闻）
 
 </details>
 
