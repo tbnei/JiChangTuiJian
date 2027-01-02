@@ -8,7 +8,7 @@
 
 **VPSPO.COM** —— 真服务  ，敢Po  。
 
-49 条推荐 · 48 家机场 · 40 家实机测评 · 147 条新闻  
+49 条推荐 · 48 家机场 · 40 家实机测评 · 148 条新闻  
 🕒 公开内容更新：`2027-01-02`  
 [正式测评网站](https://vpspo.net/) · [永久官方导航](https://vpspo.com/)
 
@@ -72,6 +72,12 @@
 
 ## 📰 最新机场新闻
 
+**[YiYun逸云机场](https://vpspo.net/introductions/yiyun/)** · 2027-01-02  
+[暂停自助试用，计划每月抽送百份套餐](https://vpspo.net/news/20270102-yiyun-trial-lottery/)  
+📢 逸云｜关于免费试用调整及每月福利的公告 感谢大家一直以来对逸云的支持与信任！ 截至目前，逸云已累计发放 700 份免费试用套餐。为保障现有用户的使用体验，维持线路的稳定性与优质…
+
+---
+
 **[mojie魔戒机场](https://vpspo.net/introductions/mojie/)** · 2027-01-01  
 [警惕仿冒哔哩哔哩的人机验证骗局](https://vpspo.net/news/20270101-mojie-phishing-alert/)  
 警惕钓鱼网站 钓鱼网站会使用您熟悉域名的高仿域名，来骗取您的信任，然后诱导您输入账户或者下载病毒软件。 我们近期一个案例跟您分享，这起案例非常隐蔽，且成功对我们多个客户进行了钓鱼攻…
@@ -126,13 +132,13 @@ EdNovas云节假日抽奖开始了： https://lucky.ednovas.me 免费送机场�
 
 ---
 
+<details><summary>更多历史新闻（138 条）</summary>
+
 **[TAG专线机场](https://vpspo.net/introductions/TAG/)** · 2026-12-31  
 [跨年流量最低五折及账号冻结解封说明](https://vpspo.net/news/20261231-tag-newyear-traffic-security/)  
 2027年新年加油 首批补偿：所有1倍率节点使用流量折扣 12.30 - 1.4 00:00 七折（夜间照常0.2） 12.31 19:00 - 1.1 19:00 额外下降到五折…
 
 ---
-
-<details><summary>更多历史新闻（137 条）</summary>
 
 **[Capybara卡皮巴拉机场](https://vpspo.net/introductions/capybara/)** · 2026-12-31  
 [新增机场官网入口与介绍文章](https://vpspo.net/news/20261231-capybara-official-directory-added/)  
@@ -3263,7 +3269,7 @@ Capybara卡皮巴拉机场是一家面向日常跨境网络需求的代理服务
 
 <details><summary>展开更新记录</summary>
 
-- **2027-01-02**：同步 VPSPO 正式公开数据（49 条推荐 / 40 家实机测评 / 147 条新闻）
+- **2027-01-02**：同步 VPSPO 正式公开数据（49 条推荐 / 40 家实机测评 / 148 条新闻）
 
 </details>
 
